@@ -348,12 +348,14 @@ def report():
             b = r["blockers"][0] if r["blockers"] else None
             err = (f"`{b['example'].replace('|', '/')}` ({b['files']})"
                    if b else "none")
-            note = "" if r["generated_included"] else " *"
+            missing = p.get("prepare") and not r["generated_included"]
+            note = " *" if missing else ""
             out.append(f"| [{c['name']}]({c['url']}) | {r['ok']} / {r['files']} "
                        f"({pct}%){note} | {err} |")
-        if any(not json.loads(f.read_text()).get("generated_included", True)
-               for f in pdir.glob("*.json")
-               if f.name != "reference.json" and "@" not in f.name):
+        if p.get("prepare") and any(
+                not json.loads(f.read_text()).get("generated_included", True)
+                for f in pdir.glob("*.json")
+                if f.name != "reference.json" and "@" not in f.name):
             out.append("\n\\* without the generated sources (the run had no "
                        "access to the project's [prepare] step).")
         out.append("")
