@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+. "$(dirname "$0")/../common.sh"
+args=(-c "-${WILD_FORMAT:-fixed}")
+for d in "${INCS[@]}"; do args+=(-I "$d"); done
+for d in "${DEFS[@]}"; do args+=("-D$d"); done
+exec "${COBC:-cobc}" "${args[@]}" "${FLAGS[@]}" -o "$OUT/$BASE.o" "$SRC"

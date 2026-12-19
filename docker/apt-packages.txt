@@ -1,0 +1,12 @@
+gcobol-16
+gnucobol3
+gcc
+g++
+make
+libc6-dev
+zlib1g-dev
+ca-certificates
+curl
+git
+python3
+openjdk-21-jre-headless

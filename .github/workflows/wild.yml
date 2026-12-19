@@ -1,0 +1,128 @@
+name: wild
+
+# Every project in projects/ x every compiler in compilers/compilers.toml.
+# A compiler failing on a project is a result, not a CI failure; only a
+# broken harness or a project that fails its own reference build is red.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays: Ubuntu's gcobol-16 snapshot moves
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      projects: ${{ steps.plan.outputs.projects }}
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: |
+          python3 harness/wild.py plan > plan.json
+          echo "projects=$(python3 -c 'import json;print(json.dumps(json.load(open("plan.json"))["projects"]))')" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(python3 -c 'import json;print(json.dumps(json.load(open("plan.json"))["matrix"]))')" >> "$GITHUB_OUTPUT"
+
+  # The project's own build and tests with the compiler it was written for,
+  # and its generated sources for everyone else.
+  prepare:
+    needs: plan
+    runs-on: ubuntu-latest
+    container: ubuntu:26.04
+    strategy:
+      fail-fast: false
+      matrix:
+        project: ${{ fromJSON(needs.plan.outputs.projects) }}
+    steps:
+      - run: apt-get update -qq && apt-get install -y -qq git ca-certificates >/dev/null
+      - uses: actions/checkout@v4
+      - run: ci/setup.sh
+      - name: Fetch at the pinned commit
+        run: python3 harness/wild.py fetch ${{ matrix.project }}
+      - name: Prepare (code generation)
+        run: python3 harness/wild.py prepare ${{ matrix.project }}
+      - name: Pack generated sources
+        run: python3 harness/wild.py pack ${{ matrix.project }} generated
+      - uses: actions/upload-artifact@v4
+        with:
+          name: generated-${{ matrix.project }}
+          path: generated/
+          if-no-files-found: ignore
+      - name: Reference build and tests
+        run: python3 harness/wild.py reference ${{ matrix.project }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.project }}-reference
+          path: results/${{ matrix.project }}/reference.json
+          if-no-files-found: ignore
+
+  compile:
+    needs: [plan, prepare]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    container: ubuntu:26.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    name: ${{ matrix.project }} x ${{ matrix.compiler }}
+    steps:
+      - run: apt-get update -qq && apt-get install -y -qq git ca-certificates >/dev/null
+      - uses: actions/checkout@v4
+      - run: ci/setup.sh ${{ matrix.compiler }}
+      - run: python3 harness/wild.py fetch ${{ matrix.project }}
+      - uses: actions/download-artifact@v4
+        continue-on-error: true   # no generated sources: the run says so
+        with:
+          name: generated-${{ matrix.project }}
+          path: work/src/${{ matrix.project }}
+      - name: Compile every source file
+        run: python3 harness/wild.py run ${{ matrix.project }} ${{ matrix.compiler }}
+      - name: Check the reflow ourobol reads (GnuCOBOL must take every expanded file)
+        if: matrix.compiler == 'gnucobol-32'
+        env:
+          WILD_INPUT: expanded
+        run: |
+          python3 harness/wild.py run ${{ matrix.project }} gnucobol-32 | tail -n 1
+          python3 -c 'import json,sys; r=json.load(open(sys.argv[1])); sys.exit(r["ok"] != r["files"])' \
+            "results/${{ matrix.project }}/gnucobol-32@expanded.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.project }}-${{ matrix.compiler }}
+          path: results/${{ matrix.project }}/${{ matrix.compiler }}.json
+
+  report:
+    needs: compile
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: artifacts
+      - name: Collect
+        run: |
+          for f in artifacts/results-*/*.json; do
+            id=$(basename "$(dirname "$f")"); id=${id#results-}
+            proj=$(ls projects | sed 's/\.toml$//' | while read x; do case $id in "$x"-*) echo "$x";; esac; done | head -n1)
+            mkdir -p "results/$proj" && cp "$f" "results/$proj/"
+          done
+          python3 harness/wild.py report
+          sed -n '/<!-- results:start -->/,/<!-- results:end -->/p' README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit the new table (main only)
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git diff --quiet -- README.md results && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md results
+          git commit -m "Results from run ${{ github.run_id }}"
+          git push

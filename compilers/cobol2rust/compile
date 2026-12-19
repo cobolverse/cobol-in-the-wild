@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Two steps: cobol2rust writes Rust, then rustc type-checks it
+# (--emit=metadata: no linking, CobolCraft's files are subprograms).
+. "$(dirname "$0")/../common.sh"
+args=()
+for d in "${INCS[@]}"; do args+=(-I "$d"); done
+python3 "$TOOLS/cobol2rust/cobol2rust.py" "$SRC" "${args[@]}" -o "$OUT/$BASE.rs"
+exec rustc --edition 2021 --crate-type lib --emit=metadata -A warnings \
+  -o "$OUT/lib$BASE.rmeta" "$OUT/$BASE.rs"

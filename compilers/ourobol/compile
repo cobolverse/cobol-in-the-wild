@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# SRC is already expanded by cobc -E and reflowed to fixed format (the
+# harness does that, see input = "expanded"). ourobol writes C; cc -c
+# compiles it without linking.
+. "$(dirname "$0")/../common.sh"
+o=$TOOLS/ourobol
+"$o/bin/ourobol-c" "$o/build/ouro" "$SRC" "$OUT/$BASE.c"
+exec "${CC:-cc}" -c -w -I "$o/rt" -o "$OUT/$BASE.o" "$OUT/$BASE.c"

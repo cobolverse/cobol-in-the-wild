@@ -1,0 +1,35 @@
+# One table per compiler. `compile` is a script in compilers/<id>/ that
+# compiles ONE source file:  compile SRC OUTDIR
+# with WILD_FORMAT (free|fixed), WILD_INCLUDES (colon-separated copybook
+# dirs) and WILD_DEFINES (space-separated NAME=VALUE) in the environment.
+# It exits 0 when the file compiled; its stderr is the evidence.
+#
+# input = "raw":      the compiler gets the project's own source files
+# input = "expanded": the file is first run through `cobc -E` (COPY and
+#                     >>IF expanded by GnuCOBOL) and reflowed to fixed format,
+#                     for compilers that read neither free format nor COPY.
+
+[gnucobol-32]
+name = "GnuCOBOL 3.2"
+url = "https://gnucobol.sourceforge.io/"
+input = "raw"
+
+[gcobol-16]
+name = "gcobol 16"
+url = "https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/"
+input = "raw"
+
+[ferrobol]
+name = "ferrobol"
+url = "https://github.com/iladin/ferrobol"
+input = "raw"
+
+[ourobol]
+name = "ourobol"
+url = "https://github.com/iladin/ourobol"
+input = "expanded"
+
+[cobol2rust]
+name = "cobol2rust"
+url = "https://github.com/iladin/cobol2rust"
+input = "raw"

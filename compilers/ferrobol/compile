@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# ferrobol has no format, define or include flags: cobfront guesses the
+# format and reads copybook dirs from $COBCPY. --no-run compiles to
+# bytecode and stops.
+. "$(dirname "$0")/../common.sh"
+COBCPY=${WILD_INCLUDES:-} exec "$TOOLS/ferrobol/target/release/ferrobol" "$SRC" --no-run

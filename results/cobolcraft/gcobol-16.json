@@ -1,0 +1,1042 @@
+{
+ "project": "CobolCraft",
+ "project_commit": "e8c420df7a901b51b10c70bc08b56af7310d00f2",
+ "compiler": "gcobol 16",
+ "compiler_id": "gcobol-16",
+ "compiler_version": "gcobol-16 (Ubuntu 16-20260322-1ubuntu1.1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]",
+ "input": "raw",
+ "files": 178,
+ "ok": 130,
+ "generated_included": false,
+ "seconds": 9.9,
+ "blockers": [
+  {
+   "kind": "no such function: NAME",
+   "files": 31,
+   "example": "no such function: STORED-CHAR-LENGTH"
+  },
+  {
+   "kind": "syntax error, unexpected NAME",
+   "files": 5,
+   "example": "syntax error, unexpected NAME"
+  },
+  {
+   "kind": "NAME '\u2026' not found",
+   "files": 4,
+   "example": "DATA-ITEM 'H' not found"
+  },
+  {
+   "kind": "syntax error, unexpected LOCATION",
+   "files": 3,
+   "example": "syntax error, unexpected LOCATION"
+  },
+  {
+   "kind": "syntax error, unexpected NAME, expecting '\u2026'",
+   "files": 2,
+   "example": "syntax error, unexpected NAME, expecting ')'"
+  },
+  {
+   "kind": "cannot MOVE '\u2026' (Index) TO '\u2026' (NAME)",
+   "files": 1,
+   "example": "cannot MOVE \u2018BLOCK-NAMES-INDEX\u2019 (Index) TO \u2018BLOCK-NAMES-ENTRY-INDEX\u2019 (NumericBin5)"
+  },
+  {
+   "kind": "internal compiler error: parser_perform_inline_times:N: ignoring subscripts",
+   "files": 1,
+   "example": "internal compiler error: parser_perform_inline_times:9460: ignoring subscripts"
+  },
+  {
+   "kind": "syntax error, unexpected '\u2026'",
+   "files": 1,
+   "example": "syntax error, unexpected '.'"
+  }
+ ],
+ "rows": [
+  {
+   "file": "src/blockentities/sign.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/blockentities/sign.cob:59:23: error: no such function: STORED-CHAR-LENGTH\n   59 |         MOVE FUNCTION STORED-CHAR-LENGTH(STRUCT-FRONT-COLOR) TO LEN\n      |                       ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/blockentities/sign.cob:70:23: error: no such function: STORED-CHAR-LENGTH\n   70 |         MOVE FUNCTION STORED-CHAR-LENGTH(STRUCT-BACK-COLOR) TO LEN\n      |                       ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/blockentities/sign.cob\n"
+  },
+  {
+   "file": "src/blocks.cob",
+   "generated": false,
+   "ok": false,
+   "error": "cannot MOVE \u2018BLOCK-NAMES-INDEX\u2019 (Index) TO \u2018BLOCK-NAMES-ENTRY-INDEX\u2019 (NumericBin5)",
+   "log": "/w/work/src/cobolcraft/src/blocks.cob:55:14: error: cannot MOVE \u2018BLOCK-NAMES-INDEX\u2019 (Index) TO \u2018BLOCK-NAMES-ENTRY-INDEX\u2019 (NumericBin5)\n   55 |         MOVE BLOCK-NAMES-INDEX TO BLOCK-NAMES-ENTRY-INDEX(BLOCK-NAMES-INDEX)\n      |              ^~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/blocks.cob\n"
+  },
+  {
+   "file": "src/blocks/air.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/bed.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/crafting_table.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/door.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/generic.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/lava.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/sign.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/slab.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/tall_grass.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/torch.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/trapdoor.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/water.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/callbacks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/client-chunks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/gamemode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/help.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/kill.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/save.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/say.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/commands/say.cob:50:31: error: no such function: STORED-CHAR-LENGTH\n   50 |                 MOVE FUNCTION STORED-CHAR-LENGTH(BUFFER) TO BYTE-COUNT\n      |                               ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/commands/say.cob\n"
+  },
+  {
+   "file": "src/commands/stop.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/time.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/whitelist.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/components.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/datapack.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/datapack.cob:77:19: error: no such function: STORED-CHAR-LENGTH\n   77 |     MOVE FUNCTION STORED-CHAR-LENGTH(DIR-PATH) TO DIR-PATH-LENGTH\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/datapack.cob\n"
+  },
+  {
+   "file": "src/encoding/decode.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected NAME",
+   "log": "/w/work/src/cobolcraft/src/encoding/decode.cob:160:46: error: syntax error, unexpected NAME\n  160 |         COMPUTE CURRENT-VALUE = BYTE-NUMERIC B-AND 127\n      |                                              ^~~~~~\n/w/work/src/cobolcraft/src/encoding/decode.cob:166:55: error: syntax error, unexpected NAME\n  166 |                 COMPUTE CURRENT-VALUE = CURRENT-VALUE B-OR (BYTE-NUMERIC B-SHIFT-L VARINT-MULTIPLIER)\n      |                                                       ^~~~~~\n/w/work/src/cobolcraft/src/encoding/decode.cob:169:51: error: syntax error, unexpected NAME\n  169 |             COMPUTE CURRENT-VALUE = CURRENT-VALUE B-OR ((BYTE-NUMERIC B-AND 127) B-SHIFT-L VARINT-MULTIPLIER)\n      |                                                   ^~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/encoding/decode.cob\n"
+  },
+  {
+   "file": "src/encoding/encode.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected NAME",
+   "log": "/w/work/src/cobolcraft/src/encoding/encode.cob:151:50: error: syntax error, unexpected NAME\n  151 |             COMPUTE BYTE-NUMERIC = CURRENT-VALUE B-AND 127\n      |                                                  ^~~~~~\n/w/work/src/cobolcraft/src/encoding/encode.cob:152:51: error: syntax error, unexpected NAME\n  152 |             COMPUTE CURRENT-VALUE = CURRENT-VALUE B-SHIFT-R 7\n      |                                                   ^~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/encoding/encode.cob\n"
+  },
+  {
+   "file": "src/encoding/json-encode.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/encoding/json-encode.cob:204:19: error: no such function: STORED-CHAR-LENGTH\n  204 |     MOVE FUNCTION STORED-CHAR-LENGTH(ENCODED) TO ENCODED-LENGTH\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/encoding/json-encode.cob\n"
+  },
+  {
+   "file": "src/encoding/json-parse.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/nbt-decode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/nbt-encode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/strings.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected NAME, expecting ')'",
+   "log": "/w/work/src/cobolcraft/src/encoding/strings.cob:57:57: error: syntax error, unexpected NAME, expecting ')'\n   57 |                 COMPUTE BYTE-VALUE = (NIBBLE-VALUE-HIGH B-SHIFT-L 4) B-OR NIBBLE-VALUE-LOW\n      |                                                         ^~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/encoding/strings.cob\n"
+  },
+  {
+   "file": "src/encoding/uuid.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected NAME",
+   "log": "/w/work/src/cobolcraft/src/encoding/uuid.cob:25:45: error: syntax error, unexpected NAME\n   25 |             COMPUTE NIBBLE-MSB = BYTE-VALUE B-SHIFT-R 4\n      |                                             ^~~~~~~~~~\n/w/work/src/cobolcraft/src/encoding/uuid.cob:26:45: error: syntax error, unexpected NAME\n   26 |             COMPUTE NIBBLE-LSB = BYTE-VALUE B-AND H'0F'\n      |                                             ^~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/encoding/uuid.cob\n"
+  },
+  {
+   "file": "src/entities/base.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/entities/generic.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/entities/item.cob",
+   "generated": false,
+   "ok": false,
+   "error": "DATA-ITEM 'ENTITY-ITEM-SLOT-ID' not found",
+   "log": "/w/work/src/cobolcraft/src/entities/item.cob:52:14: error: DATA-ITEM 'ENTITY-ITEM-SLOT-ID' not found\n   52 |         MOVE ENTITY-ITEM-SLOT-ID TO INT32\n      |              ^~~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/entities/item.cob:54:23: error: no such function: STORED-CHAR-LENGTH\n   54 |         MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO LEN\n      |                       ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/entities/item.cob:58:14: error: DATA-ITEM 'ENTITY-ITEM-SLOT-COUNT' not found\n   58 |         MOVE ENTITY-ITEM-SLOT-COUNT TO INT32\n      |              ^~~~~~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/entities/item.cob:63:12: error: DATA-ITEM 'ENTITY-ITEM-SLOT-NBT-LENGTH' not found\n   63 |         IF ENTITY-ITEM-SLOT-NBT-LENGTH > 0\n      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/entities/item.cob:64:73: error: DATA-ITEM 'ENTITY-ITEM-SLOT-NBT-DATA' not found\n   64 |             CALL \"NbtEncode-ByteBuffer\" USING LK-NBTENC LK-BUFFER \"tag\" ENTITY-ITEM-SLOT-NBT-DATA ENTITY-ITEM-SLOT-NBT-LENGTH\n      |                                                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/entities/item.cob\n"
+  },
+  {
+   "file": "src/files.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/inventory/inventory.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/inventory/window-crafting.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/inventory/window-player.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/bed.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/blocks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/bucket.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/button.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/common.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/door.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/lava-bucket.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/rotated-pillar.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/sign.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/items/sign.cob:118:23: error: no such function: STORED-CHAR-LENGTH\n  118 |         MOVE FUNCTION STORED-CHAR-LENGTH(PLACE-NAME) TO BLOCK-NAME-LENGTH\n      |                       ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/items/sign.cob\n"
+  },
+  {
+   "file": "src/items/slab.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/stairs.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/torch.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/trapdoor.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/water-bucket.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/loot-tables.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/main.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/configuration/feature-flags.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/configuration/finish-configuration.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/configuration/known-packs.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/configuration/known-packs.cob:39:19: error: no such function: STORED-CHAR-LENGTH\n   39 |     MOVE FUNCTION STORED-CHAR-LENGTH(PACK-VERSION) TO INT32\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/configuration/known-packs.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/configuration/registry.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/configuration/registry.cob:28:19: error: no such function: STORED-CHAR-LENGTH\n   28 |     MOVE FUNCTION STORED-CHAR-LENGTH(REGISTRY-NAME) TO INT32\n      |                   ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/packets/clientbound/configuration/registry.cob:38:23: error: no such function: STORED-CHAR-LENGTH\n   38 |         MOVE FUNCTION STORED-CHAR-LENGTH(REGISTRY-ENTRY-NAME) TO INT32\n      |                       ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/configuration/registry.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/configuration/update-tags.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/configuration/update-tags.cob:32:27: error: no such function: STORED-CHAR-LENGTH\n   32 |             MOVE FUNCTION STORED-CHAR-LENGTH(TAGS-REGISTRY-NAME(REGISTRY-INDEX)) TO INT32\n      |                           ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/packets/clientbound/configuration/update-tags.cob:39:31: error: no such function: STORED-CHAR-LENGTH\n   39 |                 MOVE FUNCTION STORED-CHAR-LENGTH(TAGS-REGISTRY-TAG-NAME(REGISTRY-INDEX, TAG-INDEX)) TO INT32\n      |                               ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/configuration/update-tags.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/disconnect.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/login/login-success.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/login/login-success.cob:27:19: error: no such function: STORED-CHAR-LENGTH\n   27 |     MOVE FUNCTION STORED-CHAR-LENGTH(LK-USERNAME) TO INT32\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/login/login-success.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/ack-block-change.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/add-player.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/play/add-player.cob:41:19: error: no such function: STORED-CHAR-LENGTH\n   41 |     MOVE FUNCTION STORED-CHAR-LENGTH(LK-USERNAME) TO INT32\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/play/add-player.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/block-destruction.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/block-entity-data.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/block-update.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/bundle-delimiter.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/chunkdata.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected NAME",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:261:41: error: syntax error, unexpected NAME\n  261 |                     COMPUTE LONG = LONG B-OR (LK-ID(IDX) B-SHIFT-L CURRENT-MULTIPLIER)\n      |                                         ^~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/commands.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/play/commands.cob:55:27: error: no such function: STORED-CHAR-LENGTH\n   55 |             MOVE FUNCTION STORED-CHAR-LENGTH(COMMAND-NODE-NAME(NODE-INDEX)) TO INT32\n      |                           ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/packets/clientbound/play/commands.cob:72:27: error: no such function: STORED-CHAR-LENGTH\n   72 |             MOVE FUNCTION STORED-CHAR-LENGTH(COMMAND-NODE-SUGGESTIONS-TYPE(NODE-INDEX)) TO INT32\n      |                           ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/play/commands.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/debug-sample.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-animation.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-event.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-position-sync.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-sound.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/game-event.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/keepalive.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/login-play.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/open-screen.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/open-sign-editor.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/player-abilities.cob",
+   "generated": false,
+   "ok": false,
+   "error": "DATA-ITEM 'H' not found",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/play/player-abilities.cob:28:13: error: DATA-ITEM 'H' not found\n   28 |         ADD H'05' TO TEMP-INT8\n      |             ^~\n/w/work/src/cobolcraft/src/packets/clientbound/play/player-abilities.cob:31:13: error: DATA-ITEM 'H' not found\n   31 |         ADD H'08' TO TEMP-INT8\n      |             ^~\n/w/work/src/cobolcraft/src/packets/clientbound/play/player-abilities.cob:34:13: error: DATA-ITEM 'H' not found\n   34 |         ADD H'02' TO TEMP-INT8\n      |             ^~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/play/player-abilities.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/player-chat.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/play/player-chat.cob:75:31: error: no such function: STORED-CHAR-LENGTH\n   75 |     COMPUTE UINT16 = FUNCTION STORED-CHAR-LENGTH(LK-SENDER-NAME)\n      |                               ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/play/player-chat.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/remove-entity.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/remove-player.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/respawn.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-center-chunk.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-container-content.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-entity-metadata.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-equipment.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-experience.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-head-rotation.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-health.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-held-item.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-player-position.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/spawn-entity.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/system-chat.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/play/system-chat.cob:53:22: error: no such function: STORED-CHAR-LENGTH\n   53 |        MOVE FUNCTION STORED-CHAR-LENGTH(LK-COLOR) TO UINT16\n      |                      ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/play/system-chat.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/take-item-entity.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/update-time.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/world-event.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/plugin-message.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/plugin-message.cob:44:19: error: no such function: STORED-CHAR-LENGTH\n   44 |     MOVE FUNCTION STORED-CHAR-LENGTH(LK-CHANNEL) TO CHANNEL-LEN\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/plugin-message.cob\n"
+  },
+  {
+   "file": "src/packets/clientbound/status/ping-response.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/status/status.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/clientbound/status/status.cob:46:19: error: no such function: STORED-CHAR-LENGTH\n   46 |     MOVE FUNCTION STORED-CHAR-LENGTH(SERVER-VERSION) TO STRLEN\n      |                   ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/packets/clientbound/status/status.cob:91:19: error: no such function: STORED-CHAR-LENGTH\n   91 |     MOVE FUNCTION STORED-CHAR-LENGTH(LK-MOTD) TO STRLEN\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/clientbound/status/status.cob\n"
+  },
+  {
+   "file": "src/packets/serverbound/configuration/client-information.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/configuration/finish-configuration.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/packets/serverbound/configuration/finish-configuration.cob:40:19: error: no such function: STORED-CHAR-LENGTH\n   40 |     MOVE FUNCTION STORED-CHAR-LENGTH(BUFFER) TO BUFFERLEN\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/serverbound/configuration/finish-configuration.cob\n"
+  },
+  {
+   "file": "src/packets/serverbound/handshake/intention.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/login/hello.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/login/login-acknowledged.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/accept-teleport.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/chat-command.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/chat.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/client-command.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/container-click.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/container-close.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/debug-subscription.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/keepalive.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-pos-rot.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-pos.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-rot.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-status.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/pick-block.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected LOCATION",
+   "log": "/w/work/src/cobolcraft/src/packets/serverbound/play/pick-block.cob:28:54: error: syntax error, unexpected LOCATION\n   28 |     CALL \"Decode-Position\" USING LK-BUFFER LK-OFFSET LOCATION\n      |                                                      ^~~~~~~~ \n/w/work/src/cobolcraft/src/packets/serverbound/play/pick-block.cob:32:36: error: syntax error, unexpected LOCATION, expecting CONTENT or REFERENCE or VALUE\n   32 |     CALL \"World-CheckBounds\" USING LOCATION BOUNDS-CHECK\n      |                                    ^~~~~~~~~\n/w/work/src/cobolcraft/src/packets/serverbound/play/pick-block.cob:38:33: error: syntax error, unexpected LOCATION, expecting CONTENT or REFERENCE or VALUE\n   38 |     CALL \"World-GetBlock\" USING LOCATION BLOCK-STATE\n      |                                 ^~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/serverbound/play/pick-block.cob\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/player-abilities.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/player-action.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected LOCATION",
+   "log": "OUNDS-CHECK\n      |                                            ^~~~~~~~~\n/w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:79:45: error: syntax error, unexpected LOCATION, expecting CONTENT or REFERENCE or VALUE\n   79 |                 CALL \"World-GetBlock\" USING LOCATION BLOCK-STATE\n      |                                             ^~~~~~~~~\n/w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:114:36: error: syntax error, unexpected LOCATION, expecting CONTENT or REFERENCE or VALUE\n  114 |     CALL \"World-CheckBounds\" USING LOCATION BOUNDS-CHECK\n      |                                    ^~~~~~~~~\n/w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:116:37: error: syntax error, unexpected LOCATION, expecting CONTENT or REFERENCE or VALUE\n  116 |         CALL \"World-GetBlock\" USING LOCATION BLOCK-STATE\n      |                                     ^~~~~~~~~\n/w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:119:47: error: syntax error, unexpected LOCATION\n  119 |             CALL CALLBACK-PTR USING PLAYER-ID LOCATION BLOCK-FACE\n      |                                               ^~~~~~~~~\n/w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:126:10: error: syntax error, unexpected LOCATION\n  126 |     MOVE LOCATION TO PLAYER-BLOCK-BREAKING-POSITION(PLAYER-ID)\n      |          ^~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/player-command.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/set-carried-item.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/set-creative-slot.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/sign-update.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/swing.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/use-item-on.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected LOCATION",
+   "log": "/w/work/src/cobolcraft/src/packets/serverbound/play/use-item-on.cob:42:54: error: syntax error, unexpected LOCATION\n   42 |     CALL \"Decode-Position\" USING LK-BUFFER LK-OFFSET LOCATION\n      |                                                      ^~~~~~~~ \n/w/work/src/cobolcraft/src/packets/serverbound/play/use-item-on.cob:69:33: error: syntax error, unexpected LOCATION, expecting CONTENT or REFERENCE or VALUE\n   69 |     CALL \"World-GetBlock\" USING LOCATION BLOCK-STATE\n      |                                 ^~~~~~~~~\n/w/work/src/cobolcraft/src/packets/serverbound/play/use-item-on.cob:76:79: error: syntax error, unexpected LOCATION\n   76 |             CALL CALLBACK-PTR-ITEM USING PLAYER-ID SLOT-INDEX ITEM-IDENTIFIER LOCATION FACE-ENUM CURSOR-POS\n      |                                                                               ^~~~~~~~~\n/w/work/src/cobolcraft/src/packets/serverbound/play/use-item-on.cob:78:69: error: syntax error, unexpected LOCATION\n   78 |             CALL CALLBACK-PTR-BLOCK USING PLAYER-ID ITEM-IDENTIFIER LOCATION FACE-ENUM CURSOR-POS\n      |                                                                     ^~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/packets/serverbound/play/use-item-on.cob\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/use-item.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/status/ping-request.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/status/status-request.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/parsers/recipe/result.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/parsers/recipe/shaped.cob",
+   "generated": false,
+   "ok": false,
+   "error": "internal compiler error: parser_perform_inline_times:9460: ignoring subscripts",
+   "log": "::option_id, char const*, __va_list_tag (*) [1])\n\t../../src/gcc/diagnostic-global-context.cc:135\n0x219ff1b cbl_internal_error(char const*, ...)\n\t../../src/gcc/cobol/util.cc:3440\n0x207c6cf parser_perform_inline_times(cbl_perform_tgt_t*, cbl_refer_t)\n\t../../src/gcc/cobol/genapi.cc:9460\n0x20f9695 parser_perform_inline_times(cbl_perform_tgt_t*, cbl_refer_t)\n\t../../src/gcc/cobol/genapi.cc:9441\n0x20f9695 yyparse()\n\t../../src/gcc/cobol/parse.y:7920\n0x21a18ed parse_file\n\t../../src/gcc/cobol/util.cc:3373\n0x21a18ed cobol_parse_files(int, char const**)\n\t../../src/gcc/cobol/util.cc:3427\n/usr/libexec/gcc/x86_64-linux-gnu/16/cobol1 /w/work/src/cobolcraft/src/parsers/recipe/shaped.cob -quiet -dialect gnu -dumpdir /tmp/tmpc37jluvp/out/ -dumpbase shaped.cob -dumpbase-ext .cob -mtune=generic -march=x86-64 -Wno-call-literal -ffree-form -D GCVERSION=32 -I /w/work/src/cobolcraft/src/_copybooks/assert -I /w/work/src/cobolcraft/src/_copybooks/callbacks -I /w/work/src/cobolcraft/src/_copybooks/constants -I /w/work/src/cobolcraft/src/_copybooks/procedures -I /w/work/src/cobolcraft/src/_copybooks/state -I /w/work/src/cobolcraft/src/_copybooks/structs -I /w/work/src/cobolcraft/codegen/_copybooks -I /w/work/src/cobolcraft/tests/_copybooks -ffree-form -dialect gnu -Wno-call-literal -o /tmp/ccTvbOLG.s\nPlease submit a full bug report, with preprocessed source (by using -freport-bug).\nPlease include the complete backtrace with any bug report.\nSee <file:///usr/share/doc/gcc-16/README.Bugs> for instructions.\n"
+  },
+  {
+   "file": "src/parsers/recipe/shapeless.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/physics.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/players/player-io.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/players/player-io.cob:118:27: error: no such function: STORED-CHAR-LENGTH\n  118 |             MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO LEN\n      |                           ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/players/player-io.cob\n"
+  },
+  {
+   "file": "src/players/players.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/players/players.cob:60:19: error: no such function: STORED-CHAR-LENGTH\n   60 |     MOVE FUNCTION STORED-CHAR-LENGTH(LK-PLAYER-NAME) TO NAME-LEN\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/players/players.cob\n"
+  },
+  {
+   "file": "src/region.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected NAME",
+   "log": "/w/work/src/cobolcraft/src/region.cob:186:69: error: syntax error, unexpected NAME\n  186 |                 COMPUTE CHUNK-SECTOR-LENGTH = CHUNK-SECTOR-LOCATION B-AND H'FF'\n      |                                                                     ^~~~~~\n/w/work/src/cobolcraft/src/region.cob:187:69: error: syntax error, unexpected NAME\n  187 |                 COMPUTE CHUNK-SECTOR-OFFSET = CHUNK-SECTOR-LOCATION B-SHIFT-R 8\n      |                                                                     ^~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/region.cob\n"
+  },
+  {
+   "file": "src/registries.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/server-properties.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/server-properties.cob:133:37: error: no such function: STORED-CHAR-LENGTH\n  133 |                         if FUNCTION STORED-CHAR-LENGTH(SP-LEVEL-NAME) = 0\n      |                                     ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/server-properties.cob:136:25: error: syntax error, unexpected END-IF\n  136 |                         END-IF\n      |                         ^~~~~~ \n/w/work/src/cobolcraft/src/server-properties.cob:145:21: error: syntax error, unexpected WHEN\n  145 |                     WHEN \"motd\"\n      |                     ^~~~~\n/w/work/src/cobolcraft/src/server-properties.cob:148:21: error: syntax error, unexpected WHEN\n  148 |                     WHEN \"max-players\"\n      |                     ^~~~~\n/w/work/src/cobolcraft/src/server-properties.cob:154:17: error: syntax error, unexpected END-EVALUATE\n  154 |                 END-EVALUATE\n      |                 ^~~~~~~~~~~~ \ncobol1: error: failed compiling /w/work/src/cobolcraft/src/server-properties.cob\n"
+  },
+  {
+   "file": "src/server.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/server.cob:816:23: error: no such function: STORED-CHAR-LENGTH\n  816 |         MOVE FUNCTION STORED-CHAR-LENGTH(BUFFER) TO BYTE-COUNT\n      |                       ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/server.cob\n"
+  },
+  {
+   "file": "src/util/chat.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/util/chat.cob:18:22: error: no such function: STORED-CHAR-LENGTH\n   18 |        MOVE FUNCTION STORED-CHAR-LENGTH(LK-MESSAGE) TO BYTE-COUNT\n      |                      ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/util/chat.cob\n"
+  },
+  {
+   "file": "src/util/coordinates.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/whitelist.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/src/whitelist.cob:169:23: error: no such function: STORED-CHAR-LENGTH\n  169 |         MOVE FUNCTION STORED-CHAR-LENGTH(TEMP-STR) TO TEMP-STR-LEN\n      |                       ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/whitelist.cob\n"
+  },
+  {
+   "file": "src/world/blocks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/chunk-io.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "on: STORED-CHAR-LENGTH\n  121 |                     MOVE FUNCTION STORED-CHAR-LENGTH(PALETTE-BLOCK-NAME) TO LEN\n      |                                   ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/world/chunk-io.cob:129:43: error: no such function: STORED-CHAR-LENGTH\n  129 |                             MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO LEN\n      |                                           ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/world/chunk-io.cob:130:88: error: no such function: STORED-CHAR-LENGTH\n  130 |                             CALL \"NbtEncode-String\" USING NBTENC BUFFER TAG(1:FUNCTION STORED-CHAR-LENGTH(TAG)) STR LEN\n      |                                                                                        ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/world/chunk-io.cob:190:35: error: no such function: STORED-CHAR-LENGTH\n  190 |                     MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO LEN\n      |                                   ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/world/chunk-io.cob:252:27: error: no such function: STORED-CHAR-LENGTH\n  252 |             MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO LEN\n      |                           ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/src/world/chunk-io.cob:318:23: error: no such function: STORED-CHAR-LENGTH\n  318 |         MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO LEN\n      |                       ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/src/world/chunk-io.cob\n"
+  },
+  {
+   "file": "src/world/chunks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/entities.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/level.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/world.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/codegen.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected NAME, expecting '.'",
+   "log": "/w/work/src/cobolcraft/codegen/codegen.cob:10:20: error: syntax error, unexpected NAME, expecting '.'\n   10 | PROCEDURE DIVISION CHAINING OPTIONAL DATADIR OPTIONAL OUTDIR OPTIONAL TPLDIR.\n      |                    ^~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/codegen/codegen.cob\n"
+  },
+  {
+   "file": "codegen/common/data.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/codegen/common/data.cob:36:19: error: no such function: STORED-CHAR-LENGTH\n   36 |     MOVE FUNCTION STORED-CHAR-LENGTH(DIR-PATH) TO DIR-PATH-LENGTH\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/codegen/common/data.cob\n"
+  },
+  {
+   "file": "codegen/common/optimizer.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/output.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/codegen/common/output.cob:65:19: error: no such function: STORED-CHAR-LENGTH\n   65 |     MOVE FUNCTION STORED-CHAR-LENGTH(LK-BUFFER) TO WRITE-LENGTH\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/codegen/common/output.cob\n"
+  },
+  {
+   "file": "codegen/common/templates.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/util.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/codegen/common/util.cob:66:19: error: no such function: STORED-CHAR-LENGTH\n   66 |     MOVE FUNCTION STORED-CHAR-LENGTH(INT-STR) TO INT-STR-LEN\n      |                   ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/codegen/common/util.cob\n"
+  },
+  {
+   "file": "codegen/data/registries.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/generators/blocks_loot_table.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/codegen/generators/blocks_loot_table.cob:107:26: error: no such function: STORED-CHAR-LENGTH\n  107 |             ADD FUNCTION STORED-CHAR-LENGTH(PROGID) TO LK-LENGTH\n      |                          ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/codegen/generators/blocks_loot_table.cob:110:59: error: no such function: STORED-CHAR-LENGTH\n  110 |             COMPUTE LK-LENGTH = LK-LENGTH + 10 + FUNCTION STORED-CHAR-LENGTH(BLOCK-NAME)\n      |                                                           ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/codegen/generators/blocks_loot_table.cob\n"
+  },
+  {
+   "file": "codegen/generators/items.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/codegen/generators/items.cob:115:27: error: no such function: STORED-CHAR-LENGTH\n  115 |             MOVE FUNCTION STORED-CHAR-LENGTH(ITEM-NAME) TO STRLEN\n      |                           ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/codegen/generators/items.cob\n"
+  },
+  {
+   "file": "codegen/generators/packets.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/codegen/generators/packets.cob:269:26: error: no such function: STORED-CHAR-LENGTH\n  269 |             ADD FUNCTION STORED-CHAR-LENGTH(PACKET-NAME) TO LK-LENGTH\n      |                          ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/codegen/generators/packets.cob\n"
+  },
+  {
+   "file": "codegen/generators/registries.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/codegen/generators/registries.cob:101:26: error: no such function: STORED-CHAR-LENGTH\n  101 |             ADD FUNCTION STORED-CHAR-LENGTH(REGISTRY-NAME(REGISTRY-INDEX)) TO LK-LENGTH\n      |                          ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/codegen/generators/registries.cob\n"
+  },
+  {
+   "file": "tests/cpp.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/decode.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/encode.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/json-encode.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "no such function: STORED-CHAR-LENGTH",
+   "log": "/w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:143:23: error: no such function: STORED-CHAR-LENGTH\n  143 |         MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO STR-LEN\n      |                       ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:151:23: error: no such function: STORED-CHAR-LENGTH\n  151 |         MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO STR-LEN\n      |                       ^~~~~~~~~~~~~~~~~~~\n/w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:159:23: error: no such function: STORED-CHAR-LENGTH\n  159 |         MOVE FUNCTION STORED-CHAR-LENGTH(STR) TO STR-LEN\n      |                       ^~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/tests/encoding/json-encode.test.cob\n"
+  },
+  {
+   "file": "tests/encoding/json-parse.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/nbt-decode.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "DATA-ITEM 'H' not found",
+   "log": "oks/TEST-ASSERT.cpy:1:41: error: DATA-ITEM 'H' not found\n    1 | IF NOT ( COND )\n      |                                         ^ \n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:4:1: error: syntax error, unexpected ELSE\n    4 | ELSE\n      | ^~~~ \n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:7:1: error: syntax error, unexpected END-IF\n    7 | END-IF.\n      | ^~~~~~~\nIn file included from /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:196:\n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:1:41: error: DATA-ITEM 'H' not found\n    1 | IF NOT ( COND )\n      |                                         ^ \n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:4:1: error: syntax error, unexpected ELSE\n    4 | ELSE\n      | ^~~~ \n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:7:1: error: syntax error, unexpected END-IF\n    7 | END-IF.\n      | ^~~~~~~\nIn file included from /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:204:\n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:1:42: error: DATA-ITEM 'H' not found\n    1 | IF NOT ( COND )\n      |                                          ^ \n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:4:1: error: syntax error, unexpected ELSE\n    4 | ELSE\n      | ^~~~ \n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:7:1: error: syntax error, unexpected END-IF\n    7 | END-IF.\n      | ^~~~~~~\ncobol1: error: failed compiling /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob\n"
+  },
+  {
+   "file": "tests/encoding/nbt-encode.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "DATA-ITEM 'H' not found",
+   "log": "/w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:74:14: error: DATA-ITEM 'H' not found\n   74 |         MOVE H'0203' TO VALUE-IN\n      |              ^~\n/w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:82:14: error: DATA-ITEM 'H' not found\n   82 |         MOVE H'0203' TO VALUE-IN\n      |              ^~\ncobol1: error: failed compiling /w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob\n"
+  },
+  {
+   "file": "tests/encoding/strings.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/uuid.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/region.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/server-properties.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected '.'",
+   "log": "In file included from /w/work/src/cobolcraft/tests/server-properties.test.cob:49:\n/w/work/src/cobolcraft/tests/_copybooks/TEST-ASSERT.cpy:51:9: error: syntax error, unexpected '.'\ncobol1: error: failed compiling /w/work/src/cobolcraft/tests/server-properties.test.cob\n"
+  },
+  {
+   "file": "tests/test.cob",
+   "generated": false,
+   "ok": true
+  }
+ ]
+}

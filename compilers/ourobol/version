@@ -1,0 +1,3 @@
+#!/bin/sh
+. "$(dirname "$0")/../pins.sh"
+echo "ourobol $OUROBOL_REV"

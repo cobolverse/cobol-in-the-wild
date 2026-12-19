@@ -1,0 +1,1308 @@
+{
+ "project": "CobolCraft",
+ "project_commit": "e8c420df7a901b51b10c70bc08b56af7310d00f2",
+ "compiler": "cobol2rust",
+ "compiler_id": "cobol2rust",
+ "compiler_version": "cobol2rust 8498ad34f4da5bdbd5206131e584a03539dc5cde",
+ "input": "raw",
+ "files": 178,
+ "ok": 7,
+ "generated_included": false,
+ "seconds": 26.9,
+ "blockers": [
+  {
+   "kind": "copybook NAME not found",
+   "files": 127,
+   "example": "copybook DD-PACKET not found (searched play, copy, copylib)"
+  },
+  {
+   "kind": "unexpected '\u2026' in a data description entry",
+   "files": 11,
+   "example": "unexpected 'BINARY-LONG-LONG' in a data description entry"
+  },
+  {
+   "kind": "expected an OCCURS count, found '\u2026'",
+   "files": 10,
+   "example": "expected an OCCURS count, found 'PLAYER-CAPACITY'"
+  },
+  {
+   "kind": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "files": 8,
+   "example": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)"
+  },
+  {
+   "kind": "USAGE Pointer is not supported yet (NAME)",
+   "files": 6,
+   "example": "USAGE Pointer is not supported yet (REPLACE-PTR)"
+  },
+  {
+   "kind": "USAGE Float is not supported yet (NAME)",
+   "files": 2,
+   "example": "USAGE Float is not supported yet (LK-ENTITY-X)"
+  },
+  {
+   "kind": "NAME: statement Initialize is not supported yet",
+   "files": 2,
+   "example": "SERVERPROPERTIES-READ: statement Initialize is not supported yet"
+  },
+  {
+   "kind": "copybook ASSERT not found",
+   "files": 1,
+   "example": "copybook ASSERT not found (searched entities, copy, copylib)"
+  },
+  {
+   "kind": "unsupported or unknown statement '\u2026'",
+   "files": 1,
+   "example": "unsupported or unknown statement 'CALL'"
+  },
+  {
+   "kind": "LINKAGE SECTION is not supported",
+   "files": 1,
+   "example": "LINKAGE SECTION is not supported"
+  },
+  {
+   "kind": "PROCEDURE DIVISION USING is not supported (cobolNrust builds main programs)",
+   "files": 1,
+   "example": "PROCEDURE DIVISION USING is not supported (cobol2rust builds main programs)"
+  },
+  {
+   "kind": "TESTMAIN: statement Initialize is not supported yet",
+   "files": 1,
+   "example": "TESTMAIN: statement Initialize is not supported yet"
+  }
+ ],
+ "rows": [
+  {
+   "file": "src/blockentities/sign.cob",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE Pointer is not supported yet (CB-PTR-USE)",
+   "log": "error: USAGE Pointer is not supported yet (CB-PTR-USE)\n"
+  },
+  {
+   "file": "src/blocks.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'BLOCKS-CAPACITY'",
+   "log": "error: /w/work/src/cobolcraft/src/blocks.cob:10: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n"
+  },
+  {
+   "file": "src/blocks/air.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CALLBACK-BLOCK-FACE not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/air.cob:34: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/air.cob:36: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/blocks/bed.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched blocks, copy, copylib)",
+   "log": "c/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/bed.cob:50: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/bed.cob:51: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/bed.cob:61: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/bed.cob:63: cobfront: copybook DD-CALLBACK-BLOCK-DESTROY not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/bed.cob:135: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/bed.cob:65: cobfront: expected a period, found 'LK-FACE'; /w/work/src/cobolcraft/src/blocks/bed.cob:137: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/blocks/crafting_table.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/crafting_table.cob:33: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/crafting_table.cob:36: cobfront: copybook DD-CALLBACK-BLOCK-INTERACT not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/crafting_table.cob:38: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/blocks/door.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched blocks, copy, copylib)",
+   "log": "ob:123: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/door.cob:124: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/door.cob:132: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/door.cob:134: cobfront: copybook DD-CALLBACK-BLOCK-INTERACT not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/door.cob:187: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/door.cob:66: cobfront: expected a period, found 'LK-FACE'; /w/work/src/cobolcraft/src/blocks/door.cob:136: cobfront: expected a period, found 'LK-CURSOR'; /w/work/src/cobolcraft/src/blocks/door.cob:189: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/blocks/generic.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched blocks, copy, copylib)",
+   "log": "ks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/generic.cob:105: cobfront: copybook DD-TAGS not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/generic.cob:109: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/generic.cob:112: cobfront: copybook DD-CALLBACK-BLOCK-REPLACEABLE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/generic.cob:165: cobfront: copybook DD-CALLBACK-BLOCK-ITEM not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/generic.cob:60: cobfront: expected a period, found 'LK-FACE'; /w/work/src/cobolcraft/src/blocks/generic.cob:92: cobfront: expected a period, found 'LK-RESULT'; /w/work/src/cobolcraft/src/blocks/generic.cob:114: cobfront: expected a period, found 'LK-RESULT'; /w/work/src/cobolcraft/src/blocks/generic.cob:167: cobfront: expected a period, found 'LK-ITEM-IDENTIFIER'\n"
+  },
+  {
+   "file": "src/blocks/lava.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CALLBACK-BLOCK-FACE not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/lava.cob:26: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/lava.cob:28: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/blocks/sign.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-TAGS not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/sign.cob:8: cobfront: copybook DD-TAGS not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/sign.cob:51: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/sign.cob:54: cobfront: copybook DD-CALLBACK-BLOCK-INTERACT not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/sign.cob:56: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/blocks/slab.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-BLOCK-STATE not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/slab.cob:42: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/slab.cob:45: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/slab.cob:47: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/blocks/tall_grass.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CALLBACK-BLOCK-FACE not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/tall_grass.cob:49: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/tall_grass.cob:51: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/blocks/torch.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/torch.cob:48: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/torch.cob:51: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/torch.cob:53: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/torch.cob:55: cobfront: copybook DD-CALLBACK-BLOCK-DESTROY not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/torch.cob:95: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/torch.cob:57: cobfront: expected a period, found 'LK-FACE'; /w/work/src/cobolcraft/src/blocks/torch.cob:97: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/blocks/trapdoor.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/trapdoor.cob:46: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/trapdoor.cob:48: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/trapdoor.cob:51: cobfront: copybook DD-CALLBACK-BLOCK-INTERACT not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/trapdoor.cob:81: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/trapdoor.cob:84: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/trapdoor.cob:53: cobfront: expected a period, found 'LK-CURSOR'; /w/work/src/cobolcraft/src/blocks/trapdoor.cob:86: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/blocks/water.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CALLBACK-BLOCK-FACE not found (searched blocks, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/blocks/water.cob:26: cobfront: copybook DD-CALLBACK-BLOCK-FACE not found (searched /w/work/src/cobolcraft/src/blocks, /w/work/src/cobolcraft/src/blocks/copy, /w/work/src/cobolcraft/src/blocks/copylib); add its directory with -I; /w/work/src/cobolcraft/src/blocks/water.cob:28: cobfront: expected a period, found 'LK-RESULT'\n"
+  },
+  {
+   "file": "src/callbacks.cob",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE Pointer is not supported yet (CB-PTR-USE)",
+   "log": "error: USAGE Pointer is not supported yet (CB-PTR-USE)\n"
+  },
+  {
+   "file": "src/client-chunks.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/client-chunks.cob:23: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/commands.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'MAX-COMMANDS'",
+   "log": "error: /w/work/src/cobolcraft/src/commands.cob:9: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\n"
+  },
+  {
+   "file": "src/commands/gamemode.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-COMMAND-CONSTANTS not found (searched commands, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/commands/gamemode.cob:7: cobfront: copybook DD-COMMAND-CONSTANTS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/gamemode.cob:34: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/gamemode.cob:35: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/gamemode.cob:36: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/gamemode.cob:50: cobfront: copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/gamemode.cob:52: cobfront: expected a period, found 'LK-PRINT-USAGE'\n"
+  },
+  {
+   "file": "src/commands/help.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-COMMANDS not found (searched commands, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/commands/help.cob:25: cobfront: copybook DD-COMMANDS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/help.cob:29: cobfront: copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/help.cob:31: cobfront: expected a period, found 'LK-PRINT-USAGE'\n"
+  },
+  {
+   "file": "src/commands/kill.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-COMMAND-CONSTANTS not found (searched commands, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/commands/kill.cob:7: cobfront: copybook DD-COMMAND-CONSTANTS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/kill.cob:32: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/kill.cob:33: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/kill.cob:34: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/kill.cob:41: cobfront: copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/kill.cob:43: cobfront: expected a period, found 'LK-PRINT-USAGE'\n"
+  },
+  {
+   "file": "src/commands/save.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched commands, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/commands/save.cob:27: cobfront: copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/save.cob:29: cobfront: expected a period, found 'LK-PRINT-USAGE'\n"
+  },
+  {
+   "file": "src/commands/say.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-COMMAND-CONSTANTS not found (searched commands, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/commands/say.cob:7: cobfront: copybook DD-COMMAND-CONSTANTS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/say.cob:29: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/say.cob:30: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/say.cob:36: cobfront: copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/say.cob:38: cobfront: expected a period, found 'LK-PRINT-USAGE'\n"
+  },
+  {
+   "file": "src/commands/stop.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched commands, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/commands/stop.cob:25: cobfront: copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/stop.cob:27: cobfront: expected a period, found 'LK-PRINT-USAGE'\n"
+  },
+  {
+   "file": "src/commands/time.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-COMMAND-CONSTANTS not found (searched commands, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/commands/time.cob:7: cobfront: copybook DD-COMMAND-CONSTANTS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/time.cob:44: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/time.cob:45: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/time.cob:50: cobfront: copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/time.cob:47: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/src/commands/time.cob:52: cobfront: expected a period, found 'LK-PRINT-USAGE'\n"
+  },
+  {
+   "file": "src/commands/whitelist.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-COMMAND-CONSTANTS not found (searched commands, copy, copylib)",
+   "log": "ERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/whitelist.cob:60: cobfront: copybook DD-CALLBACK-COMMAND-EXECUTE not found (searched /w/work/src/cobolcraft/src/commands, /w/work/src/cobolcraft/src/commands/copy, /w/work/src/cobolcraft/src/commands/copylib); add its directory with -I; /w/work/src/cobolcraft/src/commands/whitelist.cob:62: cobfront: expected an OCCURS count, found 'UNBOUNDED'; /w/work/src/cobolcraft/src/commands/whitelist.cob:64: cobfront: expected a period, found 'LK-PRINT-USAGE'; /w/work/src/cobolcraft/src/commands/whitelist.cob:93: cobfront: expected a statement, found 'CHARACTERS'; /w/work/src/cobolcraft/src/commands/whitelist.cob:95: cobfront: expected a statement, found 'ELSE'; /w/work/src/cobolcraft/src/commands/whitelist.cob:97: cobfront: expected a statement, found 'END-IF'; /w/work/src/cobolcraft/src/commands/whitelist.cob:118: cobfront: expected a statement, found 'END-IF'; /w/work/src/cobolcraft/src/commands/whitelist.cob:122: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/commands/whitelist.cob:136: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/commands/whitelist.cob:150: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/commands/whitelist.cob:153: cobfront: expected a statement, found 'END-EVALUATE'\n"
+  },
+  {
+   "file": "src/components.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-NBT-DECODER not found (searched src, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/components.cob:17: cobfront: copybook DD-NBT-DECODER not found (searched /w/work/src/cobolcraft/src, /w/work/src/cobolcraft/src/copy, /w/work/src/cobolcraft/src/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/datapack.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'",
+   "log": "error: /w/work/src/cobolcraft/src/datapack.cob:13: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n"
+  },
+  {
+   "file": "src/encoding/decode.cob",
+   "generated": false,
+   "ok": false,
+   "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "log": "error: /w/work/src/cobolcraft/src/encoding/decode.cob:1: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n"
+  },
+  {
+   "file": "src/encoding/encode.cob",
+   "generated": false,
+   "ok": false,
+   "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "log": "error: /w/work/src/cobolcraft/src/encoding/encode.cob:1: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n"
+  },
+  {
+   "file": "src/encoding/json-encode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/json-parse.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/nbt-decode.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/encoding/nbt-decode.cob:25: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/encoding/nbt-encode.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/encoding/nbt-encode.cob:143: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/encoding/strings.cob",
+   "generated": false,
+   "ok": false,
+   "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "log": "error: /w/work/src/cobolcraft/src/encoding/strings.cob:56: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n"
+  },
+  {
+   "file": "src/encoding/uuid.cob",
+   "generated": false,
+   "ok": false,
+   "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "log": "error: /w/work/src/cobolcraft/src/encoding/uuid.cob:24: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n"
+  },
+  {
+   "file": "src/entities/base.cob",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE Float is not supported yet (LK-ENTITY-X)",
+   "log": "error: USAGE Float is not supported yet (LK-ENTITY-X)\n"
+  },
+  {
+   "file": "src/entities/generic.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook ASSERT not found (searched entities, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/entities/generic.cob:20: cobfront: copybook ASSERT not found (searched /w/work/src/cobolcraft/src/entities, /w/work/src/cobolcraft/src/entities/copy, /w/work/src/cobolcraft/src/entities/copylib); add its directory with -I; /w/work/src/cobolcraft/src/entities/generic.cob:38: cobfront: copybook DD-CALLBACK-ENTITY-TICK not found (searched /w/work/src/cobolcraft/src/entities, /w/work/src/cobolcraft/src/entities/copy, /w/work/src/cobolcraft/src/entities/copylib); add its directory with -I; /w/work/src/cobolcraft/src/entities/generic.cob:40: cobfront: expected a period, found 'LK-REMOVE'\n"
+  },
+  {
+   "file": "src/entities/item.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CALLBACK-ENTITY-SERIALIZE not found (searched entities, copy, copylib)",
+   "log": "IENTS not found (searched /w/work/src/cobolcraft/src/entities, /w/work/src/cobolcraft/src/entities/copy, /w/work/src/cobolcraft/src/entities/copylib); add its directory with -I; /w/work/src/cobolcraft/src/entities/item.cob:143: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/entities, /w/work/src/cobolcraft/src/entities/copy, /w/work/src/cobolcraft/src/entities/copylib); add its directory with -I; /w/work/src/cobolcraft/src/entities/item.cob:144: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/entities, /w/work/src/cobolcraft/src/entities/copy, /w/work/src/cobolcraft/src/entities/copylib); add its directory with -I; /w/work/src/cobolcraft/src/entities/item.cob:146: cobfront: copybook DD-AABB not found (searched /w/work/src/cobolcraft/src/entities, /w/work/src/cobolcraft/src/entities/copy, /w/work/src/cobolcraft/src/entities/copylib); add its directory with -I; /w/work/src/cobolcraft/src/entities/item.cob:160: cobfront: copybook DD-CALLBACK-ENTITY-TICK not found (searched /w/work/src/cobolcraft/src/entities, /w/work/src/cobolcraft/src/entities/copy, /w/work/src/cobolcraft/src/entities/copylib); add its directory with -I; /w/work/src/cobolcraft/src/entities/item.cob:41: cobfront: expected a period, found 'LK-BUFFER'; /w/work/src/cobolcraft/src/entities/item.cob:94: cobfront: expected a period, found 'LK-TAG'; /w/work/src/cobolcraft/src/entities/item.cob:162: cobfront: expected a period, found 'LK-REMOVE'\n"
+  },
+  {
+   "file": "src/files.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/inventory/inventory.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/inventory/inventory.cob:23: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/inventory/window-crafting.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched inventory, copy, copylib)",
+   "log": "nventory, /w/work/src/cobolcraft/src/inventory/copy, /w/work/src/cobolcraft/src/inventory/copylib); add its directory with -I; /w/work/src/cobolcraft/src/inventory/window-crafting.cob:144: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/inventory, /w/work/src/cobolcraft/src/inventory/copy, /w/work/src/cobolcraft/src/inventory/copylib); add its directory with -I; /w/work/src/cobolcraft/src/inventory/window-crafting.cob:146: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/inventory, /w/work/src/cobolcraft/src/inventory/copy, /w/work/src/cobolcraft/src/inventory/copylib); add its directory with -I; /w/work/src/cobolcraft/src/inventory/window-crafting.cob:154: cobfront: copybook DD-CALLBACK-WINDOW-DROP not found (searched /w/work/src/cobolcraft/src/inventory, /w/work/src/cobolcraft/src/inventory/copy, /w/work/src/cobolcraft/src/inventory/copylib); add its directory with -I; /w/work/src/cobolcraft/src/inventory/window-crafting.cob:49: cobfront: expected a period, found 'LK-PLAYER'; /w/work/src/cobolcraft/src/inventory/window-crafting.cob:77: cobfront: expected a period, found 'LK-PLAYER'; /w/work/src/cobolcraft/src/inventory/window-crafting.cob:114: cobfront: expected a period, found 'LK-SYNC-REQUIRED'; /w/work/src/cobolcraft/src/inventory/window-crafting.cob:156: cobfront: expected a period, found 'LK-SYNC-REQUIRED'; /w/work/src/cobolcraft/src/inventory/window-crafting.cob:204: cobfront: MOVE needs a receiving item\n"
+  },
+  {
+   "file": "src/inventory/window-player.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched inventory, copy, copylib)",
+   "log": "cobolcraft/src/inventory, /w/work/src/cobolcraft/src/inventory/copy, /w/work/src/cobolcraft/src/inventory/copylib); add its directory with -I; /w/work/src/cobolcraft/src/inventory/window-player.cob:142: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/inventory, /w/work/src/cobolcraft/src/inventory/copy, /w/work/src/cobolcraft/src/inventory/copylib); add its directory with -I; /w/work/src/cobolcraft/src/inventory/window-player.cob:144: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/inventory, /w/work/src/cobolcraft/src/inventory/copy, /w/work/src/cobolcraft/src/inventory/copylib); add its directory with -I; /w/work/src/cobolcraft/src/inventory/window-player.cob:152: cobfront: copybook DD-CALLBACK-WINDOW-DROP not found (searched /w/work/src/cobolcraft/src/inventory, /w/work/src/cobolcraft/src/inventory/copy, /w/work/src/cobolcraft/src/inventory/copylib); add its directory with -I; /w/work/src/cobolcraft/src/inventory/window-player.cob:42: cobfront: expected a period, found 'LK-PLAYER'; /w/work/src/cobolcraft/src/inventory/window-player.cob:72: cobfront: expected a period, found 'LK-PLAYER'; /w/work/src/cobolcraft/src/inventory/window-player.cob:112: cobfront: expected a period, found 'LK-SYNC-REQUIRED'; /w/work/src/cobolcraft/src/inventory/window-player.cob:154: cobfront: expected a period, found 'LK-SYNC-REQUIRED'; /w/work/src/cobolcraft/src/inventory/window-player.cob:202: cobfront: MOVE needs a receiving item\n"
+  },
+  {
+   "file": "src/items.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'ITEMS-CAPACITY'",
+   "log": "error: /w/work/src/cobolcraft/src/items.cob:12: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\n"
+  },
+  {
+   "file": "src/items/bed.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/bed.cob:37: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/bed.cob:38: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/bed.cob:54: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/bed.cob:56: cobfront: expected a period, found 'LK-CURSOR'; /w/work/src/cobolcraft/src/items/bed.cob:77: cobfront: expected an operand, found '<'; /w/work/src/cobolcraft/src/items/bed.cob:79: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/bed.cob:81: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/bed.cob:83: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/bed.cob:85: cobfront: expected a statement, found 'END-EVALUATE'\n"
+  },
+  {
+   "file": "src/items/blocks.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/blocks.cob:23: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/blocks.cob:32: cobfront: copybook DD-AABB not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/blocks.cob:34: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/blocks.cob:36: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/items/bucket.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/bucket.cob:24: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/bucket.cob:29: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/bucket.cob:35: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/bucket.cob:37: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/items/button.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/button.cob:37: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/button.cob:38: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/button.cob:47: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/button.cob:49: cobfront: expected a period, found 'LK-CURSOR'; /w/work/src/cobolcraft/src/items/button.cob:83: cobfront: expected an operand, found '<'; /w/work/src/cobolcraft/src/items/button.cob:85: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/button.cob:87: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/button.cob:89: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/button.cob:91: cobfront: expected a statement, found 'END-EVALUATE'\n"
+  },
+  {
+   "file": "src/items/common.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
+   "log": "error: /w/work/src/cobolcraft/src/items/common.cob:9: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+  },
+  {
+   "file": "src/items/door.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "r.cob:37: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/door.cob:39: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/door.cob:54: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/door.cob:69: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/door.cob:71: cobfront: expected a period, found 'LK-CURSOR'; /w/work/src/cobolcraft/src/items/door.cob:106: cobfront: expected an operand, found '<'; /w/work/src/cobolcraft/src/items/door.cob:108: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/door.cob:110: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/door.cob:112: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/door.cob:114: cobfront: expected a statement, found 'END-EVALUATE'\n"
+  },
+  {
+   "file": "src/items/lava-bucket.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/lava-bucket.cob:20: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/lava-bucket.cob:26: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/lava-bucket.cob:32: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/lava-bucket.cob:34: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/items/rotated-pillar.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/rotated-pillar.cob:38: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/rotated-pillar.cob:40: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/rotated-pillar.cob:49: cobfront: copybook DD-AABB not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/rotated-pillar.cob:51: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/rotated-pillar.cob:53: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/items/sign.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-TAGS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/sign.cob:10: cobfront: copybook DD-TAGS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/sign.cob:20: cobfront: copybook ASSERT not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/sign.cob:53: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/sign.cob:54: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/sign.cob:66: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/sign.cob:68: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/items/slab.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/slab.cob:37: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/slab.cob:39: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/slab.cob:42: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/slab.cob:53: cobfront: copybook DD-AABB not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/slab.cob:56: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/slab.cob:58: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/items/stairs.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/stairs.cob:37: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/stairs.cob:38: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/stairs.cob:47: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/stairs.cob:49: cobfront: expected a period, found 'LK-CURSOR'; /w/work/src/cobolcraft/src/items/stairs.cob:84: cobfront: expected an operand, found '<'; /w/work/src/cobolcraft/src/items/stairs.cob:86: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/stairs.cob:88: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/stairs.cob:90: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/stairs.cob:92: cobfront: expected a statement, found 'END-EVALUATE'\n"
+  },
+  {
+   "file": "src/items/torch.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-BLOCK-STATE not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/torch.cob:23: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/torch.cob:38: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/torch.cob:40: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/torch.cob:42: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/items/trapdoor.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/trapdoor.cob:37: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/trapdoor.cob:38: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/trapdoor.cob:47: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/trapdoor.cob:49: cobfront: expected a period, found 'LK-CURSOR'; /w/work/src/cobolcraft/src/items/trapdoor.cob:86: cobfront: expected an operand, found '<'; /w/work/src/cobolcraft/src/items/trapdoor.cob:88: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/trapdoor.cob:90: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/trapdoor.cob:92: cobfront: expected a statement, found 'WHEN'; /w/work/src/cobolcraft/src/items/trapdoor.cob:94: cobfront: expected a statement, found 'END-EVALUATE'\n"
+  },
+  {
+   "file": "src/items/water-bucket.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PLAYERS not found (searched items, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/items/water-bucket.cob:20: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/water-bucket.cob:26: cobfront: copybook DD-BLOCK-STATE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/water-bucket.cob:32: cobfront: copybook DD-CALLBACK-ITEM-USE not found (searched /w/work/src/cobolcraft/src/items, /w/work/src/cobolcraft/src/items/copy, /w/work/src/cobolcraft/src/items/copylib); add its directory with -I; /w/work/src/cobolcraft/src/items/water-bucket.cob:34: cobfront: expected a period, found 'LK-CURSOR'\n"
+  },
+  {
+   "file": "src/loot-tables.cob",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE Float is not supported yet (PROBABILITY)",
+   "log": "error: USAGE Float is not supported yet (PROBABILITY)\n"
+  },
+  {
+   "file": "src/main.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unsupported or unknown statement 'CALL'",
+   "log": "error: line 7: unsupported or unknown statement 'CALL'\n"
+  },
+  {
+   "file": "src/packets.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'",
+   "log": "error: /w/work/src/cobolcraft/src/packets.cob:17: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n"
+  },
+  {
+   "file": "src/packets/clientbound/configuration/feature-flags.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched configuration, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/configuration/feature-flags.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/configuration/feature-flags.cob:18: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/configuration/finish-configuration.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched configuration, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/configuration/finish-configuration.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/configuration/finish-configuration.cob:14: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/configuration/known-packs.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched configuration, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/configuration/known-packs.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/configuration/known-packs.cob:8: cobfront: copybook DD-VERSION not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/configuration/known-packs.cob:22: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/configuration/known-packs.cob:11: cobfront: expected a literal in VALUE, found 'GAME-VERSION-STRING'\n"
+  },
+  {
+   "file": "src/packets/clientbound/configuration/registry.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched configuration, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/configuration/registry.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/configuration/registry.cob:22: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/configuration/update-tags.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched configuration, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/configuration/update-tags.cob:7: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/configuration/update-tags.cob:8: cobfront: copybook DD-TAGS not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/configuration/update-tags.cob:22: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/configuration, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copy, /w/work/src/cobolcraft/src/packets/clientbound/configuration/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/disconnect.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched clientbound, copy, copylib)",
+   "log": "packets/clientbound/disconnect.cob:11: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/disconnect.cob:15: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/disconnect.cob:34: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/disconnect.cob:35: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/disconnect.cob:36: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/login/login-success.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched login, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/login/login-success.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/login, /w/work/src/cobolcraft/src/packets/clientbound/login/copy, /w/work/src/cobolcraft/src/packets/clientbound/login/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/login/login-success.cob:18: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/login, /w/work/src/cobolcraft/src/packets/clientbound/login/copy, /w/work/src/cobolcraft/src/packets/clientbound/login/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/ack-block-change.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/ack-block-change.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/ack-block-change.cob:16: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/add-player.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/add-player.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/add-player.cob:19: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/block-destruction.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/block-destruction.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/block-destruction.cob:22: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/block-entity-data.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "ackets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/block-entity-data.cob:12: cobfront: copybook DD-CALLBACKS not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/block-entity-data.cob:13: cobfront: copybook DD-NBT-ENCODER not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/block-entity-data.cob:22: cobfront: copybook DD-BLOCK-ENTITY not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/block-entity-data.cob:25: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/block-update.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/block-update.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/block-update.cob:20: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/bundle-delimiter.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/bundle-delimiter.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/bundle-delimiter.cob:13: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/chunkdata.cob",
+   "generated": false,
+   "ok": false,
+   "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "log": " -I; /w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:31: cobfront: copybook DD-NBT-ENCODER not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:50: cobfront: copybook DD-BLOCK-ENTITY not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:53: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:224: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:225: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:261: cobfront: expected END-PERFORM, found 'B-OR'; /w/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:268: cobfront: expected a statement, found 'END-PERFORM'\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/commands.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/commands.cob:7: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/commands.cob:13: cobfront: copybook DD-COMMAND-NODES not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/commands.cob:23: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/debug-sample.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:23: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:17: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:18: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:19: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:20: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-animation.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/entity-animation.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/entity-animation.cob:18: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-event.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/entity-event.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/entity-event.cob:18: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-position-sync.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/entity-position-sync.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/entity-position-sync.cob:28: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-sound.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/entity-sound.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/entity-sound.cob:22: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/entity-sound.cob:14: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/game-event.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/game-event.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/game-event.cob:17: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/keepalive.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/keepalive.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/keepalive.cob:16: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/keepalive.cob:13: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/login-play.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/login-play.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/login-play.cob:24: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/open-screen.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/open-screen.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/open-screen.cob:12: cobfront: copybook DD-NBT-ENCODER not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/open-screen.cob:21: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/open-sign-editor.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/open-sign-editor.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/open-sign-editor.cob:19: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/player-abilities.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/player-abilities.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/player-abilities.cob:21: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/player-chat.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/player-chat.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/player-chat.cob:22: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/player-chat.cob:8: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/remove-entity.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/remove-entity.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/remove-entity.cob:18: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/remove-player.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/remove-player.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/remove-player.cob:18: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/respawn.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/respawn.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/respawn.cob:20: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-center-chunk.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-center-chunk.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-center-chunk.cob:17: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-container-content.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-container-content.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-container-content.cob:19: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-container-content.cob:21: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-container-content.cob:24: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-entity-metadata.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-entity-metadata.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-entity-metadata.cob:20: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-equipment.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-equipment.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-equipment.cob:16: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-equipment.cob:19: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-experience.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-experience.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-experience.cob:19: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-head-rotation.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-head-rotation.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-head-rotation.cob:17: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-health.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-health.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-health.cob:18: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-held-item.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-held-item.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-held-item.cob:15: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/set-player-position.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/set-player-position.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/set-player-position.cob:27: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/spawn-entity.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/spawn-entity.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/spawn-entity.cob:30: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/system-chat.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/system-chat.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/system-chat.cob:20: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/take-item-entity.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/take-item-entity.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/take-item-entity.cob:17: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/update-time.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/update-time.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/update-time.cob:17: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/update-time.cob:13: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/src/packets/clientbound/play/update-time.cob:14: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/packets/clientbound/play/world-event.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/play/world-event.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/play/world-event.cob:21: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/play, /w/work/src/cobolcraft/src/packets/clientbound/play/copy, /w/work/src/cobolcraft/src/packets/clientbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/plugin-message.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched clientbound, copy, copylib)",
+   "log": "entbound/plugin-message.cob:7: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/plugin-message.cob:9: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/plugin-message.cob:13: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/plugin-message.cob:28: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/plugin-message.cob:29: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound, /w/work/src/cobolcraft/src/packets/clientbound/copy, /w/work/src/cobolcraft/src/packets/clientbound/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/clientbound/status/ping-response.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched status, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/status/ping-response.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/status, /w/work/src/cobolcraft/src/packets/clientbound/status/copy, /w/work/src/cobolcraft/src/packets/clientbound/status/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/status/ping-response.cob:16: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/status, /w/work/src/cobolcraft/src/packets/clientbound/status/copy, /w/work/src/cobolcraft/src/packets/clientbound/status/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/status/ping-response.cob:13: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/packets/clientbound/status/status.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-PACKET not found (searched status, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/clientbound/status/status.cob:6: cobfront: copybook DD-PACKET not found (searched /w/work/src/cobolcraft/src/packets/clientbound/status, /w/work/src/cobolcraft/src/packets/clientbound/status/copy, /w/work/src/cobolcraft/src/packets/clientbound/status/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/status/status.cob:7: cobfront: copybook DD-VERSION not found (searched /w/work/src/cobolcraft/src/packets/clientbound/status, /w/work/src/cobolcraft/src/packets/clientbound/status/copy, /w/work/src/cobolcraft/src/packets/clientbound/status/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/status/status.cob:28: cobfront: copybook PROC-PACKET-INIT not found (searched /w/work/src/cobolcraft/src/packets/clientbound/status, /w/work/src/cobolcraft/src/packets/clientbound/status/copy, /w/work/src/cobolcraft/src/packets/clientbound/status/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/clientbound/status/status.cob:8: cobfront: expected a literal in VALUE, found 'GAME-VERSION-STRING'; /w/work/src/cobolcraft/src/packets/clientbound/status/status.cob:9: cobfront: expected a literal in VALUE, found 'GAME-PROTOCOL-VERSION'\n"
+  },
+  {
+   "file": "src/packets/serverbound/configuration/client-information.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched configuration, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/configuration/client-information.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/configuration, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copy, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/configuration/finish-configuration.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched configuration, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/configuration/finish-configuration.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/configuration, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copy, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/configuration/finish-configuration.cob:7: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/configuration, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copy, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/configuration/finish-configuration.cob:8: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/configuration, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copy, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/configuration/finish-configuration.cob:9: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/configuration, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copy, /w/work/src/cobolcraft/src/packets/serverbound/configuration/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/handshake/intention.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched handshake, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/handshake/intention.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/handshake, /w/work/src/cobolcraft/src/packets/serverbound/handshake/copy, /w/work/src/cobolcraft/src/packets/serverbound/handshake/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/handshake/intention.cob:7: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/handshake, /w/work/src/cobolcraft/src/packets/serverbound/handshake/copy, /w/work/src/cobolcraft/src/packets/serverbound/handshake/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/login/hello.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched login, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/login/hello.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/login, /w/work/src/cobolcraft/src/packets/serverbound/login/copy, /w/work/src/cobolcraft/src/packets/serverbound/login/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/login/hello.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/login, /w/work/src/cobolcraft/src/packets/serverbound/login/copy, /w/work/src/cobolcraft/src/packets/serverbound/login/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/login/hello.cob:8: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/login, /w/work/src/cobolcraft/src/packets/serverbound/login/copy, /w/work/src/cobolcraft/src/packets/serverbound/login/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/login/hello.cob:9: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/login, /w/work/src/cobolcraft/src/packets/serverbound/login/copy, /w/work/src/cobolcraft/src/packets/serverbound/login/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/login/login-acknowledged.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched login, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/login/login-acknowledged.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/login, /w/work/src/cobolcraft/src/packets/serverbound/login/copy, /w/work/src/cobolcraft/src/packets/serverbound/login/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/login/login-acknowledged.cob:7: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/login, /w/work/src/cobolcraft/src/packets/serverbound/login/copy, /w/work/src/cobolcraft/src/packets/serverbound/login/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/accept-teleport.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/accept-teleport.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/chat-command.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/chat-command.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/chat.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "erbound/play/chat.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/chat.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/chat.cob:8: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/chat.cob:9: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/chat.cob:14: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/src/packets/serverbound/play/chat.cob:15: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/client-command.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/client-command.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/client-command.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/container-click.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/container-click.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/container-click.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/container-click.cob:23: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/container-close.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/container-close.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/container-close.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/debug-subscription.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/debug-subscription.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/keepalive.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/keepalive.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-pos-rot.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/move-player-pos-rot.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/move-player-pos-rot.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-pos.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/move-player-pos.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/move-player-pos.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-rot.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/move-player-rot.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/move-player-rot.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-status.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/move-player-status.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/move-player-status.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/pick-block.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/pick-block.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/pick-block.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/player-abilities.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/player-abilities.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/player-abilities.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/player-action.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "olcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:8: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:9: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/player-action.cob:29: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/player-command.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/player-command.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/player-command.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/set-carried-item.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/set-carried-item.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/set-carried-item.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/set-creative-slot.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/set-creative-slot.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/set-creative-slot.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/set-creative-slot.cob:11: cobfront: copybook DD-INVENTORY-SLOT not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/sign-update.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/sign-update.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/sign-update.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/sign-update.cob:18: cobfront: copybook DD-SIGN-LINES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/swing.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/swing.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/swing.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/swing.cob:8: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/swing.cob:9: cobfront: copybook DD-CLIENT-STATES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/use-item-on.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/use-item-on.cob:7: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/use-item-on.cob:8: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/play/use-item.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched play, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/play/use-item.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/play/use-item.cob:7: cobfront: copybook DD-PLAYERS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/play, /w/work/src/cobolcraft/src/packets/serverbound/play/copy, /w/work/src/cobolcraft/src/packets/serverbound/play/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/packets/serverbound/status/ping-request.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched status, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/status/ping-request.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/status, /w/work/src/cobolcraft/src/packets/serverbound/status/copy, /w/work/src/cobolcraft/src/packets/serverbound/status/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/status/ping-request.cob:7: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/status, /w/work/src/cobolcraft/src/packets/serverbound/status/copy, /w/work/src/cobolcraft/src/packets/serverbound/status/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/status/ping-request.cob:8: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/packets/serverbound/status/status-request.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-CLIENTS not found (searched status, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/packets/serverbound/status/status-request.cob:6: cobfront: copybook DD-CLIENTS not found (searched /w/work/src/cobolcraft/src/packets/serverbound/status, /w/work/src/cobolcraft/src/packets/serverbound/status/copy, /w/work/src/cobolcraft/src/packets/serverbound/status/copylib); add its directory with -I; /w/work/src/cobolcraft/src/packets/serverbound/status/status-request.cob:7: cobfront: copybook DD-SERVER-PROPERTIES not found (searched /w/work/src/cobolcraft/src/packets/serverbound/status, /w/work/src/cobolcraft/src/packets/serverbound/status/copy, /w/work/src/cobolcraft/src/packets/serverbound/status/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "src/parsers/recipe/result.cob",
+   "generated": false,
+   "ok": false,
+   "error": "LINKAGE SECTION is not supported",
+   "log": "error: line 13: LINKAGE SECTION is not supported\n"
+  },
+  {
+   "file": "src/parsers/recipe/shaped.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-RECIPES not found (searched recipe, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/parsers/recipe/shaped.cob:8: cobfront: copybook DD-RECIPES not found (searched /w/work/src/cobolcraft/src/parsers/recipe, /w/work/src/cobolcraft/src/parsers/recipe/copy, /w/work/src/cobolcraft/src/parsers/recipe/copylib); add its directory with -I; /w/work/src/cobolcraft/src/parsers/recipe/shaped.cob:9: cobfront: copybook DD-TAGS not found (searched /w/work/src/cobolcraft/src/parsers/recipe, /w/work/src/cobolcraft/src/parsers/recipe/copy, /w/work/src/cobolcraft/src/parsers/recipe/copylib); add its directory with -I; /w/work/src/cobolcraft/src/parsers/recipe/shaped.cob:39: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'; /w/work/src/cobolcraft/src/parsers/recipe/shaped.cob:47: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n"
+  },
+  {
+   "file": "src/parsers/recipe/shapeless.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-RECIPES not found (searched recipe, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/src/parsers/recipe/shapeless.cob:8: cobfront: copybook DD-RECIPES not found (searched /w/work/src/cobolcraft/src/parsers/recipe, /w/work/src/cobolcraft/src/parsers/recipe/copy, /w/work/src/cobolcraft/src/parsers/recipe/copylib); add its directory with -I; /w/work/src/cobolcraft/src/parsers/recipe/shapeless.cob:9: cobfront: copybook DD-TAGS not found (searched /w/work/src/cobolcraft/src/parsers/recipe, /w/work/src/cobolcraft/src/parsers/recipe/copy, /w/work/src/cobolcraft/src/parsers/recipe/copylib); add its directory with -I; /w/work/src/cobolcraft/src/parsers/recipe/shapeless.cob:32: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n"
+  },
+  {
+   "file": "src/physics.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
+   "log": "error: /w/work/src/cobolcraft/src/physics.cob:9: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+  },
+  {
+   "file": "src/players/player-io.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
+   "log": "error: /w/work/src/cobolcraft/src/players/player-io.cob:9: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+  },
+  {
+   "file": "src/players/players.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
+   "log": "error: /w/work/src/cobolcraft/src/players/players.cob:9: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+  },
+  {
+   "file": "src/region.cob",
+   "generated": false,
+   "ok": false,
+   "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "log": "error: /w/work/src/cobolcraft/src/region.cob:185: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n"
+  },
+  {
+   "file": "src/registries.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/server-properties.cob",
+   "generated": false,
+   "ok": false,
+   "error": "SERVERPROPERTIES-READ: statement Initialize is not supported yet",
+   "log": "error: SERVERPROPERTIES-READ: statement Initialize is not supported yet\n"
+  },
+  {
+   "file": "src/server.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/server.cob:17: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/util/chat.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/util/chat.cob:23: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/util/coordinates.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/whitelist.cob",
+   "generated": false,
+   "ok": false,
+   "error": "expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'",
+   "log": "error: /w/work/src/cobolcraft/src/whitelist.cob:8: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n"
+  },
+  {
+   "file": "src/world/blocks.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/world/blocks.cob:6: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/world/chunk-io.cob",
+   "generated": false,
+   "ok": false,
+   "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "log": "error: /w/work/src/cobolcraft/src/world/chunk-io.cob:871: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n"
+  },
+  {
+   "file": "src/world/chunks.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/world/chunks.cob:6: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/world/entities.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/world/entities.cob:6: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/world/level.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/src/world/level.cob:6: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "src/world/world.cob",
+   "generated": false,
+   "ok": false,
+   "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
+   "log": "error: /w/work/src/cobolcraft/src/world/world.cob:188: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n"
+  },
+  {
+   "file": "codegen/codegen.cob",
+   "generated": false,
+   "ok": false,
+   "error": "PROCEDURE DIVISION USING is not supported (cobol2rust builds main programs)",
+   "log": "error: line 10: PROCEDURE DIVISION USING is not supported (cobol2rust builds main programs)\n"
+  },
+  {
+   "file": "codegen/common/data.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/optimizer.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook PROC-SKIP-WHITESPACE not found (searched common, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/codegen/common/optimizer.cob:119: cobfront: copybook PROC-SKIP-WHITESPACE not found (searched /w/work/src/cobolcraft/codegen/common, /w/work/src/cobolcraft/codegen/common/copy, /w/work/src/cobolcraft/codegen/common/copylib); add its directory with -I; /w/work/src/cobolcraft/codegen/common/optimizer.cob:44: cobfront: expected an OCCURS count, found 'UNBOUNDED'; /w/work/src/cobolcraft/codegen/common/optimizer.cob:51: cobfront: expected a statement, found 'CHARACTERS'\n"
+  },
+  {
+   "file": "codegen/common/output.cob",
+   "generated": false,
+   "ok": false,
+   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
+   "log": "error: /w/work/src/cobolcraft/codegen/common/output.cob:28: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "codegen/common/templates.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/util.cob",
+   "generated": false,
+   "ok": false,
+   "error": "CODEGEN-PROGRAMID: statement Initialize is not supported yet",
+   "log": "error: CODEGEN-PROGRAMID: statement Initialize is not supported yet\n"
+  },
+  {
+   "file": "codegen/data/registries.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook DD-REGISTRIES not found (searched data, copy, copylib)",
+   "log": "error: /w/work/src/cobolcraft/codegen/data/registries.cob:8: cobfront: copybook DD-REGISTRIES not found (searched /w/work/src/cobolcraft/codegen/data, /w/work/src/cobolcraft/codegen/data/copy, /w/work/src/cobolcraft/codegen/data/copylib); add its directory with -I; /w/work/src/cobolcraft/codegen/data/registries.cob:47: cobfront: copybook ASSERT not found (searched /w/work/src/cobolcraft/codegen/data, /w/work/src/cobolcraft/codegen/data/copy, /w/work/src/cobolcraft/codegen/data/copylib); add its directory with -I; /w/work/src/cobolcraft/codegen/data/registries.cob:51: cobfront: copybook ASSERT not found (searched /w/work/src/cobolcraft/codegen/data, /w/work/src/cobolcraft/codegen/data/copy, /w/work/src/cobolcraft/codegen/data/copylib); add its directory with -I; /w/work/src/cobolcraft/codegen/data/registries.cob:145: cobfront: copybook ASSERT not found (searched /w/work/src/cobolcraft/codegen/data, /w/work/src/cobolcraft/codegen/data/copy, /w/work/src/cobolcraft/codegen/data/copylib); add its directory with -I; /w/work/src/cobolcraft/codegen/data/registries.cob:152: cobfront: copybook ASSERT not found (searched /w/work/src/cobolcraft/codegen/data, /w/work/src/cobolcraft/codegen/data/copy, /w/work/src/cobolcraft/codegen/data/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "codegen/generators/blocks_loot_table.cob",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE Pointer is not supported yet (REPLACE-PTR)",
+   "log": "error: USAGE Pointer is not supported yet (REPLACE-PTR)\n"
+  },
+  {
+   "file": "codegen/generators/items.cob",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE Pointer is not supported yet (REPLACE-PTR)",
+   "log": "error: USAGE Pointer is not supported yet (REPLACE-PTR)\n"
+  },
+  {
+   "file": "codegen/generators/packets.cob",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE Pointer is not supported yet (REPLACE-PTR)",
+   "log": "error: USAGE Pointer is not supported yet (REPLACE-PTR)\n"
+  },
+  {
+   "file": "codegen/generators/registries.cob",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE Pointer is not supported yet (REPLACE-PTR)",
+   "log": "error: USAGE Pointer is not supported yet (REPLACE-PTR)\n"
+  },
+  {
+   "file": "tests/cpp.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched tests, copy, copylib)",
+   "log": "hed /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/cpp.test.cob:123: cobfront: copybook TEST-UNIT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/cpp.test.cob:125: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/cpp.test.cob:131: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/cpp.test.cob:151: cobfront: copybook TEST-UNIT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/cpp.test.cob:153: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/cpp.test.cob:159: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "tests/encoding/decode.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched encoding, copy, copylib)",
+   "log": "ot found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/decode.test.cob:560: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/decode.test.cob:565: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/decode.test.cob:567: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/decode.test.cob:572: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/decode.test.cob:301: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/tests/encoding/decode.test.cob:336: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "tests/encoding/encode.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched encoding, copy, copylib)",
+   "log": "ot found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/encode.test.cob:629: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/encode.test.cob:637: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/encode.test.cob:639: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/encode.test.cob:647: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/encode.test.cob:271: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry; /w/work/src/cobolcraft/tests/encoding/encode.test.cob:312: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "tests/encoding/json-encode.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched encoding, copy, copylib)",
+   "log": "th -I; /w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:215: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:217: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:222: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:224: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:229: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-encode.test.cob:205: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "tests/encoding/json-parse.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched encoding, copy, copylib)",
+   "log": "obolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-parse.test.cob:630: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-parse.test.cob:632: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-parse.test.cob:637: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-parse.test.cob:639: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/json-parse.test.cob:644: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "tests/encoding/nbt-decode.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched encoding, copy, copylib)",
+   "log": " with -I; /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:593: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:605: cobfront: copybook DD-NBT-DECODER not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:610: cobfront: copybook TEST-UNIT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:612: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:618: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:166: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "tests/encoding/nbt-encode.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched encoding, copy, copylib)",
+   "log": " with -I; /w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:519: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:531: cobfront: copybook DD-NBT-ENCODER not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:536: cobfront: copybook TEST-UNIT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:538: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:544: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:131: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+  },
+  {
+   "file": "tests/encoding/strings.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched encoding, copy, copylib)",
+   "log": "arched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/strings.test.cob:34: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/strings.test.cob:36: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/strings.test.cob:39: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/strings.test.cob:41: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/strings.test.cob:44: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "tests/encoding/uuid.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched encoding, copy, copylib)",
+   "log": "E not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/uuid.test.cob:57: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/uuid.test.cob:59: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/uuid.test.cob:62: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/uuid.test.cob:64: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/encoding/uuid.test.cob:67: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests/encoding, /w/work/src/cobolcraft/tests/encoding/copy, /w/work/src/cobolcraft/tests/encoding/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "tests/region.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched tests, copy, copylib)",
+   "log": "lib); add its directory with -I; /w/work/src/cobolcraft/tests/region.test.cob:44: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/region.test.cob:50: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/region.test.cob:52: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/region.test.cob:58: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/region.test.cob:61: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/region.test.cob:66: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/region.test.cob:25: cobfront: MOVE needs a receiving item\n"
+  },
+  {
+   "file": "tests/server-properties.test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "copybook TEST-SUITE not found (searched tests, copy, copylib)",
+   "log": "craft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/server-properties.test.cob:113: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/server-properties.test.cob:119: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/server-properties.test.cob:121: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/server-properties.test.cob:127: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/server-properties.test.cob:129: cobfront: copybook TEST-CASE not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I; /w/work/src/cobolcraft/tests/server-properties.test.cob:135: cobfront: copybook TEST-ASSERT not found (searched /w/work/src/cobolcraft/tests, /w/work/src/cobolcraft/tests/copy, /w/work/src/cobolcraft/tests/copylib); add its directory with -I\n"
+  },
+  {
+   "file": "tests/test.cob",
+   "generated": false,
+   "ok": false,
+   "error": "TESTMAIN: statement Initialize is not supported yet",
+   "log": "error: TESTMAIN: statement Initialize is not supported yet\n"
+  }
+ ]
+}

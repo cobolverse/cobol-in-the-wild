@@ -1,0 +1,3 @@
+#!/bin/sh
+. "$(dirname "$0")/../pins.sh"
+echo "cobol2rust $COBOL2RUST_REV"

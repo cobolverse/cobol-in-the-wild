@@ -1,0 +1,905 @@
+{
+ "project": "CobolCraft",
+ "project_commit": "e8c420df7a901b51b10c70bc08b56af7310d00f2",
+ "compiler": "GnuCOBOL 3.2",
+ "compiler_id": "gnucobol-32",
+ "compiler_version": "cobc (GnuCOBOL) 3.2.0",
+ "input": "raw",
+ "files": 178,
+ "ok": 178,
+ "generated_included": false,
+ "seconds": 12.2,
+ "blockers": [],
+ "rows": [
+  {
+   "file": "src/blockentities/sign.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/air.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/bed.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/crafting_table.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/door.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/generic.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/lava.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/sign.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/slab.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/tall_grass.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/torch.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/trapdoor.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/blocks/water.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/callbacks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/client-chunks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/gamemode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/help.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/kill.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/save.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/say.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/stop.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/time.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/commands/whitelist.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/components.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/datapack.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/decode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/encode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/json-encode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/json-parse.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/nbt-decode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/nbt-encode.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/strings.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/encoding/uuid.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/entities/base.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/entities/generic.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/entities/item.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/files.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/inventory/inventory.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/inventory/window-crafting.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/inventory/window-player.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/bed.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/blocks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/bucket.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/button.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/common.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/door.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/lava-bucket.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/rotated-pillar.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/sign.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/slab.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/stairs.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/torch.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/trapdoor.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/items/water-bucket.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/loot-tables.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/main.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/configuration/feature-flags.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/configuration/finish-configuration.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/configuration/known-packs.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/configuration/registry.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/configuration/update-tags.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/disconnect.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/login/login-success.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/ack-block-change.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/add-player.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/block-destruction.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/block-entity-data.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/block-update.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/bundle-delimiter.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/chunkdata.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/commands.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/debug-sample.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-animation.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-event.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-position-sync.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/entity-sound.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/game-event.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/keepalive.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/login-play.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/open-screen.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/open-sign-editor.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/player-abilities.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/player-chat.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/remove-entity.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/remove-player.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/respawn.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-center-chunk.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-container-content.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-entity-metadata.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-equipment.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-experience.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-head-rotation.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-health.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-held-item.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/set-player-position.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/spawn-entity.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/system-chat.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/take-item-entity.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/update-time.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/play/world-event.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/plugin-message.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/status/ping-response.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/clientbound/status/status.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/configuration/client-information.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/configuration/finish-configuration.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/handshake/intention.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/login/hello.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/login/login-acknowledged.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/accept-teleport.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/chat-command.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/chat.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/client-command.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/container-click.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/container-close.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/debug-subscription.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/keepalive.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-pos-rot.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-pos.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-rot.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/move-player-status.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/pick-block.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/player-abilities.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/player-action.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/player-command.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/set-carried-item.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/set-creative-slot.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/sign-update.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/swing.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/use-item-on.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/play/use-item.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/status/ping-request.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/packets/serverbound/status/status-request.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/parsers/recipe/result.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/parsers/recipe/shaped.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/parsers/recipe/shapeless.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/physics.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/players/player-io.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/players/players.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/region.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/registries.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/server-properties.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/server.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/util/chat.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/util/coordinates.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/whitelist.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/blocks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/chunk-io.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/chunks.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/entities.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/level.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "src/world/world.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/codegen.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/data.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/optimizer.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/output.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/templates.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/common/util.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/data/registries.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/generators/blocks_loot_table.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/generators/items.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/generators/packets.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "codegen/generators/registries.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/cpp.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/decode.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/encode.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/json-encode.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/json-parse.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/nbt-decode.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/nbt-encode.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/strings.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/encoding/uuid.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/region.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/server-properties.test.cob",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "tests/test.cob",
+   "generated": false,
+   "ok": true
+  }
+ ]
+}

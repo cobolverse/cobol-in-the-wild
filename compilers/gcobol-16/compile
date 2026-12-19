@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+. "$(dirname "$0")/../common.sh"
+args=(-c "-f${WILD_FORMAT:-fixed}-form")
+[ -n "${WILD_DIALECT:-}" ] && args+=(-dialect "$WILD_DIALECT")
+for d in "${INCS[@]}"; do args+=(-I "$d"); done
+for d in "${DEFS[@]}"; do args+=("-D$d"); done
+exec "${GCOBOL:-gcobol-16}" "${args[@]}" "${FLAGS[@]}" -o "$OUT/$BASE.o" "$SRC"

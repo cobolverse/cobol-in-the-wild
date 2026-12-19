@@ -1,0 +1,39 @@
+# CobolCraft: a Minecraft 1.21.4 server written in GnuCOBOL.
+# Used unmodified, at the commit below, under its MIT license
+# (https://github.com/meyfa/CobolCraft/blob/main/LICENSE).
+
+name = "CobolCraft"
+repo = "https://github.com/meyfa/CobolCraft"
+commit = "e8c420df7a901b51b10c70bc08b56af7310d00f2"
+license = "MIT"
+format = "free"
+
+# What gets compiled, one file at a time, by every compiler.
+# templates are fragments that codegen pastes into generated programs.
+sources = ["src/**/*.cob", "codegen/**/*.cob", "tests/**/*.cob"]
+exclude = ["codegen/templates/**"]
+copybook_dirs = ["src/_copybooks/*", "codegen/_copybooks", "tests/_copybooks"]
+defines = { GCVERSION = "32" }
+dialect = "gnu"
+
+# Extra flags per compiler, on top of what its adapter always passes.
+# CobolCraft's Makefile builds with these GnuCOBOL flags. gcobol 16 reads
+# GnuCOBOL code with -dialect gnu, but still refuses literals passed
+# BY REFERENCE unless told not to.
+[flags]
+gnucobol-32 = "-fnotrunc -fstatic-call -Werror=typing"
+gcobol-16 = "-Wno-call-literal"
+
+# Runs once, with GnuCOBOL 3.2, before any compiler is tried. CobolCraft's
+# code generator reads Mojang's server.jar reports (Java 21) and writes
+# out/generated/*.cob, which every compiler then gets as more sources.
+[prepare]
+hosts = ["piston-data.mojang.com"]
+run = 'make -j"$(nproc)" GCVERSION=32 codegen'
+generated = ["out/generated/**/*.cob"]
+
+# The project's own full build and unit tests, with the compiler it was
+# written for. Proves the pinned commit is good before blaming a compiler.
+[reference]
+compiler = "gnucobol-32"
+run = 'make -j"$(nproc)" GCVERSION=32 cobolcraft test'

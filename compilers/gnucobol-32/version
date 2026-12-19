@@ -1,0 +1,2 @@
+#!/bin/sh
+"${COBC:-cobc}" --version | head -n1

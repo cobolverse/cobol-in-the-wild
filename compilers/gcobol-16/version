@@ -1,0 +1,2 @@
+#!/bin/sh
+"${GCOBOL:-gcobol-16}" --version | head -n1

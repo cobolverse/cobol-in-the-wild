@@ -1,0 +1,5 @@
+/work/
+/.tools/
+/.tools-pr/
+__pycache__/
+results/*/*@*.json
