@@ -6,8 +6,8 @@ stops it.
 
 | Compiler | What it is |
 |---|---|
-| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | the reference: COBOL to C, Ubuntu 26.04's `gnucobol3` |
-| [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | GCC's COBOL front end, Ubuntu 26.04's `gcobol-16` |
+| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | the reference: COBOL to C, Ubuntu 26.10's `gnucobol3` |
+| [gcobol 16.2](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | GCC's COBOL front end, Ubuntu 26.10's `gcobol-16` |
 | [ferrobol](https://github.com/iladin/ferrobol) | COBOL to bytecode and native code, in Rust, on cobfront |
 | [ourobol](https://github.com/iladin/ourobol) | the self-hosting COBOL-to-C compiler written in COBOL |
 | [cobol2rust](https://github.com/iladin/cobol2rust) | COBOL to Rust, one Python file, on cobfront |
@@ -81,16 +81,15 @@ Its own build and tests with GnuCOBOL 3.2: **pass**.
 and the project's own build (code generation from Mojang's `server.jar`,
 the server binary, its unit tests) passes in CI's `prepare` job.
 
-- **gcobol 16** reads it with `-dialect gnu -Wno-call-literal`, plus the
+- **gcobol 16.2** reads it with `-dialect gnu -Wno-call-literal`, plus the
   `STORED-CHAR-LENGTH` function that gcobol ships for GnuCOBOL code (GCC's
-  `gcobc` wrapper adds it; Ubuntu's `gcobc-16` snapshot looks for it in the
-  wrong directory, so the adapter adds it by hand). What is left:
-  bitwise `B-AND`/`B-OR`/`B-SHIFT-L`/`B-SHIFT-R` (still commented out in
-  GCC trunk's scanner), hexadecimal numeric literals `H'05'`, `LOCATION` as
-  a data name (reserved in gcobol), `PROCEDURE DIVISION CHAINING`, `MOVE`
-  from an index, and an internal compiler error on
-  `PERFORM item(subscript) TIMES ... END-PERFORM`, already rewritten in GCC
-  trunk (Ubuntu's `gcobol-16` is a March 2026 snapshot).
+  `gcobc` wrapper adds it; Ubuntu's `gcobc-16` looks for it in a directory
+  the package doesn't install, so the adapter adds it by hand). What is
+  left: bitwise `B-AND`/`B-OR`/`B-SHIFT-L`/`B-SHIFT-R` (still commented out
+  in GCC trunk's scanner), hexadecimal numeric literals `H'05'`, `LOCATION`
+  as a data name (reserved in gcobol), `PROCEDURE DIVISION CHAINING` and
+  `MOVE` from an index. The March 2026 snapshot in Ubuntu 26.04 also
+  crashed on `PERFORM item(subscript) TIMES ... END-PERFORM`; 16.2 doesn't.
 - **ferrobol** and **cobol2rust** read through cobfront. Its first gap now
   is `OCCURS` with a level-78 constant as the count (`OCCURS
   CHUNK-QUEUE-LENGTH TIMES`). Then ferrobol's own: `FUNCTION TRIM` outside
@@ -103,8 +102,9 @@ the server binary, its unit tests) passes in CI's `prepare` job.
   level 78, `LINKAGE SECTION`, `PROGRAM-POINTER`, `EXTERNAL`, `GLOBAL`.
 
 **cobol-web-app** (GnuCOBOL, free format, one file). GnuCOBOL builds it
-with the README's own command. gcobol 16 hits an internal compiler error
-on a level-01 `REDEFINES ... OCCURS` table under `-dialect gnu`.
+with the README's own command. gcobol 16.2 hits an internal compiler
+error on a level-01 `REDEFINES ... OCCURS` table under `-dialect gnu`
+(gone in GCC trunk, which then stops at `PERFORM FOREVER` and `LOCATION`).
 
 **AWS CardDemo, batch programs** (IBM Enterprise COBOL, fixed format). The
 CICS transactions (`CO*`) are left out. Two programs refer to a field that
@@ -114,7 +114,7 @@ statement inside a paragraph, where IBM accepts it. ourobol stops at
 `ASSIGN TO ddname`: mainframe code names files by DD name, not a literal.
 
 **COBOL Programming Course labs** (IBM Enterprise COBOL, fixed format).
-gcobol 16 compiles every lab. GnuCOBOL 3.2 rejects 14 of them, even with
+gcobol 16.2 compiles every lab. GnuCOBOL 3.2 rejects 14 of them, even with
 `-std=ibm`: `PROGRAM-ID. CBL0001` has no period, which IBM's compiler
 tolerates. cobfront stops on the same line, so ferrobol and cobol2rust
 match GnuCOBOL there.

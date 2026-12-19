@@ -32,7 +32,7 @@ jobs:
   prepare:
     needs: plan
     runs-on: ubuntu-latest
-    container: ubuntu:26.04
+    container: ubuntu:26.10
     strategy:
       fail-fast: false
       matrix:
@@ -65,7 +65,7 @@ jobs:
     needs: [plan, prepare]
     if: always() && needs.plan.result == 'success'
     runs-on: ubuntu-latest
-    container: ubuntu:26.04
+    container: ubuntu:26.10
     strategy:
       fail-fast: false
       matrix:

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # compilers/install.sh ID...  - fetch and build Daniel's compilers at their
 # pinned commits into $WILD_TOOLS (default .tools/). GnuCOBOL 3.2 and
-# gcobol 16 come from Ubuntu 26.04 packages (see docker/Dockerfile).
+# gcobol 16.2 come from Ubuntu 26.10 packages (see docker/Dockerfile).
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 . "$here/pins.sh"
