@@ -83,13 +83,18 @@ jobs:
           path: work/src/${{ matrix.project }}
       - name: Compile every source file
         run: python3 harness/wild.py run ${{ matrix.project }} ${{ matrix.compiler }}
-      - name: Check the reflow ourobol reads (GnuCOBOL must take every expanded file)
+      - name: Check the reflow ourobol reads
         if: matrix.compiler == 'gnucobol-32'
         env:
           WILD_INPUT: expanded
         run: |
           python3 harness/wild.py run ${{ matrix.project }} gnucobol-32 | tail -n 1
-          python3 -c 'import json,sys; r=json.load(open(sys.argv[1])); sys.exit(r["ok"] != r["files"])' \
+          # every file GnuCOBOL takes as written must still compile reflowed
+          python3 -c 'import json,sys
+          raw, exp = (json.load(open(f))["rows"] for f in sys.argv[1:])
+          lost = {r["file"] for r in raw if r["ok"]} - {r["file"] for r in exp if r["ok"]}
+          print("reflow lost:", sorted(lost) or "nothing"); sys.exit(bool(lost))' \
+            "results/${{ matrix.project }}/gnucobol-32.json" \
             "results/${{ matrix.project }}/gnucobol-32@expanded.json"
       - uses: actions/upload-artifact@v4
         with:
