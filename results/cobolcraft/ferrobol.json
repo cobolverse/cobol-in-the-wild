@@ -3,22 +3,17 @@
  "project_commit": "e8c420df7a901b51b10c70bc08b56af7310d00f2",
  "compiler": "ferrobol",
  "compiler_id": "ferrobol",
- "compiler_version": "ferrobol 298adfb709d49cf76d8e071d304feb885d71c5fb",
+ "compiler_version": "ferrobol ddfa03a546f2e6d39160aa4be664144cd2d99325",
  "input": "raw",
  "files": 182,
  "ok": 0,
  "generated_included": true,
- "seconds": 4.3,
+ "seconds": 5.3,
  "blockers": [
   {
-   "kind": "unexpected '\u2026' in a data description entry",
-   "files": 55,
-   "example": "unexpected 'BINARY-LONG-LONG' in a data description entry"
-  },
-  {
    "kind": "expected an OCCURS count, found '\u2026'",
-   "files": 42,
-   "example": "expected an OCCURS count, found 'PLAYER-CAPACITY'"
+   "files": 83,
+   "example": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'"
   },
   {
    "kind": "FUNCTION TRIM is only supported inside COMPUTE expressions",
@@ -26,19 +21,29 @@
    "example": "FUNCTION TRIM is only supported inside COMPUTE expressions"
   },
   {
+   "kind": "ANY LENGTH clause on NAME is not supported",
+   "files": 11,
+   "example": "ANY LENGTH clause on LK-BUFFER is not supported"
+  },
+  {
+   "kind": "USAGE Float { word: '\u2026' } of NAME is not supported",
+   "files": 10,
+   "example": "USAGE Float { word: \"FLOAT-LONG\" } of LK-X is not supported"
+  },
+  {
+   "kind": "CALL ... USING takes data names only",
+   "files": 10,
+   "example": "CALL ... USING takes data names only"
+  },
+  {
    "kind": "USAGE Pointer { word: '\u2026' } of NAME is not supported",
    "files": 9,
    "example": "USAGE Pointer { word: \"PROGRAM-POINTER\" } of FACE-PTR is not supported"
   },
   {
-   "kind": "ANY LENGTH clause on NAME is not supported",
-   "files": 9,
-   "example": "ANY LENGTH clause on LK-USERNAME is not supported"
-  },
-  {
-   "kind": "USAGE Float { word: '\u2026' } of NAME is not supported",
-   "files": 9,
-   "example": "USAGE Float { word: \"FLOAT-LONG\" } of LK-X is not supported"
+   "kind": "EXTERNAL clause on NAME is not supported",
+   "files": 8,
+   "example": "EXTERNAL clause on ITEM-CALLBACKS is not supported"
   },
   {
    "kind": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
@@ -46,14 +51,9 @@
    "example": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)"
   },
   {
-   "kind": "EXTERNAL clause on NAME is not supported",
-   "files": 7,
-   "example": "EXTERNAL clause on ITEM-CALLBACKS is not supported"
-  },
-  {
-   "kind": "CALL ... USING takes data names only",
-   "files": 5,
-   "example": "CALL ... USING takes data names only"
+   "kind": "USAGE NAME of NAME is not supported",
+   "files": 4,
+   "example": "USAGE BINARY-DOUBLE of LK-SAMPLE-FULL is not supported"
   },
   {
    "kind": "EXTERNAL clause on REGISTRIES is not supported",
@@ -94,6 +94,11 @@
    "kind": "CALL '\u2026': no such program in this file",
    "files": 1,
    "example": "CALL 'Server': no such program in this file"
+  },
+  {
+   "kind": "USAGE NAME of UINTN is not supported",
+   "files": 1,
+   "example": "USAGE BINARY-DOUBLE of UINT16 is not supported"
   },
   {
    "kind": "PICTURE Z(N)N of NAME is not supported (only N, S, V and X pictures)",
@@ -143,28 +148,28 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/crafting_table.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/door.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/generic.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n"
   },
   {
    "file": "src/blocks/lava.cob",
@@ -178,7 +183,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/slab.cob",
@@ -199,14 +204,14 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/trapdoor.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/water.cob",
@@ -226,8 +231,8 @@
    "file": "src/client-chunks.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "RS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n"
   },
   {
    "file": "src/commands.cob",
@@ -240,8 +245,8 @@
    "file": "src/commands/gamemode.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/commands/help.cob",
@@ -254,8 +259,8 @@
    "file": "src/commands/kill.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/commands/save.cob",
@@ -268,8 +273,8 @@
    "file": "src/commands/say.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/commands/stop.cob",
@@ -282,8 +287,8 @@
    "file": "src/commands/time.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "nt: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/time.cob:47:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/commands/whitelist.cob",
@@ -311,14 +316,14 @@
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "ecode.cob:168:13: error: cobfront: expected a statement, found 'END-IF'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:169:51: error: cobfront: expected a statement, found 'B-OR'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:171:9: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:201:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:206:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:226:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:231:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:251:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:276:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:330:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "ild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:116:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:160:46: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:166:55: error: cobfront: expected END-PERFORM, found 'B-OR'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:168:13: error: cobfront: expected a statement, found 'END-IF'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:169:51: error: cobfront: expected a statement, found 'B-OR'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:171:9: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:201:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:226:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:251:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:276:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n"
   },
   {
    "file": "src/encoding/encode.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "g/encode.cob:189:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:191:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:193:5: error: cobfront: expected a statement, found 'END-EVALUATE'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:208:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:211:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:233:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:236:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:258:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:283:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:348:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:183:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:185:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:187:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:189:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:191:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:193:5: error: cobfront: expected a statement, found 'END-EVALUATE'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:208:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:233:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:258:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:283:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n"
   },
   {
    "file": "src/encoding/json-encode.cob",
@@ -338,15 +343,15 @@
    "file": "src/encoding/nbt-decode.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/nbt-decode.cob:25:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/nbt-decode.cob:44:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/nbt-decode.cob:63:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/nbt-decode.cob:89:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "ANY LENGTH clause on LK-BUFFER is not supported",
+   "log": "parse error: line 10: ANY LENGTH clause on LK-BUFFER is not supported\n"
   },
   {
    "file": "src/encoding/nbt-encode.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/nbt-encode.cob:143:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "ANY LENGTH clause on LK-BUFFER is not supported",
+   "log": "parse error: line 9: ANY LENGTH clause on LK-BUFFER is not supported\n"
   },
   {
    "file": "src/encoding/strings.cob",
@@ -381,7 +386,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": " OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/files.cob",
@@ -394,22 +399,22 @@
    "file": "src/inventory/inventory.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "NARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\n"
   },
   {
    "file": "src/inventory/window-crafting.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/inventory/window-player.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items.cob",
@@ -423,98 +428,98 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:77:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:79:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:81:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:83:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:85:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:77:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:79:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:81:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:83:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:85:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/blocks.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/bucket.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/button.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:83:22: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:85:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:87:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:89:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:91:13: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:83:22: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:85:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:87:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:89:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:91:13: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/common.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/door.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:106:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:108:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:110:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:112:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:114:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:106:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:108:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:110:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:112:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:114:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/lava-bucket.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/rotated-pillar.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/sign.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/slab.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/stairs.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:84:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:86:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:88:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:90:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:92:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:84:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:86:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:88:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:90:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:92:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/torch.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/trapdoor.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:86:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:88:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:90:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:92:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:94:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:86:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:88:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:90:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:92:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:94:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/water-bucket.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/loot-tables.cob",
@@ -535,7 +540,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'",
-   "log": "an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets.cob:229:67: error: cobfront: expected a literal in VALUE, found 'PACKET-DIRECTION-SERVERBOUND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "T-REF-ENTRY-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets.cob:229:67: error: cobfront: expected a literal in VALUE, found 'PACKET-DIRECTION-SERVERBOUND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/clientbound/configuration/feature-flags.cob",
@@ -633,7 +638,7 @@
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:255:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:269:9: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:284:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:224:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:225:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:261:41: error: cobfront: expected END-PERFORM, found 'B-OR'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:268:13: error: cobfront: expected a statement, found 'END-PERFORM'\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:255:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:269:9: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:284:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:261:41: error: cobfront: expected END-PERFORM, found 'B-OR'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:268:13: error: cobfront: expected a statement, found 'END-PERFORM'\n"
   },
   {
    "file": "src/packets/clientbound/play/commands.cob",
@@ -646,8 +651,8 @@
    "file": "src/packets/clientbound/play/debug-sample.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:17:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:18:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:19:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/debug-sample.cob:20:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "USAGE BINARY-DOUBLE of LK-SAMPLE-FULL is not supported",
+   "log": "parse error: line 17: USAGE BINARY-DOUBLE of LK-SAMPLE-FULL is not supported\n"
   },
   {
    "file": "src/packets/clientbound/play/entity-animation.cob",
@@ -674,8 +679,8 @@
    "file": "src/packets/clientbound/play/entity-sound.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/entity-sound.cob:14:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "USAGE Float { word: \"FLOAT-SHORT\" } of TEMP-FLOAT is not supported",
+   "log": "parse error: line 13: USAGE Float { word: \"FLOAT-SHORT\" } of TEMP-FLOAT is not supported\n"
   },
   {
    "file": "src/packets/clientbound/play/game-event.cob",
@@ -688,8 +693,8 @@
    "file": "src/packets/clientbound/play/keepalive.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/keepalive.cob:13:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "USAGE BINARY-DOUBLE of LK-KEEPALIVE-ID is not supported",
+   "log": "parse error: line 13: USAGE BINARY-DOUBLE of LK-KEEPALIVE-ID is not supported\n"
   },
   {
    "file": "src/packets/clientbound/play/login-play.cob",
@@ -723,8 +728,8 @@
    "file": "src/packets/clientbound/play/player-chat.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/player-chat.cob:8:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "USAGE BINARY-DOUBLE of UINT16 is not supported",
+   "log": "parse error: line 8: USAGE BINARY-DOUBLE of UINT16 is not supported\n"
   },
   {
    "file": "src/packets/clientbound/play/remove-entity.cob",
@@ -835,8 +840,8 @@
    "file": "src/packets/clientbound/play/update-time.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/update-time.cob:13:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/update-time.cob:14:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "USAGE BINARY-DOUBLE of LK-WORLD-AGE is not supported",
+   "log": "parse error: line 13: USAGE BINARY-DOUBLE of LK-WORLD-AGE is not supported\n"
   },
   {
    "file": "src/packets/clientbound/play/world-event.cob",
@@ -856,8 +861,8 @@
    "file": "src/packets/clientbound/status/ping-response.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/status/ping-response.cob:13:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "USAGE BINARY-DOUBLE of LK-PING-ID is not supported",
+   "log": "parse error: line 13: USAGE BINARY-DOUBLE of LK-PING-ID is not supported\n"
   },
   {
    "file": "src/packets/clientbound/status/status.cob",
@@ -870,204 +875,204 @@
    "file": "src/packets/serverbound/configuration/client-information.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/configuration/finish-configuration.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/handshake/intention.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/login/hello.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/login/login-acknowledged.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/accept-teleport.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/chat-command.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/chat.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "NARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/serverbound/play/chat.cob:14:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/serverbound/play/chat.cob:15:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/client-command.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/container-click.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/container-close.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/debug-subscription.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/keepalive.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/move-player-pos-rot.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/move-player-pos.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/move-player-rot.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/move-player-status.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/pick-block.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/player-abilities.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/player-action.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/player-command.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/set-carried-item.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/set-creative-slot.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/sign-update.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/swing.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/use-item-on.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/use-item.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": " 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/status/ping-request.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/serverbound/status/ping-request.cob:8:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/status/status-request.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/parsers/recipe/result.cob",
@@ -1095,28 +1100,28 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/players/player-io.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/players/players.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": " OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "cted an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/region.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "l-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:402:61: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:403:61: error: cobfront: expected a statement, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:8:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:18:41: error: cobfront: PICTURE X(REGION-SECTOR-BYTES): bad repetition count '(REGION-SECTOR-BYTES)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:20:38: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-INTS'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:24:32: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:540:61: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:541:61: error: cobfront: expected a statement, found 'B-SHIFT-R'\n"
+   "log": "obol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:24:32: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:402:61: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:403:61: error: cobfront: expected a statement, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:18:41: error: cobfront: PICTURE X(REGION-SECTOR-BYTES): bad repetition count '(REGION-SECTOR-BYTES)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:20:38: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-INTS'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:24:32: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:540:61: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:541:61: error: cobfront: expected a statement, found 'B-SHIFT-R'\n"
   },
   {
    "file": "src/registries.cob",
@@ -1136,15 +1141,15 @@
    "file": "src/server.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "GTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/util/chat.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "GTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/util/coordinates.cob",
@@ -1164,43 +1169,43 @@
    "file": "src/world/blocks.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "RS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:23:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:24:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:26:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:27:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:30:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "error": "expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'",
+   "log": "HUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/world/chunk-io.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "e-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:880:66: error: cobfront: expected END-PERFORM, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:881:69: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:891:17: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:896:9: error: cobfront: expected a statement, found 'END-IF'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:924:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:925:64: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:997:66: error: cobfront: expected END-PERFORM, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:998:69: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:1004:17: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:1009:9: error: cobfront: expected a statement, found 'END-IF'\n"
+   "log": "bol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:658:22: error: cobfront: expected a data name, found 'LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:880:66: error: cobfront: expected END-PERFORM, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:881:69: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:891:17: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:896:9: error: cobfront: expected a statement, found 'END-IF'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:997:66: error: cobfront: expected END-PERFORM, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:998:69: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:1004:17: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:1009:9: error: cobfront: expected a statement, found 'END-IF'\n"
   },
   {
    "file": "src/world/chunks.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "D-WORLD.cpy:7:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:6:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:7:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'",
+   "log": "s/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/world/entities.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "s/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:6:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:7:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'",
+   "log": "LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/world/level.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "lcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/level.cob:184:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:6:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:7:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/level.cob:200:33: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:6:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:7:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n"
+   "error": "expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'",
+   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n"
   },
   {
    "file": "src/world/world.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "rror: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:14:41: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:98:31: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:6:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:7:29: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:212:22: error: cobfront: expected an operand, found '='\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:214:17: error: cobfront: expected END-PERFORM, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:222:13: error: cobfront: expected END-PERFORM, found 'END-EVALUATE'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:223:9: error: cobfront: expected a statement, found 'END-PERFORM'\n"
+   "log": ": error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:98:31: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:212:22: error: cobfront: expected an operand, found '='\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:214:17: error: cobfront: expected END-PERFORM, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:222:13: error: cobfront: expected END-PERFORM, found 'END-EVALUATE'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:223:9: error: cobfront: expected a statement, found 'END-PERFORM'\n"
   },
   {
    "file": "codegen/codegen.cob",
@@ -1227,8 +1232,8 @@
    "file": "codegen/common/output.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/codegen/common/output.cob:28:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/codegen/common/output.cob:87:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/codegen/common/output.cob:88:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/codegen/common/output.cob:89:37: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "EXTERNAL clause on CODEGEN-OUT-DIR is not supported",
+   "log": "parse error: line 7: EXTERNAL clause on CODEGEN-OUT-DIR is not supported\n"
   },
   {
    "file": "codegen/common/templates.cob",
@@ -1290,22 +1295,22 @@
    "file": "tests/encoding/decode.test.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/encoding/decode.test.cob:301:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/encoding/decode.test.cob:336:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "CALL ... USING takes data names only",
+   "log": "parse error: line 2: CALL ... USING takes data names only\n"
   },
   {
    "file": "tests/encoding/encode.test.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/encoding/encode.test.cob:271:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/encoding/encode.test.cob:312:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "CALL ... USING takes data names only",
+   "log": "parse error: line 2: CALL ... USING takes data names only\n"
   },
   {
    "file": "tests/encoding/json-encode.test.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/encoding/json-encode.test.cob:205:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "CALL ... USING takes data names only",
+   "log": "parse error: line 2: CALL ... USING takes data names only\n"
   },
   {
    "file": "tests/encoding/json-parse.test.cob",
@@ -1318,15 +1323,15 @@
    "file": "tests/encoding/nbt-decode.test.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/encoding/nbt-decode.test.cob:166:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "CALL ... USING takes data names only",
+   "log": "parse error: line 2: CALL ... USING takes data names only\n"
   },
   {
    "file": "tests/encoding/nbt-encode.test.cob",
    "generated": false,
    "ok": false,
-   "error": "unexpected 'BINARY-LONG-LONG' in a data description entry",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/encoding/nbt-encode.test.cob:131:25: error: cobfront: unexpected 'BINARY-LONG-LONG' in a data description entry\n"
+   "error": "CALL ... USING takes data names only",
+   "log": "parse error: line 2: CALL ... USING takes data names only\n"
   },
   {
    "file": "tests/encoding/strings.test.cob",

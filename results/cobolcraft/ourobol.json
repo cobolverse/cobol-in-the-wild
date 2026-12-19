@@ -8,7 +8,7 @@
  "files": 182,
  "ok": 0,
  "generated_included": true,
- "seconds": 6.0,
+ "seconds": 4.3,
  "blockers": [
   {
    "kind": "hexadecimal literals are not supported",
@@ -1333,7 +1333,7 @@
    "generated": true,
    "ok": false,
    "error": "too many tokens (limit 60000)",
-   "log": "ourobol: line 16070: too many tokens (limit 60000)\n"
+   "log": "ourobol: line 16064: too many tokens (limit 60000)\n"
   },
   {
    "file": "out/generated/items.cob",

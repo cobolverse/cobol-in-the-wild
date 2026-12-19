@@ -8,7 +8,7 @@
  "files": 182,
  "ok": 134,
  "generated_included": true,
- "seconds": 65.1,
+ "seconds": 56.0,
  "blockers": [
   {
    "kind": "no such function: NAME",
@@ -796,7 +796,7 @@
    "generated": false,
    "ok": false,
    "error": "internal compiler error: parser_perform_inline_times:9460: ignoring subscripts",
-   "log": " cbl_refer_t)\n\t../../src/gcc/cobol/genapi.cc:9441\n0x20f9695 yyparse()\n\t../../src/gcc/cobol/parse.y:7920\n0x21a18ed parse_file\n\t../../src/gcc/cobol/util.cc:3373\n0x21a18ed cobol_parse_files(int, char const**)\n\t../../src/gcc/cobol/util.cc:3427\n/usr/libexec/gcc/x86_64-linux-gnu/16/cobol1 /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/parsers/recipe/shaped.cob -quiet -dialect gnu -dumpdir /tmp/tmpmf4hflia/out/ -dumpbase shaped.cob -dumpbase-ext .cob -mtune=generic -march=x86-64 -Wno-call-literal -ffree-form -D GCVERSION=32 -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/assert -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/callbacks -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/constants -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/procedures -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/codegen/_copybooks -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/_copybooks -ffree-form -dialect gnu -Wno-call-literal -o /tmp/ccDm4hi6.s\nPlease submit a full bug report, with preprocessed source (by using -freport-bug).\nPlease include the complete backtrace with any bug report.\nSee <file:///usr/share/doc/gcc-16/README.Bugs> for instructions.\n"
+   "log": " cbl_refer_t)\n\t../../src/gcc/cobol/genapi.cc:9441\n0x20f9695 yyparse()\n\t../../src/gcc/cobol/parse.y:7920\n0x21a18ed parse_file\n\t../../src/gcc/cobol/util.cc:3373\n0x21a18ed cobol_parse_files(int, char const**)\n\t../../src/gcc/cobol/util.cc:3427\n/usr/libexec/gcc/x86_64-linux-gnu/16/cobol1 /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/parsers/recipe/shaped.cob -quiet -dialect gnu -dumpdir /tmp/tmp7ghd9jrg/out/ -dumpbase shaped.cob -dumpbase-ext .cob -mtune=generic -march=x86-64 -Wno-call-literal -ffree-form -D GCVERSION=32 -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/assert -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/callbacks -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/constants -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/procedures -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/codegen/_copybooks -I /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/tests/_copybooks -ffree-form -dialect gnu -Wno-call-literal -o /tmp/ccWLz3l4.s\nPlease submit a full bug report, with preprocessed source (by using -freport-bug).\nPlease include the complete backtrace with any bug report.\nSee <file:///usr/share/doc/gcc-16/README.Bugs> for instructions.\n"
   },
   {
    "file": "src/parsers/recipe/shapeless.cob",

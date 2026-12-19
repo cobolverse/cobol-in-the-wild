@@ -31,9 +31,9 @@ Its own build and tests with GnuCOBOL 3.2: **pass**.
 |---|---|---|
 | [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 182 / 182 (100%) | none |
 | [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 134 / 182 (73%) | `no such function: STORED-CHAR-LENGTH` (31) |
-| [ferrobol](https://github.com/iladin/ferrobol) | 0 / 182 (0%) | `unexpected 'BINARY-LONG-LONG' in a data description entry` (55) |
+| [ferrobol](https://github.com/iladin/ferrobol) | 0 / 182 (0%) | `expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'` (83) |
 | [ourobol](https://github.com/iladin/ourobol) | 0 / 182 (0%) | `hexadecimal literals are not supported` (49) |
-| [cobol2rust](https://github.com/iladin/cobol2rust) | 7 / 182 (3%) | `copybook DD-PACKET not found (searched play, copy, copylib)` (130) |
+| [cobol2rust](https://github.com/iladin/cobol2rust) | 10 / 182 (5%) | `expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'` (83) |
 
 <!-- results:end -->
 
