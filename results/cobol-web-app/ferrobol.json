@@ -1,0 +1,28 @@
+{
+ "project": "cobol-web-app",
+ "project_commit": "3ec2caf92da28ccfaae0d6fb331307f82c9165d0",
+ "compiler": "ferrobol",
+ "compiler_id": "ferrobol",
+ "compiler_version": "ferrobol ddfa03a546f2e6d39160aa4be664144cd2d99325",
+ "input": "raw",
+ "files": 1,
+ "ok": 0,
+ "generated_included": false,
+ "seconds": 0.0,
+ "blockers": [
+  {
+   "kind": "expected NAME, found '\u2026'",
+   "files": 1,
+   "example": "expected END-PERFORM, found 'END-READ'"
+  }
+ ],
+ "rows": [
+  {
+   "file": "habits.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected END-PERFORM, found 'END-READ'",
+   "log": "parse error: habits.cbl:408:20: error: cobfront: expected END-PERFORM, found 'END-READ'\nhabits.cbl:409:16: error: cobfront: expected a statement, found 'END-PERFORM'\nhabits.cbl:411:12: error: cobfront: expected a statement, found 'END-IF'\nhabits.cbl:419:20: error: cobfront: expected END-PERFORM, found 'END-READ'\nhabits.cbl:420:16: error: cobfront: expected a statement, found 'END-PERFORM'\nhabits.cbl:422:12: error: cobfront: expected a statement, found 'END-IF'\n"
+  }
+ ]
+}

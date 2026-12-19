@@ -8,7 +8,7 @@
  "files": 182,
  "ok": 0,
  "generated_included": true,
- "seconds": 5.3,
+ "seconds": 3.9,
  "blockers": [
   {
    "kind": "expected an OCCURS count, found '\u2026'",
@@ -134,7 +134,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'BLOCKS-CAPACITY'",
-   "log": "n-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n"
+   "log": "ount, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:10:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n_copybooks/state/DD-BLOCKS.cpy:34:27: error: cobfront: expected an OCCURS count, found 'BLOCKS-CAPACITY'\n"
   },
   {
    "file": "src/blocks/air.cob",
@@ -148,28 +148,28 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/crafting_table.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/door.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/generic.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n"
   },
   {
    "file": "src/blocks/lava.cob",
@@ -183,7 +183,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/slab.cob",
@@ -204,14 +204,14 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/trapdoor.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/blocks/water.cob",
@@ -232,35 +232,35 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n"
+   "log": "ybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n"
   },
   {
    "file": "src/commands.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'MAX-COMMANDS'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-COMMANDS.cpy:9:23: error: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-COMMANDS.cpy:9:23: error: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-COMMANDS.cpy:9:23: error: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands.cob:105:18: error: cobfront: expected an operand, found '>'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands.cob:110:13: error: cobfront: expected END-PERFORM, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands.cob:115:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: _copybooks/state/DD-COMMANDS.cpy:9:23: error: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\n_copybooks/state/DD-COMMANDS.cpy:9:23: error: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\n_copybooks/state/DD-COMMANDS.cpy:9:23: error: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\ncommands.cob:105:18: error: cobfront: expected an operand, found '>'\ncommands.cob:110:13: error: cobfront: expected END-PERFORM, found 'WHEN'\ncommands.cob:115:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/commands/gamemode.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/commands/help.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'MAX-COMMANDS'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-COMMANDS.cpy:9:23: error: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\n"
+   "log": "parse error: src/_copybooks/state/DD-COMMANDS.cpy:9:23: error: cobfront: expected an OCCURS count, found 'MAX-COMMANDS'\n"
   },
   {
    "file": "src/commands/kill.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/commands/save.cob",
@@ -274,7 +274,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/commands/stop.cob",
@@ -288,14 +288,14 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/commands/whitelist.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'",
-   "log": "-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:62:50: error: cobfront: expected an OCCURS count, found 'UNBOUNDED'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:93:49: error: cobfront: expected a statement, found 'CHARACTERS'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:95:21: error: cobfront: expected a statement, found 'ELSE'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:97:21: error: cobfront: expected a statement, found 'END-IF'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:118:17: error: cobfront: expected a statement, found 'END-IF'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:122:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:136:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:150:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/commands/whitelist.cob:153:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: src/_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\nwhitelist.cob:62:50: error: cobfront: expected an OCCURS count, found 'UNBOUNDED'\nwhitelist.cob:93:49: error: cobfront: expected a statement, found 'CHARACTERS'\nwhitelist.cob:95:21: error: cobfront: expected a statement, found 'ELSE'\nwhitelist.cob:97:21: error: cobfront: expected a statement, found 'END-IF'\nwhitelist.cob:118:17: error: cobfront: expected a statement, found 'END-IF'\nwhitelist.cob:122:13: error: cobfront: expected a statement, found 'WHEN'\nwhitelist.cob:136:13: error: cobfront: expected a statement, found 'WHEN'\nwhitelist.cob:150:13: error: cobfront: expected a statement, found 'WHEN'\nwhitelist.cob:153:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/components.cob",
@@ -309,21 +309,21 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'",
-   "log": "cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n"
+   "log": "cted an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n_copybooks/state/DD-RECIPES.cpy:13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\n_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\n_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n"
   },
   {
    "file": "src/encoding/decode.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "ild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:116:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:160:46: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:166:55: error: cobfront: expected END-PERFORM, found 'B-OR'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:168:13: error: cobfront: expected a statement, found 'END-IF'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:169:51: error: cobfront: expected a statement, found 'B-OR'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:171:9: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:201:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:226:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:251:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/decode.cob:276:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n"
+   "log": "conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\ndecode.cob:275:1: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\ndecode.cob:277:1: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\ndecode.cob:16:8: error: cobfront: unexpected 'LENGTH' in a data description entry\ndecode.cob:41:8: error: cobfront: unexpected 'LENGTH' in a data description entry\ndecode.cob:66:8: error: cobfront: unexpected 'LENGTH' in a data description entry\ndecode.cob:91:8: error: cobfront: unexpected 'LENGTH' in a data description entry\ndecode.cob:116:8: error: cobfront: unexpected 'LENGTH' in a data description entry\ndecode.cob:160:46: error: cobfront: expected a statement, found 'B-AND'\ndecode.cob:166:55: error: cobfront: expected END-PERFORM, found 'B-OR'\ndecode.cob:168:13: error: cobfront: expected a statement, found 'END-IF'\ndecode.cob:169:51: error: cobfront: expected a statement, found 'B-OR'\ndecode.cob:171:9: error: cobfront: expected a statement, found 'END-PERFORM'\ndecode.cob:201:8: error: cobfront: unexpected 'LENGTH' in a data description entry\ndecode.cob:226:8: error: cobfront: unexpected 'LENGTH' in a data description entry\ndecode.cob:251:8: error: cobfront: unexpected 'LENGTH' in a data description entry\ndecode.cob:276:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n"
   },
   {
    "file": "src/encoding/encode.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:183:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:185:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:187:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:189:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:191:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:193:5: error: cobfront: expected a statement, found 'END-EVALUATE'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:208:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:233:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:258:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/encode.cob:283:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n"
+   "log": "ives); preprocess with cobc -E first\nencode.cob:16:8: error: cobfront: unexpected 'LENGTH' in a data description entry\nencode.cob:41:8: error: cobfront: unexpected 'LENGTH' in a data description entry\nencode.cob:66:8: error: cobfront: unexpected 'LENGTH' in a data description entry\nencode.cob:91:8: error: cobfront: unexpected 'LENGTH' in a data description entry\nencode.cob:116:8: error: cobfront: unexpected 'LENGTH' in a data description entry\nencode.cob:151:50: error: cobfront: expected END-PERFORM, found 'B-AND'\nencode.cob:152:51: error: cobfront: expected a statement, found 'B-SHIFT-R'\nencode.cob:164:5: error: cobfront: expected a statement, found 'END-PERFORM'\nencode.cob:181:14: error: cobfront: expected an operand, found '<'\nencode.cob:183:9: error: cobfront: expected a statement, found 'WHEN'\nencode.cob:185:9: error: cobfront: expected a statement, found 'WHEN'\nencode.cob:187:9: error: cobfront: expected a statement, found 'WHEN'\nencode.cob:189:9: error: cobfront: expected a statement, found 'WHEN'\nencode.cob:191:9: error: cobfront: expected a statement, found 'WHEN'\nencode.cob:193:5: error: cobfront: expected a statement, found 'END-EVALUATE'\nencode.cob:208:8: error: cobfront: unexpected 'LENGTH' in a data description entry\nencode.cob:233:8: error: cobfront: unexpected 'LENGTH' in a data description entry\nencode.cob:258:8: error: cobfront: unexpected 'LENGTH' in a data description entry\nencode.cob:283:8: error: cobfront: unexpected 'LENGTH' in a data description entry\n"
   },
   {
    "file": "src/encoding/json-encode.cob",
@@ -358,14 +358,14 @@
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:114:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:17:14: error: cobfront: expected an operand, found '>='\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:19:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:21:9: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:23:5: error: cobfront: expected a statement, found 'END-EVALUATE'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:57:57: error: cobfront: expected ')', found 'B-SHIFT-L'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:110:47: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:111:45: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/strings.cob:119:5: error: cobfront: expected a statement, found 'END-PERFORM'\n"
+   "log": "parse error: strings.cob:56:13: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nstrings.cob:58:13: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nstrings.cob:60:13: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nstrings.cob:109:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nstrings.cob:112:9: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nstrings.cob:114:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nstrings.cob:17:14: error: cobfront: expected an operand, found '>='\nstrings.cob:19:9: error: cobfront: expected a statement, found 'WHEN'\nstrings.cob:21:9: error: cobfront: expected a statement, found 'WHEN'\nstrings.cob:23:5: error: cobfront: expected a statement, found 'END-EVALUATE'\nstrings.cob:57:57: error: cobfront: expected ')', found 'B-SHIFT-L'\nstrings.cob:110:47: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\nstrings.cob:111:45: error: cobfront: expected a statement, found 'B-AND'\nstrings.cob:119:5: error: cobfront: expected a statement, found 'END-PERFORM'\n"
   },
   {
    "file": "src/encoding/uuid.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "t supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/uuid.cob:29:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/uuid.cob:68:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/uuid.cob:70:9: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/uuid.cob:72:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/uuid.cob:25:45: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/uuid.cob:26:45: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/uuid.cob:39:5: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/encoding/uuid.cob:69:46: error: cobfront: expected ')', found 'B-SHIFT-L'\n"
+   "log": "parse error: uuid.cob:24:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nuuid.cob:27:9: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nuuid.cob:29:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nuuid.cob:68:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nuuid.cob:70:9: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nuuid.cob:72:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nuuid.cob:25:45: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\nuuid.cob:26:45: error: cobfront: expected a statement, found 'B-AND'\nuuid.cob:39:5: error: cobfront: expected a statement, found 'END-PERFORM'\nuuid.cob:69:46: error: cobfront: expected ')', found 'B-SHIFT-L'\n"
   },
   {
    "file": "src/entities/base.cob",
@@ -386,7 +386,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/files.cob",
@@ -400,126 +400,126 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-RECIPES.cpy:13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\nsrc/_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\nsrc/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\n"
   },
   {
    "file": "src/inventory/window-crafting.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/inventory/window-player.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'ITEMS-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-ITEMS.cpy:12:26: error: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-ITEMS.cpy:12:26: error: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\n"
+   "log": "parse error: _copybooks/state/DD-ITEMS.cpy:12:26: error: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\n_copybooks/state/DD-ITEMS.cpy:12:26: error: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\n"
   },
   {
    "file": "src/items/bed.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:77:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:79:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:81:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:83:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/bed.cob:85:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nbed.cob:77:18: error: cobfront: expected an operand, found '<'\nbed.cob:79:13: error: cobfront: expected a statement, found 'WHEN'\nbed.cob:81:13: error: cobfront: expected a statement, found 'WHEN'\nbed.cob:83:13: error: cobfront: expected a statement, found 'WHEN'\nbed.cob:85:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/blocks.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/bucket.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/button.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:83:22: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:85:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:87:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:89:17: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/button.cob:91:13: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nbutton.cob:83:22: error: cobfront: expected an operand, found '<'\nbutton.cob:85:17: error: cobfront: expected a statement, found 'WHEN'\nbutton.cob:87:17: error: cobfront: expected a statement, found 'WHEN'\nbutton.cob:89:17: error: cobfront: expected a statement, found 'WHEN'\nbutton.cob:91:13: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/common.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/door.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:106:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:108:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:110:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:112:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/door.cob:114:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\ndoor.cob:106:18: error: cobfront: expected an operand, found '<'\ndoor.cob:108:13: error: cobfront: expected a statement, found 'WHEN'\ndoor.cob:110:13: error: cobfront: expected a statement, found 'WHEN'\ndoor.cob:112:13: error: cobfront: expected a statement, found 'WHEN'\ndoor.cob:114:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/lava-bucket.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/rotated-pillar.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/sign.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/slab.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/stairs.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:84:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:86:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:88:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:90:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/stairs.cob:92:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nstairs.cob:84:18: error: cobfront: expected an operand, found '<'\nstairs.cob:86:13: error: cobfront: expected a statement, found 'WHEN'\nstairs.cob:88:13: error: cobfront: expected a statement, found 'WHEN'\nstairs.cob:90:13: error: cobfront: expected a statement, found 'WHEN'\nstairs.cob:92:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/torch.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/items/trapdoor.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:86:18: error: cobfront: expected an operand, found '<'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:88:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:90:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:92:13: error: cobfront: expected a statement, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/items/trapdoor.cob:94:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\ntrapdoor.cob:86:18: error: cobfront: expected an operand, found '<'\ntrapdoor.cob:88:13: error: cobfront: expected a statement, found 'WHEN'\ntrapdoor.cob:90:13: error: cobfront: expected a statement, found 'WHEN'\ntrapdoor.cob:92:13: error: cobfront: expected a statement, found 'WHEN'\ntrapdoor.cob:94:9: error: cobfront: expected a statement, found 'END-EVALUATE'\n"
   },
   {
    "file": "src/items/water-bucket.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/loot-tables.cob",
@@ -540,7 +540,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'",
-   "log": "T-REF-ENTRY-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets.cob:229:67: error: cobfront: expected a literal in VALUE, found 'PACKET-DIRECTION-SERVERBOUND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: _copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\n_copybooks/state/DD-PACKET-HANDLERS.cpy:8:50: error: cobfront: expected an OCCURS count, found 'PACKET-HANDLERS-CAPACITY'\npackets.cob:229:67: error: cobfront: expected a literal in VALUE, found 'PACKET-DIRECTION-SERVERBOUND'\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/clientbound/configuration/feature-flags.cob",
@@ -561,7 +561,7 @@
    "generated": false,
    "ok": false,
    "error": "expected a literal in VALUE, found 'GAME-VERSION-STRING'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/configuration/known-packs.cob:11:63: error: cobfront: expected a literal in VALUE, found 'GAME-VERSION-STRING'\n"
+   "log": "parse error: known-packs.cob:11:63: error: cobfront: expected a literal in VALUE, found 'GAME-VERSION-STRING'\n"
   },
   {
    "file": "src/packets/clientbound/configuration/registry.cob",
@@ -575,7 +575,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n"
   },
   {
    "file": "src/packets/clientbound/disconnect.cob",
@@ -638,7 +638,7 @@
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:255:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:269:9: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:284:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:261:41: error: cobfront: expected END-PERFORM, found 'B-OR'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/play/chunkdata.cob:268:13: error: cobfront: expected a statement, found 'END-PERFORM'\n"
+   "log": "parse error: chunkdata.cob:255:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nchunkdata.cob:269:9: error: cobfront: conditional compilation (>>ELSE) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nchunkdata.cob:284:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nchunkdata.cob:261:41: error: cobfront: expected END-PERFORM, found 'B-OR'\nchunkdata.cob:268:13: error: cobfront: expected a statement, found 'END-PERFORM'\n"
   },
   {
    "file": "src/packets/clientbound/play/commands.cob",
@@ -869,210 +869,210 @@
    "generated": false,
    "ok": false,
    "error": "expected a literal in VALUE, found 'GAME-VERSION-STRING'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/status/status.cob:8:55: error: cobfront: expected a literal in VALUE, found 'GAME-VERSION-STRING'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/packets/clientbound/status/status.cob:9:55: error: cobfront: expected a literal in VALUE, found 'GAME-PROTOCOL-VERSION'\n"
+   "log": "parse error: status.cob:8:55: error: cobfront: expected a literal in VALUE, found 'GAME-VERSION-STRING'\nstatus.cob:9:55: error: cobfront: expected a literal in VALUE, found 'GAME-PROTOCOL-VERSION'\n"
   },
   {
    "file": "src/packets/serverbound/configuration/client-information.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/configuration/finish-configuration.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/handshake/intention.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/login/hello.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/login/login-acknowledged.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/accept-teleport.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/chat-command.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/chat.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/client-command.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/container-click.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/container-close.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/debug-subscription.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/keepalive.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/play/move-player-pos-rot.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/move-player-pos.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/move-player-rot.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/move-player-status.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/pick-block.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/player-abilities.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/player-action.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/player-command.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/set-carried-item.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/set-creative-slot.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/sign-update.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/swing.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/use-item-on.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/play/use-item.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/packets/serverbound/status/ping-request.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/packets/serverbound/status/status-request.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/parsers/recipe/result.cob",
@@ -1086,42 +1086,42 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'",
-   "log": "IPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/parsers/recipe/shaped.cob:39:44: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/parsers/recipe/shaped.cob:47:44: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-RECIPES.cpy:13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\nsrc/_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\nsrc/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nshaped.cob:39:44: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nshaped.cob:47:44: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n"
   },
   {
    "file": "src/parsers/recipe/shapeless.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'",
-   "log": "13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/parsers/recipe/shapeless.cob:32:44: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-RECIPES.cpy:13:36: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPELESS-CAPACITY'\nsrc/_copybooks/state/DD-RECIPES.cpy:25:33: error: cobfront: expected an OCCURS count, found 'RECIPES-SHAPED-CAPACITY'\nsrc/_copybooks/state/DD-RECIPES.cpy:37:34: error: cobfront: expected an OCCURS count, found 'RECIPES-COMPLEX-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:13:29: error: cobfront: expected an OCCURS count, found 'TAGS-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:19:37: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:25:47: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:31:32: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\nsrc/_copybooks/state/DD-TAGS.cpy:36:42: error: cobfront: expected an OCCURS count, found 'TAGS-ENTRY-CAPACITY'\nshapeless.cob:32:44: error: cobfront: expected an OCCURS count, found 'TAGS-PER-REGISTRY-CAPACITY'\n"
   },
   {
    "file": "src/physics.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: _copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/players/player-io.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/players/players.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'PLAYER-CAPACITY'",
-   "log": "cted an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/region.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "obol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:24:32: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:402:61: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:403:61: error: cobfront: expected a statement, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:18:41: error: cobfront: PICTURE X(REGION-SECTOR-BYTES): bad repetition count '(REGION-SECTOR-BYTES)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:20:38: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-INTS'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-REGION-FILE-REF.cpy:24:32: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:540:61: error: cobfront: expected a statement, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/region.cob:541:61: error: cobfront: expected a statement, found 'B-SHIFT-R'\n"
+   "log": "38: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-INTS'\n_copybooks/structs/DD-REGION-FILE-REF.cpy:24:32: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-COUNT'\n_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\n_copybooks/structs/DD-REGION-FILE-REF.cpy:18:41: error: cobfront: PICTURE X(REGION-SECTOR-BYTES): bad repetition count '(REGION-SECTOR-BYTES)' in PICTURE\n_copybooks/structs/DD-REGION-FILE-REF.cpy:20:38: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-INTS'\n_copybooks/structs/DD-REGION-FILE-REF.cpy:24:32: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-COUNT'\nregion.cob:402:61: error: cobfront: expected a statement, found 'B-AND'\nregion.cob:403:61: error: cobfront: expected a statement, found 'B-SHIFT-R'\n_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\n_copybooks/structs/DD-REGION-FILE-REF.cpy:18:41: error: cobfront: PICTURE X(REGION-SECTOR-BYTES): bad repetition count '(REGION-SECTOR-BYTES)' in PICTURE\n_copybooks/structs/DD-REGION-FILE-REF.cpy:20:38: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-INTS'\n_copybooks/structs/DD-REGION-FILE-REF.cpy:24:32: error: cobfront: expected an OCCURS count, found 'REGION-SECTOR-COUNT'\nregion.cob:540:61: error: cobfront: expected a statement, found 'B-AND'\nregion.cob:541:61: error: cobfront: expected a statement, found 'B-SHIFT-R'\n"
   },
   {
    "file": "src/registries.cob",
@@ -1142,14 +1142,14 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "CEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nserver.cob:560:36: error: cobfront: expected a statement, found 'CHARACTERS'\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/util/chat.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "parse error: src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/util/coordinates.cob",
@@ -1163,49 +1163,49 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n"
+   "log": "parse error: _copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n_copybooks/state/DD-WHITELIST.cpy:8:31: error: cobfront: expected an OCCURS count, found 'MAX-WHITELIST-LENGTH'\n"
   },
   {
    "file": "src/world/blocks.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'",
-   "log": "HUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
+   "log": "TION-COUNT'\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n"
   },
   {
    "file": "src/world/chunk-io.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": "bol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:658:22: error: cobfront: expected a data name, found 'LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:880:66: error: cobfront: expected END-PERFORM, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:881:69: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:891:17: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:896:9: error: cobfront: expected a statement, found 'END-IF'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:997:66: error: cobfront: expected END-PERFORM, found 'B-AND'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:998:69: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:1004:17: error: cobfront: expected a statement, found 'END-PERFORM'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/chunk-io.cob:1009:9: error: cobfront: expected a statement, found 'END-IF'\n"
+   "log": "reprocess with cobc -E first\nsrc/_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nchunk-io.cob:50:33: error: cobfront: expected an OCCURS count, found 'PALETTE-CAPACITY'\nsrc/_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nchunk-io.cob:658:22: error: cobfront: expected a data name, found 'LENGTH'\nchunk-io.cob:880:66: error: cobfront: expected END-PERFORM, found 'B-AND'\nchunk-io.cob:881:69: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\nchunk-io.cob:891:17: error: cobfront: expected a statement, found 'END-PERFORM'\nchunk-io.cob:896:9: error: cobfront: expected a statement, found 'END-IF'\nchunk-io.cob:997:66: error: cobfront: expected END-PERFORM, found 'B-AND'\nchunk-io.cob:998:69: error: cobfront: expected END-PERFORM, found 'B-SHIFT-R'\nchunk-io.cob:1004:17: error: cobfront: expected a statement, found 'END-PERFORM'\nchunk-io.cob:1009:9: error: cobfront: expected a statement, found 'END-IF'\n"
   },
   {
    "file": "src/world/chunks.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'",
-   "log": "s/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "ITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/world/entities.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'",
-   "log": "LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-CLIENTS.cpy:39:31: error: cobfront: expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'\nsrc/_copybooks/state/DD-CLIENTS.cpy:49:30: error: cobfront: PICTURE X(RECEIVE-BUFFER-LENGTH): bad repetition count '(RECEIVE-BUFFER-LENGTH)' in PICTURE\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n"
   },
   {
    "file": "src/world/level.cob",
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n"
   },
   {
    "file": "src/world/world.cob",
    "generated": false,
    "ok": false,
    "error": "conditional compilation (>>IF) is not supported yet (ROADMAP: directives)",
-   "log": ": error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:98:31: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:212:22: error: cobfront: expected an operand, found '='\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:214:17: error: cobfront: expected END-PERFORM, found 'WHEN'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:222:13: error: cobfront: expected END-PERFORM, found 'END-EVALUATE'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/world/world.cob:223:9: error: cobfront: expected a statement, found 'END-PERFORM'\n"
+   "log": "parse error: world.cob:188:9: error: cobfront: conditional compilation (>>IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nworld.cob:190:9: error: cobfront: conditional compilation (>>END-IF) is not supported yet (ROADMAP: directives); preprocess with cobc -E first\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nsrc/_copybooks/structs/DD-CHUNK-REF.cpy:11:48: error: cobfront: expected an OCCURS count, found 'CHUNK-SECTION-COUNT'\nsrc/_copybooks/state/DD-PLAYERS.cpy:9:22: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nworld.cob:98:31: error: cobfront: expected an OCCURS count, found 'PLAYER-CAPACITY'\nsrc/_copybooks/state/DD-WORLD.cpy:21:54: error: cobfront: expected an OCCURS count, found 'WORLD-CHUNK-CAPACITY'\nworld.cob:212:22: error: cobfront: expected an operand, found '='\nworld.cob:214:17: error: cobfront: expected END-PERFORM, found 'WHEN'\nworld.cob:222:13: error: cobfront: expected END-PERFORM, found 'END-EVALUATE'\nworld.cob:223:9: error: cobfront: expected a statement, found 'END-PERFORM'\n"
   },
   {
    "file": "codegen/codegen.cob",
@@ -1226,7 +1226,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'UNBOUNDED'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/codegen/common/optimizer.cob:44:46: error: cobfront: expected an OCCURS count, found 'UNBOUNDED'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/codegen/common/optimizer.cob:51:29: error: cobfront: expected a statement, found 'CHARACTERS'\n"
+   "log": "parse error: optimizer.cob:44:46: error: cobfront: expected an OCCURS count, found 'UNBOUNDED'\noptimizer.cob:51:29: error: cobfront: expected a statement, found 'CHARACTERS'\n"
   },
   {
    "file": "codegen/common/output.cob",
@@ -1352,7 +1352,7 @@
    "generated": false,
    "ok": false,
    "error": "expected an OCCURS count, found 'MAX-REGION-FILES'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\n"
+   "log": "parse error: src/_copybooks/state/DD-REGION-FILES.cpy:24:40: error: cobfront: expected an OCCURS count, found 'MAX-REGION-FILES'\n"
   },
   {
    "file": "tests/server-properties.test.cob",
@@ -1380,14 +1380,14 @@
    "generated": true,
    "ok": false,
    "error": "expected an OCCURS count, found 'ITEMS-CAPACITY'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-ITEMS.cpy:12:26: error: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\n/__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-ITEMS.cpy:12:26: error: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\n"
+   "log": "parse error: src/_copybooks/state/DD-ITEMS.cpy:12:26: error: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\nsrc/_copybooks/state/DD-ITEMS.cpy:12:26: error: cobfront: expected an OCCURS count, found 'ITEMS-CAPACITY'\n"
   },
   {
    "file": "out/generated/packets.cob",
    "generated": true,
    "ok": false,
    "error": "expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'",
-   "log": "parse error: /__w/cobol-in-the-wild/cobol-in-the-wild/work/src/cobolcraft/src/_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n"
+   "log": "parse error: src/_copybooks/state/DD-PACKET-IDS.cpy:17:40: error: cobfront: expected an OCCURS count, found 'PACKET-REF-ENTRY-LENGTH'\n"
   },
   {
    "file": "out/generated/registries.cob",

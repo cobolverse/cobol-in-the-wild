@@ -1,0 +1,28 @@
+{
+ "project": "cobol-web-app",
+ "project_commit": "3ec2caf92da28ccfaae0d6fb331307f82c9165d0",
+ "compiler": "ourobol",
+ "compiler_id": "ourobol",
+ "compiler_version": "ourobol 4647bb59d221f3e76dc2397485b5fc23b1883cae",
+ "input": "expanded",
+ "files": 1,
+ "ok": 0,
+ "generated_included": false,
+ "seconds": 0.1,
+ "blockers": [
+  {
+   "kind": "hexadecimal literals are not supported",
+   "files": 1,
+   "example": "hexadecimal literals are not supported"
+  }
+ ],
+ "rows": [
+  {
+   "file": "habits.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "hexadecimal literals are not supported",
+   "log": "ourobol: line 60: hexadecimal literals are not supported\n"
+  }
+ ]
+}

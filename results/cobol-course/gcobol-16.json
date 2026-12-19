@@ -1,0 +1,140 @@
+{
+ "project": "COBOL Programming Course labs",
+ "project_commit": "780b1c9624e066b9d784a738896e493282c5fbf4",
+ "compiler": "gcobol 16",
+ "compiler_id": "gcobol-16",
+ "compiler_version": "gcobol-16 (Ubuntu 16-20260322-1ubuntu1.1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]",
+ "input": "raw",
+ "files": 25,
+ "ok": 25,
+ "generated_included": false,
+ "seconds": 0.3,
+ "blockers": [],
+ "rows": [
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/ADDAMT.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0001.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0002.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0004.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0005.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0006.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0007.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0008.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0009.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0010.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0011.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0012.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0013.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0014.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0015.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0033.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL006A.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC1.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC2.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/COBOL.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/HELLO.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/PAYROL00.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/PAYROL0X.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/SRCHBIN.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/SRCHSER.cobol",
+   "generated": false,
+   "ok": true
+  }
+ ]
+}

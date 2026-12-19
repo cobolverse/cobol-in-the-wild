@@ -1,0 +1,197 @@
+{
+ "project": "COBOL Programming Course labs",
+ "project_commit": "780b1c9624e066b9d784a738896e493282c5fbf4",
+ "compiler": "cobol2rust",
+ "compiler_id": "cobol2rust",
+ "compiler_version": "cobol2rust 5cc4ca3e048ccdb4739f9c2fd0f5781b30ccc55f",
+ "input": "raw",
+ "files": 25,
+ "ok": 7,
+ "generated_included": false,
+ "seconds": 3.6,
+ "blockers": [
+  {
+   "kind": "expected a period, found '\u2026'",
+   "files": 14,
+   "example": "expected a period, found 'AUTHOR'"
+  },
+  {
+   "kind": "USAGE BINARY is not supported (cobolNrust models numbers as iN/fN",
+   "files": 2,
+   "example": "USAGE BINARY is not supported (cobol2rust models numbers as i64/f64"
+  },
+  {
+   "kind": "ACCEPT ... FROM DATE is the only ACCEPT supported",
+   "files": 1,
+   "example": "ACCEPT ... FROM DATE is the only ACCEPT supported"
+  },
+  {
+   "kind": "WRITE ... ADVANCING is not supported",
+   "files": 1,
+   "example": "WRITE ... ADVANCING is not supported"
+  }
+ ],
+ "rows": [
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/ADDAMT.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ACCEPT ... FROM DATE is the only ACCEPT supported",
+   "log": "error: line 26: ACCEPT ... FROM DATE is the only ACCEPT supported\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0001.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "OCEDURE'; CBL0001.cobol:63: cobfront: expected IDENTIFICATION DIVISION, found 'OPEN-FILES'; CBL0001.cobol:64: cobfront: expected IDENTIFICATION DIVISION, found 'OPEN'; CBL0001.cobol:65: cobfront: expected IDENTIFICATION DIVISION, found 'OPEN'; CBL0001.cobol:67: cobfront: expected IDENTIFICATION DIVISION, found 'READ-NEXT-RECORD'; CBL0001.cobol:68: cobfront: expected IDENTIFICATION DIVISION, found 'PERFORM'; CBL0001.cobol:80: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0001.cobol:81: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0001.cobol:82: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0001.cobol:83: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0001.cobol:85: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0001.cobol:86: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0001.cobol:90: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0001.cobol:91: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0001.cobol:92: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0001.cobol:93: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0001.cobol:94: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0001.cobol:95: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0001.cobol:96: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0001.cobol:97: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0002.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "OCEDURE'; CBL0002.cobol:49: cobfront: expected IDENTIFICATION DIVISION, found 'OPEN-FILES'; CBL0002.cobol:50: cobfront: expected IDENTIFICATION DIVISION, found 'OPEN'; CBL0002.cobol:51: cobfront: expected IDENTIFICATION DIVISION, found 'OPEN'; CBL0002.cobol:53: cobfront: expected IDENTIFICATION DIVISION, found 'READ-NEXT-RECORD'; CBL0002.cobol:54: cobfront: expected IDENTIFICATION DIVISION, found 'PERFORM'; CBL0002.cobol:61: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0002.cobol:62: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0002.cobol:63: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0002.cobol:64: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0002.cobol:66: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0002.cobol:67: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0002.cobol:71: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0002.cobol:72: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0002.cobol:73: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0002.cobol:74: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0002.cobol:75: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0002.cobol:76: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0002.cobol:77: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0002.cobol:78: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0004.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "4.cobol:127: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0004.cobol:128: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0004.cobol:129: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0004.cobol:130: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0004.cobol:131: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0004.cobol:133: cobfront: expected IDENTIFICATION DIVISION, found 'READ-NEXT-RECORD'; CBL0004.cobol:134: cobfront: expected IDENTIFICATION DIVISION, found 'PERFORM'; CBL0004.cobol:147: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0004.cobol:148: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0004.cobol:149: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0004.cobol:150: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0004.cobol:152: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0004.cobol:153: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0004.cobol:157: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0004.cobol:158: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0004.cobol:159: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0004.cobol:160: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0004.cobol:161: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0004.cobol:162: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0005.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "5.cobol:127: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0005.cobol:128: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0005.cobol:129: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0005.cobol:130: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0005.cobol:131: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0005.cobol:133: cobfront: expected IDENTIFICATION DIVISION, found 'READ-NEXT-RECORD'; CBL0005.cobol:134: cobfront: expected IDENTIFICATION DIVISION, found 'PERFORM'; CBL0005.cobol:147: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0005.cobol:148: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0005.cobol:149: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0005.cobol:150: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0005.cobol:152: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0005.cobol:153: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0005.cobol:157: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0005.cobol:158: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0005.cobol:159: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0005.cobol:160: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0005.cobol:161: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0005.cobol:162: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0006.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "4: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0006.cobol:125: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0006.cobol:127: cobfront: expected IDENTIFICATION DIVISION, found 'READ-NEXT-RECORD'; CBL0006.cobol:128: cobfront: expected IDENTIFICATION DIVISION, found 'PERFORM'; CBL0006.cobol:136: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0006.cobol:137: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0006.cobol:138: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0006.cobol:139: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0006.cobol:140: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0006.cobol:142: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0006.cobol:143: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0006.cobol:147: cobfront: expected IDENTIFICATION DIVISION, found 'IS-STATE-VIRGINIA'; CBL0006.cobol:148: cobfront: expected IDENTIFICATION DIVISION, found 'IF'; CBL0006.cobol:157: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0006.cobol:158: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0006.cobol:159: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0006.cobol:160: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0006.cobol:161: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0006.cobol:162: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0007.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": ": cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0007.cobol:127: cobfront: expected IDENTIFICATION DIVISION, found 'READ-NEXT-RECORD'; CBL0007.cobol:128: cobfront: expected IDENTIFICATION DIVISION, found 'PERFORM'; CBL0007.cobol:136: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0007.cobol:137: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0007.cobol:138: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0007.cobol:139: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0007.cobol:140: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0007.cobol:142: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0007.cobol:143: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0007.cobol:147: cobfront: expected IDENTIFICATION DIVISION, found 'IS-STATE-VIRGINIA'; CBL0007.cobol:148: cobfront: expected IDENTIFICATION DIVISION, found 'IF'; CBL0007.cobol:149: cobfront: expected IDENTIFICATION DIVISION, found 'END-IF'; CBL0007.cobol:153: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0007.cobol:154: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0007.cobol:155: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0007.cobol:156: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0007.cobol:157: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0007.cobol:158: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0008.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "nt: expected IDENTIFICATION DIVISION, found 'WRITE-TLIMIT-TBALANCE'; CBL0008.cobol:154: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0008.cobol:155: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0008.cobol:156: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0008.cobol:157: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0008.cobol:159: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0008.cobol:160: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0008.cobol:161: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0008.cobol:162: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0008.cobol:164: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0008.cobol:165: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0008.cobol:173: cobfront: expected IDENTIFICATION DIVISION, found 'LIMIT-BALANCE-TOTAL'; CBL0008.cobol:174: cobfront: expected IDENTIFICATION DIVISION, found 'COMPUTE'; CBL0008.cobol:188: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0008.cobol:189: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0008.cobol:190: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0008.cobol:191: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0008.cobol:192: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0008.cobol:193: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0009.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "nt: expected IDENTIFICATION DIVISION, found 'WRITE-TLIMIT-TBALANCE'; CBL0009.cobol:154: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0009.cobol:155: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0009.cobol:156: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0009.cobol:157: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0009.cobol:159: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0009.cobol:160: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0009.cobol:161: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0009.cobol:162: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0009.cobol:164: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0009.cobol:165: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0009.cobol:173: cobfront: expected IDENTIFICATION DIVISION, found 'LIMIT-BALANCE-TOTAL'; CBL0009.cobol:174: cobfront: expected IDENTIFICATION DIVISION, found 'COMPUTE'; CBL0009.cobol:188: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0009.cobol:189: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0009.cobol:190: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0009.cobol:191: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0009.cobol:192: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0009.cobol:193: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0010.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "nt: expected IDENTIFICATION DIVISION, found 'WRITE-TLIMIT-TBALANCE'; CBL0010.cobol:157: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0010.cobol:158: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0010.cobol:159: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0010.cobol:160: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0010.cobol:162: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0010.cobol:163: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0010.cobol:164: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0010.cobol:165: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0010.cobol:167: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0010.cobol:168: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0010.cobol:172: cobfront: expected IDENTIFICATION DIVISION, found 'LIMIT-BALANCE-TOTAL'; CBL0010.cobol:173: cobfront: expected IDENTIFICATION DIVISION, found 'COMPUTE'; CBL0010.cobol:177: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0010.cobol:178: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0010.cobol:179: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0010.cobol:180: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0010.cobol:181: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0010.cobol:182: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0011.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "cobol:144: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0011.cobol:145: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0011.cobol:146: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0011.cobol:147: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0011.cobol:149: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0011.cobol:150: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0011.cobol:151: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0011.cobol:152: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0011.cobol:154: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0011.cobol:155: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0011.cobol:159: cobfront: expected IDENTIFICATION DIVISION, found 'LIMIT-BALANCE-TOTAL'; CBL0011.cobol:160: cobfront: expected IDENTIFICATION DIVISION, found 'COMPUTE'; CBL0011.cobol:164: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0011.cobol:165: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0011.cobol:166: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0011.cobol:167: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0011.cobol:169: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0011.cobol:170: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0011.cobol:172: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0012.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "cobol:139: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0012.cobol:140: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0012.cobol:141: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0012.cobol:142: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0012.cobol:144: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL0012.cobol:145: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0012.cobol:146: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0012.cobol:147: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0012.cobol:149: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL0012.cobol:150: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0012.cobol:154: cobfront: expected IDENTIFICATION DIVISION, found 'LIMIT-BALANCE-TOTAL'; CBL0012.cobol:155: cobfront: expected IDENTIFICATION DIVISION, found 'COMPUTE'; CBL0012.cobol:159: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL0012.cobol:160: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0012.cobol:161: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0012.cobol:162: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0012.cobol:164: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0012.cobol:165: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0012.cobol:167: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0013.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0014.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0015.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0033.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "'; CBL0033.cobol:102: cobfront: expected IDENTIFICATION DIVISION, found '2400-CALLING-SUBPROGRAM-END'; CBL0033.cobol:107: cobfront: expected IDENTIFICATION DIVISION, found '3000-CLOSE-STOP'; CBL0033.cobol:108: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0033.cobol:109: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL0033.cobol:110: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL0033.cobol:113: cobfront: expected IDENTIFICATION DIVISION, found '3000-CLOSE-STOP-END'; CBL0033.cobol:115: cobfront: expected IDENTIFICATION DIVISION, found '4000-READ-RECORD'; CBL0033.cobol:116: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL0033.cobol:119: cobfront: expected IDENTIFICATION DIVISION, found '4000-READ-RECORD-END'; CBL0033.cobol:121: cobfront: expected IDENTIFICATION DIVISION, found '5000-WRITE-RECORD'; CBL0033.cobol:122: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0033.cobol:123: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0033.cobol:124: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0033.cobol:125: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0033.cobol:126: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0033.cobol:127: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL0033.cobol:128: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL0033.cobol:129: cobfront: expected IDENTIFICATION DIVISION, found '5000-WRITE-RECORD-END'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL006A.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "23: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL006A.cobol:124: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL006A.cobol:126: cobfront: expected IDENTIFICATION DIVISION, found 'READ-NEXT-RECORD'; CBL006A.cobol:127: cobfront: expected IDENTIFICATION DIVISION, found 'PERFORM'; CBL006A.cobol:137: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBL006A.cobol:138: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBL006A.cobol:139: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL006A.cobol:140: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBL006A.cobol:141: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBL006A.cobol:143: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBL006A.cobol:144: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBL006A.cobol:156: cobfront: expected IDENTIFICATION DIVISION, found 'IS-STATE-NEWYORK'; CBL006A.cobol:157: cobfront: expected IDENTIFICATION DIVISION, found 'IF'; CBL006A.cobol:167: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBL006A.cobol:168: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL006A.cobol:169: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL006A.cobol:170: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL006A.cobol:171: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBL006A.cobol:172: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC1.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "expected a period, found 'AUTHOR'",
+   "log": "VISION, found 'WRITE'; CBLC1.cobol:123: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBLC1.cobol:124: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBLC1.cobol:126: cobfront: expected IDENTIFICATION DIVISION, found 'READ-NEXT-RECORD'; CBLC1.cobol:127: cobfront: expected IDENTIFICATION DIVISION, found 'PERFORM'; CBLC1.cobol:137: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE-STOP'; CBLC1.cobol:138: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'; CBLC1.cobol:139: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBLC1.cobol:140: cobfront: expected IDENTIFICATION DIVISION, found 'CLOSE'; CBLC1.cobol:141: cobfront: expected IDENTIFICATION DIVISION, found 'GOBACK'; CBLC1.cobol:143: cobfront: expected IDENTIFICATION DIVISION, found 'READ-RECORD'; CBLC1.cobol:144: cobfront: expected IDENTIFICATION DIVISION, found 'READ'; CBLC1.cobol:155: cobfront: expected IDENTIFICATION DIVISION, found 'IS-STATE-NEWYORK'; CBLC1.cobol:156: cobfront: expected IDENTIFICATION DIVISION, found 'IF'; CBLC1.cobol:165: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE-RECORD'; CBLC1.cobol:166: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBLC1.cobol:167: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBLC1.cobol:168: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBLC1.cobol:169: cobfront: expected IDENTIFICATION DIVISION, found 'MOVE'; CBLC1.cobol:170: cobfront: expected IDENTIFICATION DIVISION, found 'WRITE'\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC2.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/COBOL.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "WRITE ... ADVANCING is not supported",
+   "log": "error: line 57: WRITE ... ADVANCING is not supported\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/HELLO.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/PAYROL00.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/PAYROL0X.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/SRCHBIN.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE BINARY is not supported (cobol2rust models numbers as i64/f64",
+   "log": "error: line 26: USAGE BINARY is not supported (cobol2rust models numbers as i64/f64; only DISPLAY and COMP-3 storage are handled)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/SRCHSER.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE BINARY is not supported (cobol2rust models numbers as i64/f64",
+   "log": "error: line 26: USAGE BINARY is not supported (cobol2rust models numbers as i64/f64; only DISPLAY and COMP-3 storage are handled)\n"
+  }
+ ]
+}

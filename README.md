@@ -23,6 +23,44 @@ project's copybook directories and defines. The error is the most common
 first error, with the number of files it stops.
 
 <!-- results:start -->
+### [AWS CardDemo (batch)](https://github.com/aws-samples/aws-mainframe-modernization-carddemo) @ [`59cc6c2`](https://github.com/aws-samples/aws-mainframe-modernization-carddemo/tree/59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e) (Apache-2.0)
+
+| Compiler | Files that compile | First blocking error (files) |
+|---|---|---|
+| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | not run | |
+| [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 2 / 13 (15%) * | `EXIT is invalid here` (6) |
+| [ferrobol](https://github.com/iladin/ferrobol) | 0 / 13 (0%) * | `expected a statement, found 'ZERO'` (6) |
+| [ourobol](https://github.com/iladin/ourobol) | 0 / 13 (0%) * | `ASSIGN TO needs a literal file name (at CUSTFILE)` (2) |
+| [cobol2rust](https://github.com/iladin/cobol2rust) | 0 / 13 (0%) * | `expected a statement, found 'ZERO'` (6) |
+
+\* without the generated sources (the run had no access to the project's [prepare] step).
+
+### [COBOL Programming Course labs](https://github.com/openmainframeproject/cobol-programming-course) @ [`780b1c9`](https://github.com/openmainframeproject/cobol-programming-course/tree/780b1c9624e066b9d784a738896e493282c5fbf4) (CC-BY-4.0)
+
+| Compiler | Files that compile | First blocking error (files) |
+|---|---|---|
+| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | not run | |
+| [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 25 / 25 (100%) * | none |
+| [ferrobol](https://github.com/iladin/ferrobol) | 7 / 25 (28%) * | `expected a period, found 'AUTHOR'` (14) |
+| [ourobol](https://github.com/iladin/ourobol) | 3 / 25 (12%) * | `ASSIGN TO needs a literal file name (at PRTLINE)` (15) |
+| [cobol2rust](https://github.com/iladin/cobol2rust) | 7 / 25 (28%) * | `expected a period, found 'AUTHOR'` (14) |
+
+\* without the generated sources (the run had no access to the project's [prepare] step).
+
+### [cobol-web-app](https://github.com/nick-friedrich/cobol-web-app) @ [`3ec2caf`](https://github.com/nick-friedrich/cobol-web-app/tree/3ec2caf92da28ccfaae0d6fb331307f82c9165d0) (MIT)
+
+Its own build and tests with GnuCOBOL 3.2: **pass**.
+
+| Compiler | Files that compile | First blocking error (files) |
+|---|---|---|
+| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 1 / 1 (100%) * | none |
+| [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 0 / 1 (0%) * | `internal compiler error: symbols_update: data item Alphanumeric #162 'DAY-NAME' capacity 9 rejected` (1) |
+| [ferrobol](https://github.com/iladin/ferrobol) | 0 / 1 (0%) * | `expected END-PERFORM, found 'END-READ'` (1) |
+| [ourobol](https://github.com/iladin/ourobol) | 0 / 1 (0%) * | `hexadecimal literals are not supported` (1) |
+| [cobol2rust](https://github.com/iladin/cobol2rust) | 0 / 1 (0%) * | `USAGE COMP-5 is not supported (cobol2rust models numbers as i64/f64` (1) |
+
+\* without the generated sources (the run had no access to the project's [prepare] step).
+
 ### [CobolCraft](https://github.com/meyfa/CobolCraft) @ [`e8c420d`](https://github.com/meyfa/CobolCraft/tree/e8c420df7a901b51b10c70bc08b56af7310d00f2) (MIT)
 
 Its own build and tests with GnuCOBOL 3.2: **pass**.
@@ -30,7 +68,7 @@ Its own build and tests with GnuCOBOL 3.2: **pass**.
 | Compiler | Files that compile | First blocking error (files) |
 |---|---|---|
 | [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 182 / 182 (100%) | none |
-| [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 134 / 182 (73%) | `no such function: STORED-CHAR-LENGTH` (31) |
+| [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 164 / 182 (90%) | `syntax error, unexpected NAME` (6) |
 | [ferrobol](https://github.com/iladin/ferrobol) | 0 / 182 (0%) | `expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'` (83) |
 | [ourobol](https://github.com/iladin/ourobol) | 0 / 182 (0%) | `hexadecimal literals are not supported` (49) |
 | [cobol2rust](https://github.com/iladin/cobol2rust) | 10 / 182 (5%) | `expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'` (83) |

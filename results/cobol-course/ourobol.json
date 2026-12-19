@@ -1,0 +1,210 @@
+{
+ "project": "COBOL Programming Course labs",
+ "project_commit": "780b1c9624e066b9d784a738896e493282c5fbf4",
+ "compiler": "ourobol",
+ "compiler_id": "ourobol",
+ "compiler_version": "ourobol 4647bb59d221f3e76dc2397485b5fc23b1883cae",
+ "input": "expanded",
+ "files": 25,
+ "ok": 3,
+ "generated_included": false,
+ "seconds": 1.0,
+ "blockers": [
+  {
+   "kind": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "files": 15,
+   "example": "ASSIGN TO needs a literal file name (at PRTLINE)"
+  },
+  {
+   "kind": "unsupported statement (at NAME)",
+   "files": 3,
+   "example": "unsupported statement (at MAIN-PARA)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at ACCTREC)",
+   "files": 2,
+   "example": "ASSIGN TO needs a literal file name (at ACCTREC)"
+  },
+  {
+   "kind": "unsupported statement (at N-MAIN)",
+   "files": 1,
+   "example": "unsupported statement (at 100-MAIN)"
+  },
+  {
+   "kind": "receiving item is not numeric (at .)",
+   "files": 1,
+   "example": "receiving item is not numeric (at .)"
+  }
+ ],
+ "rows": [
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/ADDAMT.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "unsupported statement (at 100-MAIN)",
+   "log": "ourobol: line 23: unsupported statement (at 100-MAIN)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0001.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0002.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0004.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0005.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0006.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0007.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0008.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0009.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0010.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0011.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0012.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0013.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "unsupported statement (at MAIN-PROCEDURE)",
+   "log": "ourobol: line 12: unsupported statement (at MAIN-PROCEDURE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0014.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0015.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "unsupported statement (at MAIN-PARA)",
+   "log": "ourobol: line 13: unsupported statement (at MAIN-PARA)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0033.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL006A.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 11: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC1.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 11: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC2.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "unsupported statement (at MAIN-PARA)",
+   "log": "ourobol: line 11: unsupported statement (at MAIN-PARA)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/COBOL.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at PRTLINE)",
+   "log": "ourobol: line 13: ASSIGN TO needs a literal file name (at PRTLINE)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/HELLO.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/PAYROL00.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/PAYROL0X.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "receiving item is not numeric (at .)",
+   "log": "ourobol: line 25: receiving item is not numeric (at .)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/SRCHBIN.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at ACCTREC)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at ACCTREC)\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/SRCHSER.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at ACCTREC)",
+   "log": "ourobol: line 14: ASSIGN TO needs a literal file name (at ACCTREC)\n"
+  }
+ ]
+}

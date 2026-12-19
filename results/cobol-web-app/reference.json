@@ -1,0 +1,8 @@
+{
+ "project": "cobol-web-app",
+ "project_commit": "3ec2caf92da28ccfaae0d6fb331307f82c9165d0",
+ "compiler_id": "gnucobol-32",
+ "compiler_version": "cobc (GnuCOBOL) 3.2.0",
+ "command": "cobc -x -free -fstatic-call habits.cbl -o habits",
+ "ok": true
+}

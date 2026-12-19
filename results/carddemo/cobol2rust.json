@@ -1,0 +1,127 @@
+{
+ "project": "AWS CardDemo (batch)",
+ "project_commit": "59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e",
+ "compiler": "cobol2rust",
+ "compiler_id": "cobol2rust",
+ "compiler_version": "cobol2rust 5cc4ca3e048ccdb4739f9c2fd0f5781b30ccc55f",
+ "input": "raw",
+ "files": 13,
+ "ok": 0,
+ "generated_included": false,
+ "seconds": 1.3,
+ "blockers": [
+  {
+   "kind": "expected a statement, found '\u2026'",
+   "files": 6,
+   "example": "expected a statement, found 'ZERO'"
+  },
+  {
+   "kind": "LINKAGE SECTION is not supported",
+   "files": 3,
+   "example": "LINKAGE SECTION is not supported"
+  },
+  {
+   "kind": "expected a level number, found '\u2026'",
+   "files": 2,
+   "example": "expected a level number, found 'E'"
+  },
+  {
+   "kind": "USAGE BINARY is not supported (cobolNrust models numbers as iN/fN",
+   "files": 2,
+   "example": "USAGE BINARY is not supported (cobol2rust models numbers as i64/f64"
+  }
+ ],
+ "rows": [
+  {
+   "file": "app/cbl/CBACT01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "error: CBACT01C.cbl:389: cobfront: expected a statement, found 'ZERO'; CBACT01C.cbl:394: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBACT02C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "error: CBACT02C.cbl:137: cobfront: expected a statement, found 'ZERO'; CBACT02C.cbl:142: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBACT03C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "error: CBACT03C.cbl:137: cobfront: expected a statement, found 'ZERO'; CBACT03C.cbl:142: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBACT04C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a level number, found 'E'",
+   "log": "error: CBACT04C.cbl:152: cobfront: expected a level number, found 'E'; CBACT04C.cbl:153: cobfront: expected a level number, found '-'; CBACT04C.cbl:154: cobfront: expected a level number, found 'M'; CBACT04C.cbl:155: cobfront: expected a level number, found '-'; CBACT04C.cbl:156: cobfront: expected a level number, found 'D'; CBACT04C.cbl:157: cobfront: expected a level number, found '-'; CBACT04C.cbl:158: cobfront: expected a level number, found 'U'; CBACT04C.cbl:616: cobfront: DB2-MM is not declared; add it to the DATA DIVISION; CBACT04C.cbl:617: cobfront: DB2-DD is not declared; add it to the DATA DIVISION; CBACT04C.cbl:618: cobfront: DB2-HH is not declared; add it to the DATA DIVISION; CBACT04C.cbl:623: cobfront: DB2-STREEP-1 is not declared; add it to the DATA DIVISION; CBACT04C.cbl:623: cobfront: DB2-STREEP-2 is not declared; add it to the DATA DIVISION; CBACT04C.cbl:623: cobfront: DB2-STREEP-3 is not declared; add it to the DATA DIVISION; CBACT04C.cbl:624: cobfront: DB2-DOT-1 is not declared; add it to the DATA DIVISION\n"
+  },
+  {
+   "file": "app/cbl/CBCUS01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "error: CBCUS01C.cbl:137: cobfront: expected a statement, found 'ZERO'; CBCUS01C.cbl:142: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBEXPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE BINARY is not supported (cobol2rust models numbers as i64/f64",
+   "log": "error: line 16: USAGE BINARY is not supported (cobol2rust models numbers as i64/f64; only DISPLAY and COMP-3 storage are handled)\n"
+  },
+  {
+   "file": "app/cbl/CBIMPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE BINARY is not supported (cobol2rust models numbers as i64/f64",
+   "log": "error: line 16: USAGE BINARY is not supported (cobol2rust models numbers as i64/f64; only DISPLAY and COMP-3 storage are handled)\n"
+  },
+  {
+   "file": "app/cbl/CBTRN01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "error: CBTRN01C.cbl:362: cobfront: expected a statement, found 'ZERO'; CBTRN01C.cbl:380: cobfront: expected a statement, found 'ZERO'; CBTRN01C.cbl:398: cobfront: expected a statement, found 'ZERO'; CBTRN01C.cbl:416: cobfront: expected a statement, found 'ZERO'; CBTRN01C.cbl:434: cobfront: expected a statement, found 'ZERO'; CBTRN01C.cbl:452: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBTRN02C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a level number, found 'E'",
+   "log": "error: CBTRN02C.cbl:161: cobfront: expected a level number, found 'E'; CBTRN02C.cbl:162: cobfront: expected a level number, found '-'; CBTRN02C.cbl:163: cobfront: expected a level number, found 'M'; CBTRN02C.cbl:164: cobfront: expected a level number, found '-'; CBTRN02C.cbl:165: cobfront: expected a level number, found 'D'; CBTRN02C.cbl:166: cobfront: expected a level number, found '-'; CBTRN02C.cbl:167: cobfront: expected a level number, found 'U'; CBTRN02C.cbl:695: cobfront: DB2-MM is not declared; add it to the DATA DIVISION; CBTRN02C.cbl:696: cobfront: DB2-DD is not declared; add it to the DATA DIVISION; CBTRN02C.cbl:697: cobfront: DB2-HH is not declared; add it to the DATA DIVISION; CBTRN02C.cbl:702: cobfront: DB2-STREEP-1 is not declared; add it to the DATA DIVISION; CBTRN02C.cbl:702: cobfront: DB2-STREEP-2 is not declared; add it to the DATA DIVISION; CBTRN02C.cbl:702: cobfront: DB2-STREEP-3 is not declared; add it to the DATA DIVISION; CBTRN02C.cbl:703: cobfront: DB2-DOT-1 is not declared; add it to the DATA DIVISION\n"
+  },
+  {
+   "file": "app/cbl/CBTRN03C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "error: CBTRN03C.cbl:515: cobfront: expected a statement, found 'ZERO'; CBTRN03C.cbl:520: cobfront: expected a statement, found 'ZERO'; CBTRN03C.cbl:533: cobfront: expected a statement, found 'ZERO'; CBTRN03C.cbl:538: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBSTM03A.CBL",
+   "generated": false,
+   "ok": false,
+   "error": "LINKAGE SECTION is not supported",
+   "log": "error: line 240: LINKAGE SECTION is not supported\n"
+  },
+  {
+   "file": "app/cbl/CBSTM03B.CBL",
+   "generated": false,
+   "ok": false,
+   "error": "LINKAGE SECTION is not supported",
+   "log": "error: line 100: LINKAGE SECTION is not supported\n"
+  },
+  {
+   "file": "app/cbl/CSUTLDTC.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "LINKAGE SECTION is not supported",
+   "log": "error: line 84: LINKAGE SECTION is not supported\n"
+  }
+ ]
+}

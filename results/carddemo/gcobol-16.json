@@ -1,0 +1,123 @@
+{
+ "project": "AWS CardDemo (batch)",
+ "project_commit": "59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e",
+ "compiler": "gcobol 16",
+ "compiler_id": "gcobol-16",
+ "compiler_version": "gcobol-16 (Ubuntu 16-20260322-1ubuntu1.1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]",
+ "input": "raw",
+ "files": 13,
+ "ok": 2,
+ "generated_included": false,
+ "seconds": 0.2,
+ "blockers": [
+  {
+   "kind": "EXIT is invalid here",
+   "files": 6,
+   "example": "EXIT is invalid here"
+  },
+  {
+   "kind": "'\u2026' requires '\u2026'",
+   "files": 2,
+   "example": "\u2018missing separator space\u2019 requires \u2018-dialect mf or gnu\u2019"
+  },
+  {
+   "kind": "NAME of NAME is not defined in file description",
+   "files": 2,
+   "example": "EXPORT-SEQUENCE-NUM of EXPORT-OUTPUT is not defined in file description"
+  },
+  {
+   "kind": "CBSTMNA.CBL:N:N: error: NAME '\u2026' not found",
+   "files": 1,
+   "example": "CBSTM03A.CBL:462:19: error: DATA-ITEM 'CUST-FIRST-NAME' not found"
+  }
+ ],
+ "rows": [
+  {
+   "file": "app/cbl/CBACT01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "EXIT is invalid here",
+   "log": "CBACT01C.cbl:81:19: warning: RECORDING MODE ignored [-Wrecording-mode]\n   81 |                   RECORDING MODE IS V\n      |                   ^~~~~~~~~~~~~~~~~~~ \nCBACT01C.cbl:198:12: error: EXIT is invalid here\n  198 |            EXIT.\n      |            ^~~~~\nCBACT01C.cbl:213:12: error: EXIT is invalid here\n  213 |            EXIT.\n      |            ^~~~~\nCBACT01C.cbl:333:12: error: EXIT is invalid here\n  333 |            EXIT.\n      |            ^~~~~\nCBACT01C.cbl:350:12: error: EXIT is invalid here\n  350 |            EXIT.\n      |            ^~~~~\nCBACT01C.cbl:368:12: error: EXIT is invalid here\n  368 |            EXIT.\n      |            ^~~~~\nCBACT01C.cbl:386:12: error: EXIT is invalid here\n  386 |            EXIT.\n      |            ^~~~~\nCBACT01C.cbl:404:12: error: EXIT is invalid here\n  404 |            EXIT.\n      |            ^~~~~\nCBACT01C.cbl:426:12: error: EXIT is invalid here\n  426 |            EXIT.\n      |            ^~~~~\ncobol1: error: failed compiling CBACT01C.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBACT02C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "EXIT is invalid here",
+   "log": "CBACT02C.cbl:116:12: error: EXIT is invalid here\n  116 |            EXIT.\n      |            ^~~~~\nCBACT02C.cbl:134:12: error: EXIT is invalid here\n  134 |            EXIT.\n      |            ^~~~~\nCBACT02C.cbl:152:12: error: EXIT is invalid here\n  152 |            EXIT.\n      |            ^~~~~\nCBACT02C.cbl:174:12: error: EXIT is invalid here\n  174 |            EXIT.\n      |            ^~~~~\ncobol1: error: failed compiling CBACT02C.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBACT03C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "EXIT is invalid here",
+   "log": "CBACT03C.cbl:116:12: error: EXIT is invalid here\n  116 |            EXIT.\n      |            ^~~~~\nCBACT03C.cbl:134:12: error: EXIT is invalid here\n  134 |            EXIT.\n      |            ^~~~~\nCBACT03C.cbl:152:12: error: EXIT is invalid here\n  152 |            EXIT.\n      |            ^~~~~\nCBACT03C.cbl:174:12: error: EXIT is invalid here\n  174 |            EXIT.\n      |            ^~~~~\ncobol1: error: failed compiling CBACT03C.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBACT04C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "\u2018missing separator space\u2019 requires \u2018-dialect mf or gnu\u2019",
+   "log": "IT is invalid here\n  323 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:348:12: error: EXIT is invalid here\n  348 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:370:12: error: EXIT is invalid here\n  370 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:391:12: error: EXIT is invalid here\n  391 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:413:12: error: EXIT is invalid here\n  413 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:440:12: error: EXIT is invalid here\n  440 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:460:12: error: EXIT is invalid here\n  460 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:515:12: error: EXIT is invalid here\n  515 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:538:12: error: EXIT is invalid here\n  538 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:557:12: error: EXIT is invalid here\n  557 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:575:12: error: EXIT is invalid here\n  575 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:593:12: error: EXIT is invalid here\n  593 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:611:12: error: EXIT is invalid here\n  611 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:626:12: error: EXIT is invalid here\n  626 |            EXIT.\n      |            ^~~~~\nCBACT04C.cbl:648:12: error: EXIT is invalid here\n  648 |            EXIT.\n      |            ^~~~~\ncobol1: error: failed compiling CBACT04C.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBCUS01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "EXIT is invalid here",
+   "log": "CBCUS01C.cbl:116:12: error: EXIT is invalid here\n  116 |            EXIT.\n      |            ^~~~~\nCBCUS01C.cbl:134:12: error: EXIT is invalid here\n  134 |            EXIT.\n      |            ^~~~~\nCBCUS01C.cbl:152:12: error: EXIT is invalid here\n  152 |            EXIT.\n      |            ^~~~~\nCBCUS01C.cbl:174:12: error: EXIT is invalid here\n  174 |            EXIT.\n      |            ^~~~~\ncobol1: error: failed compiling CBCUS01C.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBEXPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "EXPORT-SEQUENCE-NUM of EXPORT-OUTPUT is not defined in file description",
+   "log": "CBEXPORT.cbl:90:12: warning: RECORDING MODE ignored [-Wrecording-mode]\n   90 |            RECORDING MODE IS F\n      |            ^~~~~~~~~~~~~~~~~~~ \nCBEXPORT.cbl:68:30: error: line 68: EXPORT-SEQUENCE-NUM of EXPORT-OUTPUT is not defined in file description\n   68 |                RECORD KEY IS EXPORT-SEQUENCE-NUM\n      |                              ^~~~~~~~~~~~~~~~~~~ \ncobol1: error: failed compiling CBEXPORT.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBIMPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "EXPORT-SEQUENCE-NUM of EXPORT-INPUT is not defined in file description",
+   "log": "CBIMPORT.cbl:77:12: warning: RECORDING MODE ignored [-Wrecording-mode]\n   77 |            RECORDING MODE IS F\n      |            ^~~~~~~~~~~~~~~~~~~ \nCBIMPORT.cbl:82:12: warning: RECORDING MODE ignored [-Wrecording-mode]\n   82 |            RECORDING MODE IS F\n      |            ^~~~~~~~~~~~~~~~~~~ \nCBIMPORT.cbl:87:12: warning: RECORDING MODE ignored [-Wrecording-mode]\n   87 |            RECORDING MODE IS F\n      |            ^~~~~~~~~~~~~~~~~~~ \nCBIMPORT.cbl:92:12: warning: RECORDING MODE ignored [-Wrecording-mode]\n   92 |            RECORDING MODE IS F\n      |            ^~~~~~~~~~~~~~~~~~~ \nCBIMPORT.cbl:97:12: warning: RECORDING MODE ignored [-Wrecording-mode]\n   97 |            RECORDING MODE IS F\n      |            ^~~~~~~~~~~~~~~~~~~ \nCBIMPORT.cbl:102:12: warning: RECORDING MODE ignored [-Wrecording-mode]\n  102 |            RECORDING MODE IS F\n      |            ^~~~~~~~~~~~~~~~~~~ \nCBIMPORT.cbl:107:12: warning: RECORDING MODE ignored [-Wrecording-mode]\n  107 |            RECORDING MODE IS F\n      |            ^~~~~~~~~~~~~~~~~~~ \nCBIMPORT.cbl:40:30: error: line 40: EXPORT-SEQUENCE-NUM of EXPORT-INPUT is not defined in file description\n   40 |                RECORD KEY IS EXPORT-SEQUENCE-NUM\n      |                              ^~~~~~~~~~~~~~~~~~~ \ncobol1: error: failed compiling CBIMPORT.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBTRN01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "EXIT is invalid here",
+   "log": "CBTRN01C.cbl:225:12: error: EXIT is invalid here\n  225 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:268:12: error: EXIT is invalid here\n  268 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:287:12: error: EXIT is invalid here\n  287 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:305:12: error: EXIT is invalid here\n  305 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:323:12: error: EXIT is invalid here\n  323 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:341:12: error: EXIT is invalid here\n  341 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:359:12: error: EXIT is invalid here\n  359 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:377:12: error: EXIT is invalid here\n  377 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:395:12: error: EXIT is invalid here\n  395 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:413:12: error: EXIT is invalid here\n  413 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:431:12: error: EXIT is invalid here\n  431 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:449:12: error: EXIT is invalid here\n  449 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:467:12: error: EXIT is invalid here\n  467 |            EXIT.\n      |            ^~~~~\nCBTRN01C.cbl:489:12: error: EXIT is invalid here\n  489 |            EXIT.\n      |            ^~~~~\ncobol1: error: failed compiling CBTRN01C.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBTRN02C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "EXIT is invalid here",
+   "log": "IT is invalid here\n  378 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:392:12: error: EXIT is invalid here\n  392 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:422:12: error: EXIT is invalid here\n  422 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:444:12: error: EXIT is invalid here\n  444 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:465:12: error: EXIT is invalid here\n  465 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:501:12: error: EXIT is invalid here\n  501 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:579:12: error: EXIT is invalid here\n  579 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:598:12: error: EXIT is invalid here\n  598 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:616:12: error: EXIT is invalid here\n  616 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:635:12: error: EXIT is invalid here\n  635 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:653:12: error: EXIT is invalid here\n  653 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:671:12: error: EXIT is invalid here\n  671 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:690:12: error: EXIT is invalid here\n  690 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:705:12: error: EXIT is invalid here\n  705 |            EXIT.\n      |            ^~~~~\nCBTRN02C.cbl:727:12: error: EXIT is invalid here\n  727 |            EXIT.\n      |            ^~~~~\ncobol1: error: failed compiling CBTRN02C.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBTRN03C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "\u2018missing separator space\u2019 requires \u2018-dialect mf or gnu\u2019",
+   "log": "IT is invalid here\n  410 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:428:12: error: EXIT is invalid here\n  428 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:446:12: error: EXIT is invalid here\n  446 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:464:12: error: EXIT is invalid here\n  464 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:482:12: error: EXIT is invalid here\n  482 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:492:12: error: EXIT is invalid here\n  492 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:502:12: error: EXIT is invalid here\n  502 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:512:12: error: EXIT is invalid here\n  512 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:530:12: error: EXIT is invalid here\n  530 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:548:12: error: EXIT is invalid here\n  548 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:567:12: error: EXIT is invalid here\n  567 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:585:12: error: EXIT is invalid here\n  585 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:603:12: error: EXIT is invalid here\n  603 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:621:12: error: EXIT is invalid here\n  621 |            EXIT.\n      |            ^~~~~\nCBTRN03C.cbl:646:12: error: EXIT is invalid here\n  646 |            EXIT.\n      |            ^~~~~\ncobol1: error: failed compiling CBTRN03C.cbl\n"
+  },
+  {
+   "file": "app/cbl/CBSTM03A.CBL",
+   "generated": false,
+   "ok": false,
+   "error": "CBSTM03A.CBL:462:19: error: DATA-ITEM 'CUST-FIRST-NAME' not found",
+   "log": "CBSTM03A.CBL:462:19: error: DATA-ITEM 'CUST-FIRST-NAME' not found\n  462 |            STRING CUST-FIRST-NAME DELIMITED BY ' '\n      |                   ^~~~~~~~~~~~~~~~\nCBSTM03A.CBL:470:17: error: DATA-ITEM 'CUST-ADDR-LINE-1' not found\n  470 |            MOVE CUST-ADDR-LINE-1 TO ST-ADD1.\n      |                 ^~~~~~~~~~~~~~~~~\nCBSTM03A.CBL:471:17: error: DATA-ITEM 'CUST-ADDR-LINE-2' not found\n  471 |            MOVE CUST-ADDR-LINE-2 TO ST-ADD2.\n      |                 ^~~~~~~~~~~~~~~~~\nCBSTM03A.CBL:472:19: error: DATA-ITEM 'CUST-ADDR-LINE-3' not found\n  472 |            STRING CUST-ADDR-LINE-3 DELIMITED BY ' '\n      |                   ^~~~~~~~~~~~~~~~~\nCBSTM03A.CBL:485:17: error: DATA-ITEM 'CUST-FICO-CREDIT-SCORE' not found\n  485 |            MOVE CUST-FICO-CREDIT-SCORE TO ST-FICO-SCORE.\n      |                 ^~~~~~~~~~~~~~~~~~~~~~~\ncobol1: error: failed compiling CBSTM03A.CBL\n"
+  },
+  {
+   "file": "app/cbl/CBSTM03B.CBL",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CSUTLDTC.cbl",
+   "generated": false,
+   "ok": true
+  }
+ ]
+}

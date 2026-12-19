@@ -1,0 +1,162 @@
+{
+ "project": "AWS CardDemo (batch)",
+ "project_commit": "59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e",
+ "compiler": "ourobol",
+ "compiler_id": "ourobol",
+ "compiler_version": "ourobol 4647bb59d221f3e76dc2397485b5fc23b1883cae",
+ "input": "expanded",
+ "files": 13,
+ "ok": 0,
+ "generated_included": false,
+ "seconds": 0.3,
+ "blockers": [
+  {
+   "kind": "ASSIGN TO needs a literal file name (at CUSTFILE)",
+   "files": 2,
+   "example": "ASSIGN TO needs a literal file name (at CUSTFILE)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at DALYTRAN)",
+   "files": 2,
+   "example": "ASSIGN TO needs a literal file name (at DALYTRAN)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at ACCTFILE)",
+   "files": 1,
+   "example": "ASSIGN TO needs a literal file name (at ACCTFILE)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at CARDFILE)",
+   "files": 1,
+   "example": "ASSIGN TO needs a literal file name (at CARDFILE)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at XREFFILE)",
+   "files": 1,
+   "example": "ASSIGN TO needs a literal file name (at XREFFILE)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at TCATBALF)",
+   "files": 1,
+   "example": "ASSIGN TO needs a literal file name (at TCATBALF)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at EXPFILE)",
+   "files": 1,
+   "example": "ASSIGN TO needs a literal file name (at EXPFILE)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at TRANFILE)",
+   "files": 1,
+   "example": "ASSIGN TO needs a literal file name (at TRANFILE)"
+  },
+  {
+   "kind": "unterminated literal (no continuation lines)",
+   "files": 1,
+   "example": "unterminated literal (no continuation lines)"
+  },
+  {
+   "kind": "ASSIGN TO needs a literal file name (at TRNXFILE)",
+   "files": 1,
+   "example": "ASSIGN TO needs a literal file name (at TRNXFILE)"
+  },
+  {
+   "kind": "hexadecimal literals are not supported",
+   "files": 1,
+   "example": "hexadecimal literals are not supported"
+  }
+ ],
+ "rows": [
+  {
+   "file": "app/cbl/CBACT01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at ACCTFILE)",
+   "log": "ourobol: line 10: ASSIGN TO needs a literal file name (at ACCTFILE)\n"
+  },
+  {
+   "file": "app/cbl/CBACT02C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at CARDFILE)",
+   "log": "ourobol: line 10: ASSIGN TO needs a literal file name (at CARDFILE)\n"
+  },
+  {
+   "file": "app/cbl/CBACT03C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at XREFFILE)",
+   "log": "ourobol: line 10: ASSIGN TO needs a literal file name (at XREFFILE)\n"
+  },
+  {
+   "file": "app/cbl/CBACT04C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at TCATBALF)",
+   "log": "ourobol: line 9: ASSIGN TO needs a literal file name (at TCATBALF)\n"
+  },
+  {
+   "file": "app/cbl/CBCUS01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at CUSTFILE)",
+   "log": "ourobol: line 10: ASSIGN TO needs a literal file name (at CUSTFILE)\n"
+  },
+  {
+   "file": "app/cbl/CBEXPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at CUSTFILE)",
+   "log": "ourobol: line 7: ASSIGN TO needs a literal file name (at CUSTFILE)\n"
+  },
+  {
+   "file": "app/cbl/CBIMPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at EXPFILE)",
+   "log": "ourobol: line 7: ASSIGN TO needs a literal file name (at EXPFILE)\n"
+  },
+  {
+   "file": "app/cbl/CBTRN01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at DALYTRAN)",
+   "log": "ourobol: line 10: ASSIGN TO needs a literal file name (at DALYTRAN)\n"
+  },
+  {
+   "file": "app/cbl/CBTRN02C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at DALYTRAN)",
+   "log": "ourobol: line 10: ASSIGN TO needs a literal file name (at DALYTRAN)\n"
+  },
+  {
+   "file": "app/cbl/CBTRN03C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at TRANFILE)",
+   "log": "ourobol: line 10: ASSIGN TO needs a literal file name (at TRANFILE)\n"
+  },
+  {
+   "file": "app/cbl/CBSTM03A.CBL",
+   "generated": false,
+   "ok": false,
+   "error": "unterminated literal (no continuation lines)",
+   "log": "ourobol: line 208: unterminated literal (no continuation lines)\n"
+  },
+  {
+   "file": "app/cbl/CBSTM03B.CBL",
+   "generated": false,
+   "ok": false,
+   "error": "ASSIGN TO needs a literal file name (at TRNXFILE)",
+   "log": "ourobol: line 7: ASSIGN TO needs a literal file name (at TRNXFILE)\n"
+  },
+  {
+   "file": "app/cbl/CSUTLDTC.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "hexadecimal literals are not supported",
+   "log": "ourobol: line 46: hexadecimal literals are not supported\n"
+  }
+ ]
+}

@@ -8,7 +8,7 @@
  "files": 182,
  "ok": 0,
  "generated_included": true,
- "seconds": 4.3,
+ "seconds": 7.5,
  "blockers": [
   {
    "kind": "hexadecimal literals are not supported",

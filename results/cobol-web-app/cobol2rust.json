@@ -1,0 +1,28 @@
+{
+ "project": "cobol-web-app",
+ "project_commit": "3ec2caf92da28ccfaae0d6fb331307f82c9165d0",
+ "compiler": "cobol2rust",
+ "compiler_id": "cobol2rust",
+ "compiler_version": "cobol2rust 5cc4ca3e048ccdb4739f9c2fd0f5781b30ccc55f",
+ "input": "raw",
+ "files": 1,
+ "ok": 0,
+ "generated_included": false,
+ "seconds": 0.1,
+ "blockers": [
+  {
+   "kind": "USAGE NAME is not supported (cobolNrust models numbers as iN/fN",
+   "files": 1,
+   "example": "USAGE COMP-5 is not supported (cobol2rust models numbers as i64/f64"
+  }
+ ],
+ "rows": [
+  {
+   "file": "habits.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "USAGE COMP-5 is not supported (cobol2rust models numbers as i64/f64",
+   "log": "error: line 40: USAGE COMP-5 is not supported (cobol2rust models numbers as i64/f64; only DISPLAY and COMP-3 storage are handled)\n"
+  }
+ ]
+}

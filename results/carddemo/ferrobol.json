@@ -1,0 +1,142 @@
+{
+ "project": "AWS CardDemo (batch)",
+ "project_commit": "59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e",
+ "compiler": "ferrobol",
+ "compiler_id": "ferrobol",
+ "compiler_version": "ferrobol ddfa03a546f2e6d39160aa4be664144cd2d99325",
+ "input": "raw",
+ "files": 13,
+ "ok": 0,
+ "generated_included": false,
+ "seconds": 0.2,
+ "blockers": [
+  {
+   "kind": "expected a statement, found '\u2026'",
+   "files": 6,
+   "example": "expected a statement, found 'ZERO'"
+  },
+  {
+   "kind": "expected a level number, found '\u2026'",
+   "files": 2,
+   "example": "expected a level number, found 'E'"
+  },
+  {
+   "kind": "ACCEPT statement is not supported",
+   "files": 1,
+   "example": "ACCEPT statement is not supported"
+  },
+  {
+   "kind": "FUNCTION NAME is only supported inside COMPUTE expressions",
+   "files": 1,
+   "example": "FUNCTION CURRENT-DATE is only supported inside COMPUTE expressions"
+  },
+  {
+   "kind": "PICTURE N(N).N- of NAME is not supported (only N, S, V and X pictures)",
+   "files": 1,
+   "example": "PICTURE 9(9).99- of ST-CURR-BAL is not supported (only 9, S, V and X pictures)"
+  },
+  {
+   "kind": "PERFORM ... THRU is not supported",
+   "files": 1,
+   "example": "PERFORM ... THRU is not supported"
+  },
+  {
+   "kind": "qualified name NAME OF NAME is not supported",
+   "files": 1,
+   "example": "qualified name VSTRING-LENGTH OF WS-DATE-TO-TEST is not supported"
+  }
+ ],
+ "rows": [
+  {
+   "file": "app/cbl/CBACT01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "parse error: CBACT01C.cbl:389:21: error: cobfront: expected a statement, found 'ZERO'\nCBACT01C.cbl:394:26: error: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBACT02C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "parse error: CBACT02C.cbl:137:21: error: cobfront: expected a statement, found 'ZERO'\nCBACT02C.cbl:142:26: error: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBACT03C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "parse error: CBACT03C.cbl:137:21: error: cobfront: expected a statement, found 'ZERO'\nCBACT03C.cbl:142:26: error: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBACT04C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a level number, found 'E'",
+   "log": "parse error: CBACT04C.cbl:152:74: error: cobfront: expected a level number, found 'E'\nCBACT04C.cbl:153:74: error: cobfront: expected a level number, found '-'\nCBACT04C.cbl:154:74: error: cobfront: expected a level number, found 'M'\nCBACT04C.cbl:155:74: error: cobfront: expected a level number, found '-'\nCBACT04C.cbl:156:74: error: cobfront: expected a level number, found 'D'\nCBACT04C.cbl:157:74: error: cobfront: expected a level number, found '-'\nCBACT04C.cbl:158:74: error: cobfront: expected a level number, found 'U'\n"
+  },
+  {
+   "file": "app/cbl/CBCUS01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "parse error: CBCUS01C.cbl:137:21: error: cobfront: expected a statement, found 'ZERO'\nCBCUS01C.cbl:142:26: error: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBEXPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "ACCEPT statement is not supported",
+   "log": "parse error: line 175: ACCEPT statement is not supported\n"
+  },
+  {
+   "file": "app/cbl/CBIMPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "FUNCTION CURRENT-DATE is only supported inside COMPUTE expressions",
+   "log": "parse error: line 178: FUNCTION CURRENT-DATE is only supported inside COMPUTE expressions\n"
+  },
+  {
+   "file": "app/cbl/CBTRN01C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "parse error: CBTRN01C.cbl:362:21: error: cobfront: expected a statement, found 'ZERO'\nCBTRN01C.cbl:380:21: error: cobfront: expected a statement, found 'ZERO'\nCBTRN01C.cbl:398:21: error: cobfront: expected a statement, found 'ZERO'\nCBTRN01C.cbl:416:21: error: cobfront: expected a statement, found 'ZERO'\nCBTRN01C.cbl:434:21: error: cobfront: expected a statement, found 'ZERO'\nCBTRN01C.cbl:452:21: error: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBTRN02C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a level number, found 'E'",
+   "log": "parse error: CBTRN02C.cbl:161:74: error: cobfront: expected a level number, found 'E'\nCBTRN02C.cbl:162:74: error: cobfront: expected a level number, found '-'\nCBTRN02C.cbl:163:74: error: cobfront: expected a level number, found 'M'\nCBTRN02C.cbl:164:74: error: cobfront: expected a level number, found '-'\nCBTRN02C.cbl:165:74: error: cobfront: expected a level number, found 'D'\nCBTRN02C.cbl:166:74: error: cobfront: expected a level number, found '-'\nCBTRN02C.cbl:167:74: error: cobfront: expected a level number, found 'U'\n"
+  },
+  {
+   "file": "app/cbl/CBTRN03C.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "expected a statement, found 'ZERO'",
+   "log": "parse error: CBTRN03C.cbl:515:21: error: cobfront: expected a statement, found 'ZERO'\nCBTRN03C.cbl:520:25: error: cobfront: expected a statement, found 'ZERO'\nCBTRN03C.cbl:533:21: error: cobfront: expected a statement, found 'ZERO'\nCBTRN03C.cbl:538:25: error: cobfront: expected a statement, found 'ZERO'\n"
+  },
+  {
+   "file": "app/cbl/CBSTM03A.CBL",
+   "generated": false,
+   "ok": false,
+   "error": "PICTURE 9(9).99- of ST-CURR-BAL is not supported (only 9, S, V and X pictures)",
+   "log": "parse error: line 113: PICTURE 9(9).99- of ST-CURR-BAL is not supported (only 9, S, V and X pictures)\n"
+  },
+  {
+   "file": "app/cbl/CBSTM03B.CBL",
+   "generated": false,
+   "ok": false,
+   "error": "PERFORM ... THRU is not supported",
+   "log": "parse error: line 120: PERFORM ... THRU is not supported\n"
+  },
+  {
+   "file": "app/cbl/CSUTLDTC.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "qualified name VSTRING-LENGTH OF WS-DATE-TO-TEST is not supported",
+   "log": "parse error: line 30: qualified name VSTRING-LENGTH OF WS-DATE-TO-TEST is not supported\n"
+  }
+ ]
+}
