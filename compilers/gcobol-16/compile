@@ -1,7 +1,19 @@
 #!/usr/bin/env bash
 . "$(dirname "$0")/../common.sh"
+G=${GCOBOL:-gcobol-16}
 args=(-c "-f${WILD_FORMAT:-fixed}-form")
 [ -n "${WILD_DIALECT:-}" ] && args+=(-dialect "$WILD_DIALECT")
+# For GnuCOBOL code, do what GCC's gcobc wrapper does: prepend the
+# STORED-CHAR-LENGTH function that gcobol ships for GnuCOBOL programs.
+# (Ubuntu's gcobc-16 snapshot looks for it in a directory the package
+# doesn't install, so it is found by hand here.)
+if [ "${WILD_DIALECT:-}" = gnu ]; then
+  inst=$("$G" -print-search-dirs | sed -n 's/^install: //p')
+  for u in "$inst"cobol/compat/gnu/cpy/stored-char-length.cpy \
+           "$inst"cobol/compat/gnu/udf/stored-char-length.cbl; do
+    [ -f "$u" ] && { args+=(-include "$u"); break; }
+  done
+fi
 for d in "${INCS[@]}"; do args+=(-I "$d"); done
 for d in "${DEFS[@]}"; do args+=("-D$d"); done
-exec "${GCOBOL:-gcobol-16}" "${args[@]}" "${FLAGS[@]}" -o "$OUT/$BASE.o" "$SRC"
+exec "$G" "${args[@]}" "${FLAGS[@]}" -o "$OUT/$BASE.o" "$SRC"

@@ -1,0 +1,18 @@
+# AWS CardDemo, a credit-card mainframe application written for IBM
+# Enterprise COBOL, CICS, VSAM and JCL. Used unmodified at the commit below
+# under its Apache-2.0 license.
+#
+# Only the batch programs (CB*, CS*) are compiled: the CO* programs are CICS
+# transactions (EXEC CICS), which no compiler here translates.
+
+name = "AWS CardDemo (batch)"
+repo = "https://github.com/aws-samples/aws-mainframe-modernization-carddemo"
+commit = "59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e"
+license = "Apache-2.0"
+format = "fixed"
+dialect = "ibm"
+sources = ["app/cbl/CB*.cbl", "app/cbl/CB*.CBL", "app/cbl/CS*.cbl"]
+copybook_dirs = ["app/cpy"]
+
+[flags]
+gnucobol-32 = "-std=ibm"

@@ -109,6 +109,8 @@ def expand_fixed(p, src, dst):
         cmd += ["-I", d]
     for kv in defines(p).split():
         cmd.append("-D" + kv)
+    # the project's GnuCOBOL flags (-std=ibm and the like) shape -E too
+    cmd += shlex.split(p.get("flags", {}).get("gnucobol-32", ""))
     r = subprocess.run(cmd + [src], text=True, capture_output=True,
                        errors="replace")
     if r.returncode:
@@ -248,6 +250,9 @@ def run(p, cid):
             except subprocess.TimeoutExpired:
                 ok, log = False, f"timed out after {TIMEOUT}s"
             row["ok"] = ok
+            # directories can hold spaces; leave just the file names
+            log = log.replace(os.path.dirname(src) + "/", "")
+            log = log.replace(str(p["dir"]) + "/", "").replace(tmp + "/", "")
             if not ok:
                 row["error"] = first_error(log)
                 row["log"] = log[-1500:]

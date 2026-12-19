@@ -1,0 +1,15 @@
+# The Open Mainframe Project's COBOL Programming Course: the lab programs of
+# course 2, written for IBM Enterprise COBOL. Used unmodified at the commit
+# below under its CC BY 4.0 license. The DB2 labs of course 3 (EXEC SQL)
+# are left out.
+
+name = "COBOL Programming Course labs"
+repo = "https://github.com/openmainframeproject/cobol-programming-course"
+commit = "780b1c9624e066b9d784a738896e493282c5fbf4"
+license = "CC-BY-4.0"
+format = "fixed"
+dialect = "ibm"
+sources = ["COBOL Programming Course #2 - Learning COBOL/Labs/cbl/*.cobol"]
+
+[flags]
+gnucobol-32 = "-std=ibm"

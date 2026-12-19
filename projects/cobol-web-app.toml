@@ -1,0 +1,19 @@
+# A habit-tracker web app in GnuCOBOL, HTTP server included, by Nick
+# Friedrich. Used unmodified at the commit below under its MIT license.
+
+name = "cobol-web-app"
+repo = "https://github.com/nick-friedrich/cobol-web-app"
+commit = "3ec2caf92da28ccfaae0d6fb331307f82c9165d0"
+license = "MIT"
+format = "free"
+dialect = "gnu"
+sources = ["*.cbl"]
+
+[flags]
+gnucobol-32 = "-fstatic-call"
+gcobol-16 = "-Wno-call-literal"
+
+# The README's own build line.
+[reference]
+compiler = "gnucobol-32"
+run = "cobc -x -free -fstatic-call habits.cbl -o habits"

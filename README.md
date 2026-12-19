@@ -37,52 +37,49 @@ Its own build and tests with GnuCOBOL 3.2: **pass**.
 
 <!-- results:end -->
 
-### CobolCraft: what stops each compiler
+### What stops each compiler
 
-GnuCOBOL 3.2 is what CobolCraft is written for. Every file compiles, and
-the project's own build (code generation from Mojang's `server.jar`, the
-server binary, its unit tests) runs in CI's `prepare` job.
+**CobolCraft** (GnuCOBOL, free format). GnuCOBOL 3.2 compiles every file,
+and the project's own build (code generation from Mojang's `server.jar`,
+the server binary, its unit tests) passes in CI's `prepare` job.
 
-**gcobol 16** gets furthest. Read with `-dialect gnu -Wno-call-literal`,
-what is left is GnuCOBOL extensions plus one crash:
+- **gcobol 16** reads it with `-dialect gnu -Wno-call-literal`, plus the
+  `STORED-CHAR-LENGTH` function that gcobol ships for GnuCOBOL code (GCC's
+  `gcobc` wrapper adds it; Ubuntu's `gcobc-16` snapshot looks for it in the
+  wrong directory, so the adapter adds it by hand). What is left:
+  bitwise `B-AND`/`B-OR`/`B-SHIFT-L`/`B-SHIFT-R` (still commented out in
+  GCC trunk's scanner), hexadecimal numeric literals `H'05'`, `LOCATION` as
+  a data name (reserved in gcobol), `PROCEDURE DIVISION CHAINING`, `MOVE`
+  from an index, and an internal compiler error on
+  `PERFORM item(subscript) TIMES ... END-PERFORM`, already rewritten in GCC
+  trunk (Ubuntu's `gcobol-16` is a March 2026 snapshot).
+- **ferrobol** and **cobol2rust** read through cobfront. Its first gap now
+  is `OCCURS` with a level-78 constant as the count (`OCCURS
+  CHUNK-QUEUE-LENGTH TIMES`). Then ferrobol's own: `FUNCTION TRIM` outside
+  `COMPUTE`, `ANY LENGTH`, `FLOAT-LONG`, `PROGRAM-POINTER`, `BINARY-DOUBLE`;
+  and cobol2rust's: `LINKAGE SECTION`, more than one program per file,
+  `>>IF`, `USAGE POINTER`.
+- **ourobol** gets each file after `cobc -E` (copybooks and `>>IF`
+  expanded), reflowed to fixed format; CI checks the reflow by compiling
+  every expanded file with GnuCOBOL. Then: hexadecimal literals `X'..'`,
+  level 78, `LINKAGE SECTION`, `PROGRAM-POINTER`, `EXTERNAL`, `GLOBAL`.
 
-- `FUNCTION STORED-CHAR-LENGTH` (a GnuCOBOL intrinsic): 31 files.
-- Bitwise operators `B-AND`, `B-OR`, `B-SHIFT-L`, `B-SHIFT-R` in `COMPUTE`: 6 files.
-- Hexadecimal numeric literals `H'05'` (read as a data item named `H`): 3 files.
-- `LOCATION` taken as a reserved word, so a data item of that name is a syntax error: 3 files.
-- `PROCEDURE DIVISION CHAINING`: 1 file (`codegen.cob`).
-- `MOVE` from an index to a numeric item: 1 file.
-- **Internal compiler error** in `parser_perform_inline_times` on
-  `PERFORM PATTERN-SLOT-OPTIONS(MULTI-CHOICE-SLOT-INDEX) TIMES`
-  (`src/parsers/recipe/shaped.cob`), worth reporting upstream.
+**cobol-web-app** (GnuCOBOL, free format, one file). GnuCOBOL builds it
+with the README's own command. gcobol 16 hits an internal compiler error
+on a level-01 `REDEFINES ... OCCURS` table under `-dialect gnu`.
 
-**ferrobol** and **cobol2rust** both read through cobfront, so its gaps
-stop both first:
+**AWS CardDemo, batch programs** (IBM Enterprise COBOL, fixed format). The
+CICS transactions (`CO*`) are left out. Two programs refer to a field that
+isn't in their record (`EXPORT-SEQUENCE-NUM`), so GnuCOBOL and gcobol both
+reject them: the code, not the compilers. gcobol rejects `EXIT` as a
+statement inside a paragraph, where IBM accepts it. ourobol stops at
+`ASSIGN TO ddname`: mainframe code names files by DD name, not a literal.
 
-- `BINARY-LONG-LONG` (GnuCOBOL's other name for `BINARY-DOUBLE`): 55 files.
-  Fixed in [cobfront#4](https://github.com/iladin/cobfront/pull/4); both
-  compilers need a cobfront pin bump to see it.
-- `OCCURS` with a level-78 constant as the count (`OCCURS PLAYER-CAPACITY TIMES`): 40 files.
-- `>>IF` conditional compilation, and no `-D` to define `GCVERSION`: 8 files.
-
-Then ferrobol's own: `FUNCTION TRIM` outside `COMPUTE` (21), `ANY LENGTH`
-linkage items, `PROGRAM-POINTER`, `FLOAT-LONG`/`FLOAT-SHORT` and `EXTERNAL`.
-cobol2rust's own: `LINKAGE SECTION` (39 files), more than one program per
-file (13), `USAGE POINTER`/`FLOAT`, `INITIALIZE`. cobol2rust ignored `-I`
-with its default backend, so every file stopped at "copybook not found";
-that is fixed in [cobol2rust#18](https://github.com/iladin/cobol2rust/pull/18),
-which moves its blockers to the ones above (7 files compile either way).
-
-**ourobol** reads fixed format without `COPY`, so it gets each file after
-`cobc -E` (copybooks and `>>IF` expanded) reflowed to fixed format. CI
-checks the reflow by compiling every expanded file with GnuCOBOL again.
-What stops it: hexadecimal literals `X'..'` (49 files), level 78 (43),
-`LINKAGE SECTION` (34), `PROGRAM-POINTER` and other USAGEs, `EXTERNAL`,
-`GLOBAL`, `LOCAL-STORAGE`.
-
-Every CobolCraft file is a subprogram called from `main.cob` and uses
-linkage items, so `LINKAGE SECTION` and `CALL ... USING` are the gate for
-cobol2rust and ourobol, which don't have them yet.
+**COBOL Programming Course labs** (IBM Enterprise COBOL, fixed format).
+gcobol 16 compiles every lab. GnuCOBOL 3.2 rejects 14 of them, even with
+`-std=ibm`: `PROGRAM-ID. CBL0001` has no period, which IBM's compiler
+tolerates. cobfront stops on the same line, so ferrobol and cobol2rust
+match GnuCOBOL there.
 
 ## Adding a project
 
