@@ -1,0 +1,181 @@
+{
+ "project": "COBOL Programming Course labs",
+ "project_commit": "780b1c9624e066b9d784a738896e493282c5fbf4",
+ "compiler": "GnuCOBOL 3.2",
+ "compiler_id": "gnucobol-32",
+ "compiler_version": "cobc (GnuCOBOL) 3.2.0",
+ "input": "raw",
+ "files": 25,
+ "ok": 10,
+ "generated_included": false,
+ "seconds": 1.1,
+ "blockers": [
+  {
+   "kind": "syntax error, unexpected ENVIRONMENT",
+   "files": 14,
+   "example": "syntax error, unexpected ENVIRONMENT"
+  },
+  {
+   "kind": "'\u2026' is not a numeric or numeric-edited name",
+   "files": 1,
+   "example": "'GROSS-PAY' is not a numeric or numeric-edited name"
+  }
+ ],
+ "rows": [
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/ADDAMT.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0001.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0001.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Fun.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0002.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0002.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Fun.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0004.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0004.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Formatted\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0005.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0005.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Formatted\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0006.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0006.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Boolean.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0007.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0007.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Boolean.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0008.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0008.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Mathwiz.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0009.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0009.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Mathwiz.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0010.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0010.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Computational.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0011.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0011.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Intrisic.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0012.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0012.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Intrisic.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0013.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0014.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0015.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0033.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL0033.cobol:10: error: syntax error, unexpected ENVIRONMENT\n    8 |        AUTHOR.        Otto B. Fun.\n    9 |       *--------------------\n   10 >        ENVIRONMENT DIVISION.\n   11 |       *--------------------\n   12 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL006A.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBL006A.cobol:173: warning: line not terminated by a newline [-Wmissing-newline]\n  171 |            MOVE LAST-NAME    TO  LAST-NAME-O.\n  172 |            WRITE PRINT-REC.\n  173 >       *<EOF>\nCBL006A.cobol:7: error: syntax error, unexpected ENVIRONMENT\n    5 |        AUTHOR.       Athar Ramzan\n    6 |       *--------------------\n    7 >        ENVIRONMENT DIVISION.\n    8 |       *--------------------\n    9 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC1.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "syntax error, unexpected ENVIRONMENT",
+   "log": "CBLC1.cobol:171: warning: line not terminated by a newline [-Wmissing-newline]\n  169 |            MOVE LAST-NAME    TO  LAST-NAME-O.\n  170 |            WRITE PRINT-REC.\n  171 >       *<EOF>\nCBLC1.cobol:7: error: syntax error, unexpected ENVIRONMENT\n    5 |        AUTHOR.        Otto B. Boolean.\n    6 |       *--------------------\n    7 >        ENVIRONMENT DIVISION.\n    8 |       *--------------------\n    9 |        INPUT-OUTPUT SECTION.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC2.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/COBOL.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/HELLO.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/PAYROL00.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/PAYROL0X.cobol",
+   "generated": false,
+   "ok": false,
+   "error": "'GROSS-PAY' is not a numeric or numeric-edited name",
+   "log": "PAYROL0X.cobol:25: error: 'GROSS-PAY' is not a numeric or numeric-edited name\n   23 |            MOVE 23 TO RATE.\n   24 |       ****** Calculation using COMPUTE reserved word verb\n   25 >            COMPUTE GROSS-PAY = HOURS * RATE.\n   26 |       ****** DISPLAY statements\n   27 |            DISPLAY \"Name: \" WHO.\n"
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/SRCHBIN.cobol",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/SRCHSER.cobol",
+   "generated": false,
+   "ok": true
+  }
+ ]
+}

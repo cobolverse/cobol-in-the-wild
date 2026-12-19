@@ -8,7 +8,7 @@
  "files": 182,
  "ok": 164,
  "generated_included": true,
- "seconds": 84.6,
+ "seconds": 57.9,
  "blockers": [
   {
    "kind": "syntax error, unexpected NAME",
@@ -759,7 +759,7 @@
    "generated": false,
    "ok": false,
    "error": "internal compiler error: parser_perform_inline_times:9460: ignoring subscripts",
-   "log": "       ~~~~~~\n  173 |             END-PERFORM\n      |             ~~~~~~~~~~~ \n0x15ff7bf emit_diagnostic_valist(diagnostics::kind, unsigned long, diagnostics::option_id, char const*, __va_list_tag (*) [1])\n\t../../src/gcc/diagnostic-global-context.cc:135\n0x219ff1b cbl_internal_error(char const*, ...)\n\t../../src/gcc/cobol/util.cc:3440\n0x207c6cf parser_perform_inline_times(cbl_perform_tgt_t*, cbl_refer_t)\n\t../../src/gcc/cobol/genapi.cc:9460\n0x20f9695 parser_perform_inline_times(cbl_perform_tgt_t*, cbl_refer_t)\n\t../../src/gcc/cobol/genapi.cc:9441\n0x20f9695 yyparse()\n\t../../src/gcc/cobol/parse.y:7920\n0x21a18ed parse_file\n\t../../src/gcc/cobol/util.cc:3373\n0x21a18ed cobol_parse_files(int, char const**)\n\t../../src/gcc/cobol/util.cc:3427\n/usr/libexec/gcc/x86_64-linux-gnu/16/cobol1 shaped.cob -quiet -dialect gnu -dumpdir out/ -dumpbase shaped.cob -dumpbase-ext .cob -mtune=generic -march=x86-64 -Wno-call-literal -ffree-form -D GCVERSION=32 -I src/_copybooks/assert -I src/_copybooks/callbacks -I src/_copybooks/constants -I src/_copybooks/procedures -I src/_copybooks/state -I src/_copybooks/structs -I codegen/_copybooks -I tests/_copybooks -ffree-form -dialect gnu -include /usr/lib/gcc/x86_64-linux-gnu/16/cobol/compat/gnu/udf/stored-char-length.cbl -Wno-call-literal -o /tmp/cclobLxY.s\nPlease submit a full bug report, with preprocessed source (by using -freport-bug).\nPlease include the complete backtrace with any bug report.\nSee <file:///usr/share/doc/gcc-16/README.Bugs> for instructions.\n"
+   "log": "       ~~~~~~\n  173 |             END-PERFORM\n      |             ~~~~~~~~~~~ \n0x15ff7bf emit_diagnostic_valist(diagnostics::kind, unsigned long, diagnostics::option_id, char const*, __va_list_tag (*) [1])\n\t../../src/gcc/diagnostic-global-context.cc:135\n0x219ff1b cbl_internal_error(char const*, ...)\n\t../../src/gcc/cobol/util.cc:3440\n0x207c6cf parser_perform_inline_times(cbl_perform_tgt_t*, cbl_refer_t)\n\t../../src/gcc/cobol/genapi.cc:9460\n0x20f9695 parser_perform_inline_times(cbl_perform_tgt_t*, cbl_refer_t)\n\t../../src/gcc/cobol/genapi.cc:9441\n0x20f9695 yyparse()\n\t../../src/gcc/cobol/parse.y:7920\n0x21a18ed parse_file\n\t../../src/gcc/cobol/util.cc:3373\n0x21a18ed cobol_parse_files(int, char const**)\n\t../../src/gcc/cobol/util.cc:3427\n/usr/libexec/gcc/x86_64-linux-gnu/16/cobol1 shaped.cob -quiet -dialect gnu -dumpdir out/ -dumpbase shaped.cob -dumpbase-ext .cob -mtune=generic -march=x86-64 -Wno-call-literal -ffree-form -D GCVERSION=32 -I src/_copybooks/assert -I src/_copybooks/callbacks -I src/_copybooks/constants -I src/_copybooks/procedures -I src/_copybooks/state -I src/_copybooks/structs -I codegen/_copybooks -I tests/_copybooks -ffree-form -dialect gnu -include /usr/lib/gcc/x86_64-linux-gnu/16/cobol/compat/gnu/udf/stored-char-length.cbl -Wno-call-literal -o /tmp/ccZuDI4L.s\nPlease submit a full bug report, with preprocessed source (by using -freport-bug).\nPlease include the complete backtrace with any bug report.\nSee <file:///usr/share/doc/gcc-16/README.Bugs> for instructions.\n"
   },
   {
    "file": "src/parsers/recipe/shapeless.cob",

@@ -8,7 +8,7 @@
  "files": 25,
  "ok": 7,
  "generated_included": false,
- "seconds": 3.6,
+ "seconds": 3.8,
  "blockers": [
   {
    "kind": "expected a period, found '\u2026'",

@@ -27,7 +27,7 @@ first error, with the number of files it stops.
 
 | Compiler | Files that compile | First blocking error (files) |
 |---|---|---|
-| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | not run | |
+| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 10 / 13 (76%) * | `'EXPORT-SEQUENCE-NUM' is not defined` (2) |
 | [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 2 / 13 (15%) * | `EXIT is invalid here` (6) |
 | [ferrobol](https://github.com/iladin/ferrobol) | 0 / 13 (0%) * | `expected a statement, found 'ZERO'` (6) |
 | [ourobol](https://github.com/iladin/ourobol) | 0 / 13 (0%) * | `ASSIGN TO needs a literal file name (at CUSTFILE)` (2) |
@@ -39,7 +39,7 @@ first error, with the number of files it stops.
 
 | Compiler | Files that compile | First blocking error (files) |
 |---|---|---|
-| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | not run | |
+| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 10 / 25 (40%) * | `syntax error, unexpected ENVIRONMENT` (14) |
 | [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 25 / 25 (100%) * | none |
 | [ferrobol](https://github.com/iladin/ferrobol) | 7 / 25 (28%) * | `expected a period, found 'AUTHOR'` (14) |
 | [ourobol](https://github.com/iladin/ourobol) | 3 / 25 (12%) * | `ASSIGN TO needs a literal file name (at PRTLINE)` (15) |

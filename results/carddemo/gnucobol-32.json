@@ -1,0 +1,97 @@
+{
+ "project": "AWS CardDemo (batch)",
+ "project_commit": "59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e",
+ "compiler": "GnuCOBOL 3.2",
+ "compiler_id": "gnucobol-32",
+ "compiler_version": "cobc (GnuCOBOL) 3.2.0",
+ "input": "raw",
+ "files": 13,
+ "ok": 10,
+ "generated_included": false,
+ "seconds": 0.9,
+ "blockers": [
+  {
+   "kind": "'\u2026' is not defined",
+   "files": 2,
+   "example": "'EXPORT-SEQUENCE-NUM' is not defined"
+  },
+  {
+   "kind": "unbalanced parentheses",
+   "files": 1,
+   "example": "unbalanced parentheses"
+  }
+ ],
+ "rows": [
+  {
+   "file": "app/cbl/CBACT01C.cbl",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CBACT02C.cbl",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CBACT03C.cbl",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CBACT04C.cbl",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CBCUS01C.cbl",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CBEXPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "'EXPORT-SEQUENCE-NUM' is not defined",
+   "log": "CBEXPORT.cbl:68: error: 'EXPORT-SEQUENCE-NUM' is not defined\n   66 |                ORGANIZATION IS INDEXED\n   67 |                ACCESS MODE IS SEQUENTIAL\n   68 >                RECORD KEY IS EXPORT-SEQUENCE-NUM\n   69 |                FILE STATUS IS WS-EXPORT-STATUS.\n   70 | \n"
+  },
+  {
+   "file": "app/cbl/CBIMPORT.cbl",
+   "generated": false,
+   "ok": false,
+   "error": "'EXPORT-SEQUENCE-NUM' is not defined",
+   "log": "CBIMPORT.cbl:40: error: 'EXPORT-SEQUENCE-NUM' is not defined\n   38 |                ORGANIZATION IS INDEXED\n   39 |                ACCESS MODE IS SEQUENTIAL\n   40 >                RECORD KEY IS EXPORT-SEQUENCE-NUM\n   41 |                FILE STATUS IS WS-EXPORT-STATUS.\n   42 | \n"
+  },
+  {
+   "file": "app/cbl/CBTRN01C.cbl",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CBTRN02C.cbl",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CBTRN03C.cbl",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CBSTM03A.CBL",
+   "generated": false,
+   "ok": false,
+   "error": "unbalanced parentheses",
+   "log": "ST-ADDR-LINE-2 TO ST-ADD2.\n  472 >            STRING CUST-ADDR-LINE-3 DELIMITED BY ' '\n  473 |                   ' ' DELIMITED BY SIZE\n  474 |                   CUST-ADDR-STATE-CD DELIMITED BY ' '\nCBSTM03A.CBL:474: error: 'CUST-ADDR-STATE-CD' is not defined\n  472 |            STRING CUST-ADDR-LINE-3 DELIMITED BY ' '\n  473 |                   ' ' DELIMITED BY SIZE\n  474 >                   CUST-ADDR-STATE-CD DELIMITED BY ' '\n  475 |                   ' ' DELIMITED BY SIZE\n  476 |                   CUST-ADDR-COUNTRY-CD DELIMITED BY ' '\nCBSTM03A.CBL:476: error: 'CUST-ADDR-COUNTRY-CD' is not defined\n  474 |                   CUST-ADDR-STATE-CD DELIMITED BY ' '\n  475 |                   ' ' DELIMITED BY SIZE\n  476 >                   CUST-ADDR-COUNTRY-CD DELIMITED BY ' '\n  477 |                   ' ' DELIMITED BY SIZE\n  478 |                   CUST-ADDR-ZIP DELIMITED BY ' '\nCBSTM03A.CBL:478: error: 'CUST-ADDR-ZIP' is not defined\n  476 |                   CUST-ADDR-COUNTRY-CD DELIMITED BY ' '\n  477 |                   ' ' DELIMITED BY SIZE\n  478 >                   CUST-ADDR-ZIP DELIMITED BY ' '\n  479 |                   ' ' DELIMITED BY SIZE\n  480 |                   INTO ST-ADD3\nCBSTM03A.CBL:485: error: 'CUST-FICO-CREDIT-SCORE' is not defined\n  483 |            MOVE ACCT-ID TO ST-ACCT-ID.\n  484 |            MOVE ACCT-CURR-BAL TO ST-CURR-BAL.\n  485 >            MOVE CUST-FICO-CREDIT-SCORE TO ST-FICO-SCORE.\n  486 |            PERFORM 5200-WRITE-HTML-NMADBS THRU 5200-EXIT.\n  487 | \n"
+  },
+  {
+   "file": "app/cbl/CBSTM03B.CBL",
+   "generated": false,
+   "ok": true
+  },
+  {
+   "file": "app/cbl/CSUTLDTC.cbl",
+   "generated": false,
+   "ok": true
+  }
+ ]
+}
