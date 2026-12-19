@@ -5,10 +5,10 @@
  "compiler_id": "ourobol",
  "compiler_version": "ourobol 4647bb59d221f3e76dc2397485b5fc23b1883cae",
  "input": "expanded",
- "files": 178,
+ "files": 182,
  "ok": 0,
- "generated_included": false,
- "seconds": 5.7,
+ "generated_included": true,
+ "seconds": 6.0,
  "blockers": [
   {
    "kind": "hexadecimal literals are not supported",
@@ -17,7 +17,7 @@
   },
   {
    "kind": "unsupported level number (at N)",
-   "files": 43,
+   "files": 45,
    "example": "unsupported level number (at 78)"
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "kind": "unsupported clause in data description (at EXTERNAL)",
-   "files": 9,
+   "files": 10,
    "example": "unsupported clause in data description (at EXTERNAL)"
   },
   {
@@ -74,6 +74,11 @@
    "kind": "unterminated literal (no continuation lines)",
    "files": 1,
    "example": "unterminated literal (no continuation lines)"
+  },
+  {
+   "kind": "too many tokens (limit N)",
+   "files": 1,
+   "example": "too many tokens (limit 60000)"
   }
  ],
  "rows": [
@@ -1322,6 +1327,34 @@
    "ok": false,
    "error": "hexadecimal literals are not supported",
    "log": "ourobol: line 80: hexadecimal literals are not supported\n"
+  },
+  {
+   "file": "out/generated/blocks_loot_table.cob",
+   "generated": true,
+   "ok": false,
+   "error": "too many tokens (limit 60000)",
+   "log": "ourobol: line 16070: too many tokens (limit 60000)\n"
+  },
+  {
+   "file": "out/generated/items.cob",
+   "generated": true,
+   "ok": false,
+   "error": "unsupported level number (at 78)",
+   "log": "ourobol: line 11: unsupported level number (at 78)\n"
+  },
+  {
+   "file": "out/generated/packets.cob",
+   "generated": true,
+   "ok": false,
+   "error": "unsupported level number (at 78)",
+   "log": "ourobol: line 9: unsupported level number (at 78)\n"
+  },
+  {
+   "file": "out/generated/registries.cob",
+   "generated": true,
+   "ok": false,
+   "error": "unsupported clause in data description (at EXTERNAL)",
+   "log": "ourobol: line 8: unsupported clause in data description (at EXTERNAL)\n"
   }
  ]
 }

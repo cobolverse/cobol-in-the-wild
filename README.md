@@ -25,15 +25,15 @@ first error, with the number of files it stops.
 <!-- results:start -->
 ### [CobolCraft](https://github.com/meyfa/CobolCraft) @ [`e8c420d`](https://github.com/meyfa/CobolCraft/tree/e8c420df7a901b51b10c70bc08b56af7310d00f2) (MIT)
 
+Its own build and tests with GnuCOBOL 3.2: **pass**.
+
 | Compiler | Files that compile | First blocking error (files) |
 |---|---|---|
-| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 178 / 178 (100%) * | none |
-| [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 130 / 178 (73%) * | `no such function: STORED-CHAR-LENGTH` (31) |
-| [ferrobol](https://github.com/iladin/ferrobol) | 0 / 178 (0%) * | `unexpected 'BINARY-LONG-LONG' in a data description entry` (55) |
-| [ourobol](https://github.com/iladin/ourobol) | 0 / 178 (0%) * | `hexadecimal literals are not supported` (49) |
-| [cobol2rust](https://github.com/iladin/cobol2rust) | 7 / 178 (3%) * | `copybook DD-PACKET not found (searched play, copy, copylib)` (127) |
-
-\* without the generated sources (the run had no access to the project's [prepare] step).
+| [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 182 / 182 (100%) | none |
+| [gcobol 16](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 134 / 182 (73%) | `no such function: STORED-CHAR-LENGTH` (31) |
+| [ferrobol](https://github.com/iladin/ferrobol) | 0 / 182 (0%) | `unexpected 'BINARY-LONG-LONG' in a data description entry` (55) |
+| [ourobol](https://github.com/iladin/ourobol) | 0 / 182 (0%) | `hexadecimal literals are not supported` (49) |
+| [cobol2rust](https://github.com/iladin/cobol2rust) | 7 / 182 (3%) | `copybook DD-PACKET not found (searched play, copy, copylib)` (130) |
 
 <!-- results:end -->
 

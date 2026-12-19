@@ -1,0 +1,8 @@
+{
+ "project": "CobolCraft",
+ "project_commit": "e8c420df7a901b51b10c70bc08b56af7310d00f2",
+ "compiler_id": "gnucobol-32",
+ "compiler_version": "cobc (GnuCOBOL) 3.2.0",
+ "command": "make -j\"$(nproc)\" GCVERSION=32 cobolcraft test",
+ "ok": true
+}
