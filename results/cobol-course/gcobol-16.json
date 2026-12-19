@@ -1,9 +1,9 @@
 {
  "project": "COBOL Programming Course labs",
  "project_commit": "780b1c9624e066b9d784a738896e493282c5fbf4",
- "compiler": "gcobol 16",
+ "compiler": "gcobol 16.2",
  "compiler_id": "gcobol-16",
- "compiler_version": "gcobol-16 (Ubuntu 16-20260322-1ubuntu1.1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]",
+ "compiler_version": "gcobol-16 (Ubuntu 16.2.0-3ubuntu1) 16.2.0",
  "input": "raw",
  "files": 25,
  "ok": 25,

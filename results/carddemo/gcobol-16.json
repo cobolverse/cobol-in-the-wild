@@ -1,14 +1,14 @@
 {
  "project": "AWS CardDemo (batch)",
  "project_commit": "59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e",
- "compiler": "gcobol 16",
+ "compiler": "gcobol 16.2",
  "compiler_id": "gcobol-16",
- "compiler_version": "gcobol-16 (Ubuntu 16-20260322-1ubuntu1.1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]",
+ "compiler_version": "gcobol-16 (Ubuntu 16.2.0-3ubuntu1) 16.2.0",
  "input": "raw",
  "files": 13,
  "ok": 2,
  "generated_included": false,
- "seconds": 0.5,
+ "seconds": 0.6,
  "blockers": [
   {
    "kind": "EXIT is invalid here",

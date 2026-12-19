@@ -8,7 +8,7 @@
  "files": 13,
  "ok": 0,
  "generated_included": false,
- "seconds": 0.4,
+ "seconds": 0.7,
  "blockers": [
   {
    "kind": "ASSIGN TO needs a literal file name (at CUSTFILE)",

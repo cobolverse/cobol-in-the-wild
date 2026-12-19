@@ -50,7 +50,7 @@ Its own build and tests with GnuCOBOL 3.2: **pass**.
 | Compiler | Files that compile | First blocking error (files) |
 |---|---|---|
 | [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 1 / 1 (100%) | none |
-| [gcobol 16.2](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 0 / 1 (0%) | `internal compiler error: symbols_update: data item Alphanumeric #162 'DAY-NAME' capacity 9 rejected` (1) |
+| [gcobol 16.2](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 0 / 1 (0%) | `internal compiler error: symbols_update: data item Alphanumeric #187 'DAY-NAME' capacity 9 rejected` (1) |
 | [ferrobol](https://github.com/iladin/ferrobol) | 0 / 1 (0%) | `expected END-PERFORM, found 'END-READ'` (1) |
 | [ourobol](https://github.com/iladin/ourobol) | 0 / 1 (0%) | `hexadecimal literals are not supported` (1) |
 | [cobol2rust](https://github.com/iladin/cobol2rust) | 0 / 1 (0%) | `USAGE COMP-5 is not supported (cobol2rust models numbers as i64/f64` (1) |
@@ -62,7 +62,7 @@ Its own build and tests with GnuCOBOL 3.2: **pass**.
 | Compiler | Files that compile | First blocking error (files) |
 |---|---|---|
 | [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 182 / 182 (100%) | none |
-| [gcobol 16.2](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 164 / 182 (90%) | `syntax error, unexpected NAME` (6) |
+| [gcobol 16.2](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 165 / 182 (90%) | `syntax error, unexpected NAME` (6) |
 | [ferrobol](https://github.com/iladin/ferrobol) | 0 / 182 (0%) | `expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'` (83) |
 | [ourobol](https://github.com/iladin/ourobol) | 0 / 182 (0%) | `hexadecimal literals are not supported` (49) |
 | [cobol2rust](https://github.com/iladin/cobol2rust) | 10 / 182 (5%) | `expected an OCCURS count, found 'CHUNK-QUEUE-LENGTH'` (83) |
