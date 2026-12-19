@@ -305,6 +305,9 @@ def step(p, key):
 
 
 def reference(p):
+    if "reference" not in p:
+        print(f"{p['name']}: no [reference] build in its manifest")
+        return True
     ok = step(p, "reference")
     cid = p["reference"]["compiler"]
     version = sh([str(ROOT / "compilers" / cid / "version")]).stdout.strip()
