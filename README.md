@@ -40,7 +40,7 @@ first error, with the number of files it stops.
 | [GnuCOBOL 3.2](https://gnucobol.sourceforge.io/) | 10 / 25 (40%) | `syntax error, unexpected ENVIRONMENT` (14) |
 | [gcobol 16.2](https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/) | 25 / 25 (100%) | none |
 | [ferrobol](https://github.com/iladin/ferrobol) | 7 / 25 (28%) | `expected a period, found 'AUTHOR'` (14) |
-| [ourobol](https://github.com/iladin/ourobol) | 3 / 25 (12%) | `ASSIGN TO needs a literal file name (at PRTLINE)` (15) |
+| [ourobol](https://github.com/iladin/ourobol) | 6 / 25 (24%) | `ASSIGN TO needs a literal file name (at PRTLINE)` (15) |
 | [cobol2rust](https://github.com/iladin/cobol2rust) | 7 / 25 (28%) | `expected a period, found 'AUTHOR'` (14) |
 
 ### [cobol-web-app](https://github.com/nick-friedrich/cobol-web-app) @ [`3ec2caf`](https://github.com/nick-friedrich/cobol-web-app/tree/3ec2caf92da28ccfaae0d6fb331307f82c9165d0) (MIT)

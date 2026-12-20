@@ -8,7 +8,7 @@
  "files": 182,
  "ok": 10,
  "generated_included": true,
- "seconds": 37.3,
+ "seconds": 23.2,
  "blockers": [
   {
    "kind": "expected an OCCURS count, found '\u2026'",

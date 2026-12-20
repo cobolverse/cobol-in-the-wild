@@ -8,7 +8,7 @@
  "files": 25,
  "ok": 10,
  "generated_included": false,
- "seconds": 1.4,
+ "seconds": 1.2,
  "blockers": [
   {
    "kind": "syntax error, unexpected ENVIRONMENT",

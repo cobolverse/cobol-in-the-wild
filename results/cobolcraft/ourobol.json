@@ -3,12 +3,12 @@
  "project_commit": "e8c420df7a901b51b10c70bc08b56af7310d00f2",
  "compiler": "ourobol",
  "compiler_id": "ourobol",
- "compiler_version": "ourobol 4647bb59d221f3e76dc2397485b5fc23b1883cae",
+ "compiler_version": "ourobol 7f2c243fa8738b536dd249af262b250e714b89dc",
  "input": "expanded",
  "files": 182,
  "ok": 0,
  "generated_included": true,
- "seconds": 7.3,
+ "seconds": 6.0,
  "blockers": [
   {
    "kind": "hexadecimal literals are not supported",
@@ -51,9 +51,9 @@
    "example": "unsupported DATA DIVISION entry (at LOCAL-STORAGE)"
   },
   {
-   "kind": "statement in Area A, or paragraph without . (at DISPLAY)",
+   "kind": "statement in Area A, or paragraph without . (at IDENTIFICATION)",
    "files": 2,
-   "example": "statement in Area A, or paragraph without . (at DISPLAY)"
+   "example": "statement in Area A, or paragraph without . (at IDENTIFICATION)"
   },
   {
    "kind": "unsupported statement (at CALL)",
@@ -661,7 +661,7 @@
    "generated": false,
    "ok": false,
    "error": "hexadecimal literals are not supported",
-   "log": "ourobol: line 78: hexadecimal literals are not supported\n"
+   "log": "ourobol: line 77: hexadecimal literals are not supported\n"
   },
   {
    "file": "src/packets/clientbound/play/open-screen.cob",
@@ -710,7 +710,7 @@
    "generated": false,
    "ok": false,
    "error": "hexadecimal literals are not supported",
-   "log": "ourobol: line 58: hexadecimal literals are not supported\n"
+   "log": "ourobol: line 57: hexadecimal literals are not supported\n"
   },
   {
    "file": "src/packets/clientbound/play/set-center-chunk.cob",
@@ -1095,14 +1095,14 @@
    "generated": false,
    "ok": false,
    "error": "hexadecimal literals are not supported",
-   "log": "ourobol: line 77: hexadecimal literals are not supported\n"
+   "log": "ourobol: line 75: hexadecimal literals are not supported\n"
   },
   {
    "file": "src/server.cob",
    "generated": false,
    "ok": false,
    "error": "hexadecimal literals are not supported",
-   "log": "ourobol: line 740: hexadecimal literals are not supported\n"
+   "log": "ourobol: line 738: hexadecimal literals are not supported\n"
   },
   {
    "file": "src/util/chat.cob",
@@ -1123,7 +1123,7 @@
    "generated": false,
    "ok": false,
    "error": "hexadecimal literals are not supported",
-   "log": "ourobol: line 9: hexadecimal literals are not supported\n"
+   "log": "ourobol: line 8: hexadecimal literals are not supported\n"
   },
   {
    "file": "src/world/blocks.cob",
@@ -1249,7 +1249,7 @@
    "generated": false,
    "ok": false,
    "error": "hexadecimal literals are not supported",
-   "log": "ourobol: line 147: hexadecimal literals are not supported\n"
+   "log": "ourobol: line 148: hexadecimal literals are not supported\n"
   },
   {
    "file": "tests/encoding/decode.test.cob",
@@ -1277,7 +1277,7 @@
    "generated": false,
    "ok": false,
    "error": "hexadecimal literals are not supported",
-   "log": "ourobol: line 389: hexadecimal literals are not supported\n"
+   "log": "ourobol: line 390: hexadecimal literals are not supported\n"
   },
   {
    "file": "tests/encoding/nbt-decode.test.cob",
@@ -1297,8 +1297,8 @@
    "file": "tests/encoding/strings.test.cob",
    "generated": false,
    "ok": false,
-   "error": "statement in Area A, or paragraph without . (at DISPLAY)",
-   "log": "ourobol: line 7: statement in Area A, or paragraph without . (at DISPLAY)\n"
+   "error": "statement in Area A, or paragraph without . (at IDENTIFICATION)",
+   "log": "ourobol: line 14: statement in Area A, or paragraph without . (at IDENTIFICATION)\n"
   },
   {
    "file": "tests/encoding/uuid.test.cob",
@@ -1311,8 +1311,8 @@
    "file": "tests/region.test.cob",
    "generated": false,
    "ok": false,
-   "error": "statement in Area A, or paragraph without . (at DISPLAY)",
-   "log": "ourobol: line 7: statement in Area A, or paragraph without . (at DISPLAY)\n"
+   "error": "statement in Area A, or paragraph without . (at IDENTIFICATION)",
+   "log": "ourobol: line 14: statement in Area A, or paragraph without . (at IDENTIFICATION)\n"
   },
   {
    "file": "tests/server-properties.test.cob",
@@ -1333,7 +1333,7 @@
    "generated": true,
    "ok": false,
    "error": "too many tokens (limit 60000)",
-   "log": "ourobol: line 16070: too many tokens (limit 60000)\n"
+   "log": "ourobol: line 16064: too many tokens (limit 60000)\n"
   },
   {
    "file": "out/generated/items.cob",

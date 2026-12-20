@@ -3,12 +3,12 @@
  "project_commit": "780b1c9624e066b9d784a738896e493282c5fbf4",
  "compiler": "ourobol",
  "compiler_id": "ourobol",
- "compiler_version": "ourobol 4647bb59d221f3e76dc2397485b5fc23b1883cae",
+ "compiler_version": "ourobol 7f2c243fa8738b536dd249af262b250e714b89dc",
  "input": "expanded",
  "files": 25,
- "ok": 3,
+ "ok": 6,
  "generated_included": false,
- "seconds": 1.0,
+ "seconds": 1.4,
  "blockers": [
   {
    "kind": "ASSIGN TO needs a literal file name (at PRTLINE)",
@@ -16,19 +16,14 @@
    "example": "ASSIGN TO needs a literal file name (at PRTLINE)"
   },
   {
-   "kind": "unsupported statement (at NAME)",
-   "files": 3,
-   "example": "unsupported statement (at MAIN-PARA)"
-  },
-  {
    "kind": "ASSIGN TO needs a literal file name (at ACCTREC)",
    "files": 2,
    "example": "ASSIGN TO needs a literal file name (at ACCTREC)"
   },
   {
-   "kind": "unsupported statement (at N-MAIN)",
+   "kind": "unsupported statement (at ACCEPT)",
    "files": 1,
-   "example": "unsupported statement (at 100-MAIN)"
+   "example": "unsupported statement (at ACCEPT)"
   },
   {
    "kind": "receiving item is not numeric (at .)",
@@ -41,8 +36,8 @@
    "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/ADDAMT.cobol",
    "generated": false,
    "ok": false,
-   "error": "unsupported statement (at 100-MAIN)",
-   "log": "ourobol: line 23: unsupported statement (at 100-MAIN)\n"
+   "error": "unsupported statement (at ACCEPT)",
+   "log": "ourobol: line 26: unsupported statement (at ACCEPT)\n"
   },
   {
    "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0001.cobol",
@@ -124,9 +119,7 @@
   {
    "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0013.cobol",
    "generated": false,
-   "ok": false,
-   "error": "unsupported statement (at MAIN-PROCEDURE)",
-   "log": "ourobol: line 12: unsupported statement (at MAIN-PROCEDURE)\n"
+   "ok": true
   },
   {
    "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0014.cobol",
@@ -136,9 +129,7 @@
   {
    "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0015.cobol",
    "generated": false,
-   "ok": false,
-   "error": "unsupported statement (at MAIN-PARA)",
-   "log": "ourobol: line 13: unsupported statement (at MAIN-PARA)\n"
+   "ok": true
   },
   {
    "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBL0033.cobol",
@@ -164,9 +155,7 @@
   {
    "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/CBLC2.cobol",
    "generated": false,
-   "ok": false,
-   "error": "unsupported statement (at MAIN-PARA)",
-   "log": "ourobol: line 11: unsupported statement (at MAIN-PARA)\n"
+   "ok": true
   },
   {
    "file": "COBOL Programming Course #2 - Learning COBOL/Labs/cbl/COBOL.cobol",

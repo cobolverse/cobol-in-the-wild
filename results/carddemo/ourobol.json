@@ -3,12 +3,12 @@
  "project_commit": "59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e",
  "compiler": "ourobol",
  "compiler_id": "ourobol",
- "compiler_version": "ourobol 4647bb59d221f3e76dc2397485b5fc23b1883cae",
+ "compiler_version": "ourobol 7f2c243fa8738b536dd249af262b250e714b89dc",
  "input": "expanded",
  "files": 13,
  "ok": 0,
  "generated_included": false,
- "seconds": 0.7,
+ "seconds": 0.5,
  "blockers": [
   {
    "kind": "ASSIGN TO needs a literal file name (at CUSTFILE)",

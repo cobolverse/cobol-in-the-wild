@@ -8,7 +8,7 @@
  "files": 13,
  "ok": 2,
  "generated_included": false,
- "seconds": 0.6,
+ "seconds": 0.3,
  "blockers": [
   {
    "kind": "EXIT is invalid here",
