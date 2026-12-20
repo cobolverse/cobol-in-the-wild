@@ -8,7 +8,7 @@
  "files": 182,
  "ok": 165,
  "generated_included": true,
- "seconds": 29.3,
+ "seconds": 27.9,
  "blockers": [
   {
    "kind": "syntax error, unexpected NAME",

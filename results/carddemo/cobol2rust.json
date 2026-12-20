@@ -8,7 +8,7 @@
  "files": 13,
  "ok": 0,
  "generated_included": false,
- "seconds": 1.3,
+ "seconds": 2.0,
  "blockers": [
   {
    "kind": "expected a statement, found '\u2026'",
