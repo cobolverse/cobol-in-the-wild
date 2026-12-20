@@ -119,11 +119,35 @@ def expand_fixed(p, src, dst):
         for line in r.stdout.splitlines():
             if line.startswith("#"):
                 continue
-            # cobc -E leaves Area A items (headers, paragraph names, level
-            # 01/77/78) at column 1 and indents everything else by one
-            for out in reflow(line.strip(), area_b=line[:1] == " "):
+            for out in reflow(line.strip(), area_b=not area_a(line.strip())):
                 f.write(out + "\n")
     return None
+
+
+VERBS = {"GOBACK", "EXIT", "CONTINUE", "STOP", "NEXT", "ELSE"}
+
+
+def area_a(text):
+    """Does this cobc -E line start in Area A? cobc -E doesn't keep the
+    columns (fixed-format input comes out indented by one space), so go by
+    what the line is: a division or section header, a level 01/77/78 or
+    file description, or a paragraph name (one word and a period)."""
+    words = text.split()
+    if not words:
+        return False
+    first = words[0].rstrip(".").upper()
+    if len(words) >= 2 and words[1].rstrip(".").upper() in ("DIVISION", "SECTION"):
+        return True
+    if first in ("01", "1", "77", "78", "FD", "SD", "RD", "CD", "PROGRAM-ID",
+                 "FUNCTION-ID", "AUTHOR", "INSTALLATION", "DATE-WRITTEN",
+                 "DATE-COMPILED", "SECURITY", "SOURCE-COMPUTER",
+                 "OBJECT-COMPUTER", "SPECIAL-NAMES", "REPOSITORY",
+                 "FILE-CONTROL", "I-O-CONTROL"):
+        return True
+    if first == "END" and len(words) > 1 and words[1].upper() in ("PROGRAM", "FUNCTION"):
+        return True
+    return (len(words) == 1 and text.endswith(".") and first not in VERBS
+            and not first.startswith("END-"))
 
 
 TOKEN = re.compile(r"""[xXzZnNgGbB]?("(?:[^"]|"")*"|'(?:[^']|'')*')|\S+""")
