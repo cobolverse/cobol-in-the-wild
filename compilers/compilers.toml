@@ -21,15 +21,15 @@ input = "raw"
 
 [ferrobol]
 name = "ferrobol"
-url = "https://github.com/iladin/ferrobol"
+url = "https://github.com/cobolverse/ferrobol"
 input = "raw"
 
 [ourobol]
 name = "ourobol"
-url = "https://github.com/iladin/ourobol"
+url = "https://github.com/cobolverse/ourobol"
 input = "expanded"
 
 [cobol2rust]
 name = "cobol2rust"
-url = "https://github.com/iladin/cobol2rust"
+url = "https://github.com/cobolverse/cobol2rust"
 input = "raw"

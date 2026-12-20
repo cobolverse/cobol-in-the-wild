@@ -12,7 +12,7 @@ fetch() { # fetch NAME REV
   [ "$(git -C "$d" rev-parse HEAD 2>/dev/null)" = "$2" ] && return 0
   rm -rf -- "$d"
   git init -q "$d"
-  git -C "$d" fetch -q --depth 1 "https://github.com/iladin/$1" "$2"
+  git -C "$d" fetch -q --depth 1 "https://github.com/cobolverse/$1" "$2"
   git -C "$d" checkout -q FETCH_HEAD
 }
 for id in "$@"; do
