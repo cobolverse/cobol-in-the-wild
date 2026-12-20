@@ -5,5 +5,7 @@
 args=()
 for d in "${INCS[@]}"; do args+=(-I "$d"); done
 python3 "$TOOLS/cobol2rust/cobol2rust.py" "$SRC" "${args[@]}" -o "$OUT/$BASE.rs"
-exec rustc --edition 2021 --crate-type lib --emit=metadata -A warnings \
-  -o "$OUT/lib$BASE.rmeta" "$OUT/$BASE.rs"
+# rustc takes the crate name from the file name, and x.test.cob has a dot
+crate=$(printf %s "$BASE" | tr -c 'A-Za-z0-9_' _)
+exec rustc --edition 2021 --crate-type lib --crate-name "$crate" --emit=metadata \
+  -A warnings -o "$OUT/lib$crate.rmeta" "$OUT/$BASE.rs"
