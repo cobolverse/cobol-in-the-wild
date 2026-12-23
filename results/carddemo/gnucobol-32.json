@@ -8,7 +8,7 @@
  "files": 13,
  "ok": 10,
  "generated_included": false,
- "seconds": 0.8,
+ "seconds": 0.9,
  "blockers": [
   {
    "kind": "'\u2026' is not defined",
