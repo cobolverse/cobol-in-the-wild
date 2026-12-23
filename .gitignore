@@ -3,3 +3,5 @@
 /.tools-pr/
 __pycache__/
 results/*/*@*.json
+_site/
+node_modules/
